@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T08:51:43Z",
-  "dataUpdated": "2026-11-28T08:51:36Z",
+  "generatedAt": "2026-11-28T23:43:30Z",
+  "dataUpdated": "2026-11-28T23:43:24Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-11-28",
+  "today": "2026-11-29",
   "pages": {
     "total": 10796,
     "home": 1,
@@ -13,18 +13,18 @@
     "other": 3
   },
   "directories": 10795,
-  "bytes": 65086839,
+  "bytes": 65080446,
   "largestPage": {
     "path": "suppliers/a/index.html",
     "bytes": 169292
   },
-  "seconds": 3.2,
+  "seconds": 3.8,
   "records": 42832,
   "contracts": {
     "count": 42832,
     "value": 146665234962.84,
-    "soonCount": 39405,
-    "soonValue": 121816953944.44032
+    "soonCount": 39376,
+    "soonValue": 121864796800.86034
   },
   "suppliers": 10124,
   "agencies": 137,
@@ -41,8 +41,8 @@
   "months": [
     {
       "ym": "2026-11",
-      "count": 1106,
-      "value": 960632621.6899981
+      "count": 1052,
+      "value": 941122872.0999981
     },
     {
       "ym": "2026-12",
@@ -101,8 +101,8 @@
     },
     {
       "ym": "2027-11",
-      "count": 659,
-      "value": 2582001851.28
+      "count": 684,
+      "value": 2649354457.29
     }
   ],
   "categoriesWithLabel": 235,
@@ -172,7 +172,7 @@
       ],
       "count": 1003,
       "soonCount": 859,
-      "soonValue": 7585415591
+      "soonValue": 7590263031
     },
     {
       "code": "25102000",
@@ -197,8 +197,8 @@
         "ICT Contractor Services"
       ],
       "count": 2455,
-      "soonCount": 2350,
-      "soonValue": 5595779815
+      "soonCount": 2349,
+      "soonValue": 5596575860
     },
     {
       "code": "92110000",
@@ -210,8 +210,8 @@
         "Support Services"
       ],
       "count": 143,
-      "soonCount": 126,
-      "soonValue": 5192433395
+      "soonCount": 125,
+      "soonValue": 5192414255
     },
     {
       "code": "25111900",
@@ -250,7 +250,7 @@
       ],
       "count": 219,
       "soonCount": 200,
-      "soonValue": 4243392046
+      "soonValue": 4258622382
     },
     {
       "code": "80111600",
@@ -263,7 +263,7 @@
       ],
       "count": 7049,
       "soonCount": 6763,
-      "soonValue": 4212782153
+      "soonValue": 4214619282
     }
   ],
   "topAgencies": [
@@ -271,8 +271,8 @@
       "name": "Department of Defence",
       "slug": "department-of-defence",
       "count": 11125,
-      "soonCount": 9674,
-      "soonValue": 66470427225
+      "soonCount": 9667,
+      "soonValue": 66511070081
     },
     {
       "name": "Department of Employment and Workplace Relations",
@@ -286,7 +286,7 @@
       "slug": "department-of-home-affairs",
       "count": 1521,
       "soonCount": 1430,
-      "soonValue": 7495018327
+      "soonValue": 7495095372
     },
     {
       "name": "Services Australia",
@@ -299,8 +299,8 @@
       "name": "Department of Health, Disability and Ageing",
       "slug": "department-of-health-disability-and-ageing",
       "count": 2008,
-      "soonCount": 1855,
-      "soonValue": 4247880171
+      "soonCount": 1854,
+      "soonValue": 4247666216
     }
   ]
 }

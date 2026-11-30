@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:43:24Z",
+  "generatedAt": "2026-11-30T00:22:23Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,131 +11,307 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 22,
+  "runs": 23,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-11-28T23:43:22Z",
-    "contractLastModified": "2026-11-28T23:43:22Z",
-    "contractEnd": "2027-11-29T00:00:00Z"
+    "contractPublished": "2026-11-30T00:21:11Z",
+    "contractLastModified": "2026-11-30T00:21:11Z",
+    "contractEnd": "2027-12-01T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-11-29T00:00:00Z",
-    "target": "2027-11-29T00:00:00Z",
+    "fetchedTo": "2027-12-01T00:00:00Z",
+    "target": "2027-12-01T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 0,
-      "from": "2026-11-27T08:51:33Z",
-      "to": "2026-11-28T23:43:22Z",
+      "releases": 138,
+      "from": "2026-11-27T23:43:22Z",
+      "to": "2026-11-30T00:21:11Z",
       "caughtUp": true,
-      "cursor": "2026-11-28T23:43:22Z"
+      "cursor": "2026-11-30T00:21:11Z"
     },
     "contractLastModified": {
       "windows": 1,
-      "releases": 1,
-      "from": "2026-11-27T08:51:33Z",
-      "to": "2026-11-28T23:43:22Z",
+      "releases": 343,
+      "from": "2026-11-27T23:43:22Z",
+      "to": "2026-11-30T00:21:11Z",
       "caughtUp": true,
-      "cursor": "2026-11-28T23:43:22Z"
+      "cursor": "2026-11-30T00:21:11Z"
     },
     "contractEnd": {
-      "windows": 0,
-      "releases": 0,
+      "windows": 1,
+      "releases": 1266,
       "from": "2027-11-29T00:00:00Z",
-      "to": "2027-11-29T00:00:00Z",
+      "to": "2027-12-01T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-11-29T00:00:00Z"
+      "cursor": "2027-12-01T00:00:00Z"
     }
   },
-  "requests": 2,
-  "pages": 2,
-  "seconds": 2,
+  "requests": 22,
+  "pages": 22,
+  "seconds": 71,
   "budgetSpent": false,
-  "windowsTried": 2,
-  "windowsOk": 2,
-  "emptyWindows": 1,
-  "largestWindow": 1,
-  "windowsWithMorePages": 0,
+  "windowsTried": 3,
+  "windowsOk": 3,
+  "emptyWindows": 0,
+  "largestWindow": 1266,
+  "windowsWithMorePages": 3,
   "contractsBefore": 42832,
-  "contracts": 42832,
-  "contractsEndingWithinHorizon": 39354,
-  "amendedContracts": 14263,
-  "suppliers": 10124,
+  "contracts": 43414,
+  "contractsEndingWithinHorizon": 38921,
+  "amendedContracts": 14534,
+  "suppliers": 10270,
   "agencies": 137,
   "categories": 501,
-  "totalValue": 146665234963,
+  "totalValue": 148413778285,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2051-02-27T13:00:00Z",
-  "bytes": 19032978,
+  "bytes": 19293078,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 1
+      "contract": 827,
+      "contractAmendment": 920
     },
     "lastModified": {
-      "releases": 1,
-      "amendments": 0,
-      "alsoInPublishedPull": 0,
-      "newToDataset": 0
+      "releases": 343,
+      "amendments": 168,
+      "alsoInPublishedPull": 138,
+      "newToDataset": 25
     },
-    "amendmentSamples": []
+    "amendmentSamples": [
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-306387b159da42c8a22b8b1bcf6c6d32",
+        "releaseDate": "2026-11-29T23:44:44Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4278502",
+          "awardID": "CN4278502-2d749c6430fb462daf332ea8b60d893a",
+          "dateSigned": "2026-09-23T03:50:48Z",
+          "description": "Vehicle Spare Parts",
+          "title": "3000828819",
+          "items": [
+            {
+              "id": "25100000-6e5c5dad7700410aa4962dbc9ebfc461",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "25100000"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-09-20T14:00:00Z",
+            "endDate": "2026-12-24T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "35018.05"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4278502-A1",
+              "releaseID": "prod-306387b159da42c8a22b8b1bcf6c6d32-bdcbdeb5c9ce3eb8bf658a2b33db94c5",
+              "amendsReleaseID": "prod-306387b159da42c8a22b8b1bcf6c6d32-ab5d311a32403e37807edcb3ab2f9d46"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4278502",
+          "notice": "CN4278502",
+          "released": "2026-09-23T03:50:48Z",
+          "description": "Vehicle Spare Parts",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "JCG",
+          "supplier": "R.G.M. MAINTENANCE PTY LTD",
+          "supplierAbn": "18100509484",
+          "supplierState": "QLD",
+          "value": 20671.43,
+          "start": "2026-09-20T14:00:00Z",
+          "end": "2026-12-24T13:00:00Z",
+          "unspsc": "25100000",
+          "method": "Limited tender",
+          "amendment": false
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-ee4521acf6db4a1c90630ac565605da3",
+        "releaseDate": "2026-11-29T21:24:59Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4274705",
+          "awardID": "CN4274705-9b52e9beec044ccf928705e6d7e0f530",
+          "dateSigned": "2026-09-07T04:34:51Z",
+          "description": "Infrastructure Works",
+          "title": "4600094867",
+          "items": [
+            {
+              "id": "72100000-9d7e4635b64844cd99be9c6fc922543e",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "72100000"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-08-31T14:00:00Z",
+            "endDate": "2028-10-01T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "6066927.90"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4274705-A1",
+              "releaseID": "prod-ee4521acf6db4a1c90630ac565605da3-92e3ab5265413f42b6dcf7129ca9b569",
+              "amendsReleaseID": "prod-ee4521acf6db4a1c90630ac565605da3-b69694bb85df3eff89647d2893ca80f7"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4274705",
+          "notice": "CN4274705",
+          "released": "2026-09-07T04:34:51Z",
+          "description": "Infrastructure Works",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "SEG",
+          "supplier": "PCB CONTRACTORS PTY LTD",
+          "supplierAbn": "29641927353",
+          "supplierState": "WA",
+          "value": 6050000,
+          "start": "2026-08-31T14:00:00Z",
+          "end": "2028-10-01T13:00:00Z",
+          "unspsc": "72100000",
+          "method": "Open tender",
+          "amendment": false
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-2185b2ee90e74629bdbffe0dc6670de8",
+        "releaseDate": "2026-11-29T23:46:18Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4265899",
+          "awardID": "CN4265899-80c82faead984693929bbaa0d9b797fd",
+          "dateSigned": "2026-07-31T05:55:41Z",
+          "description": "Office Furniture",
+          "title": "4610005303",
+          "items": [
+            {
+              "id": "56101500-aba19373376c4e79b4f427ce98681441",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "56101500"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-11-16T13:00:00Z",
+            "endDate": "2027-06-29T14:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "4960000.00"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4265899-A1",
+              "releaseID": "prod-2185b2ee90e74629bdbffe0dc6670de8-8be4d34828883a9194a832fffd8cd4d5",
+              "amendsReleaseID": "prod-2185b2ee90e74629bdbffe0dc6670de8-eb4181ae23523e36a9f5fe52acf206ed"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4265899",
+          "notice": "CN4265899",
+          "released": "2026-11-16T02:51:41Z",
+          "description": "Office Furniture",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "SEG",
+          "supplier": "DIRECT ERGONOMICS PTY LTD",
+          "supplierAbn": "76003840220",
+          "supplierState": "NSW",
+          "value": 4960000,
+          "start": "2026-07-08T14:00:00Z",
+          "end": "2027-06-29T14:00:00Z",
+          "unspsc": "56101500",
+          "method": "Open tender",
+          "amendment": true
+        }
+      }
+    ]
   },
   "sample": [
     {
-      "id": "CN4269527",
-      "notice": "CN4269527",
-      "released": "2026-11-20T06:05:43Z",
-      "description": "Analysis of APS Employee Census results",
-      "agency": "National Emergency Management Agency",
-      "agencyAbn": "40816261802",
-      "division": "BUSINESS ENABLING SERVICES DIVISION",
-      "supplier": "ORIMA RESEARCH PTY LTD",
-      "supplierAbn": "77076347914",
-      "supplierState": "VIC",
-      "value": 21500,
-      "start": "2026-08-09T14:00:00Z",
-      "end": "2026-11-29T13:00:00Z",
+      "id": "CN4284211",
+      "notice": "CN4284211",
+      "released": "2026-10-22T02:47:12Z",
+      "description": "Assessments for Silver Trevally in the SESSF",
+      "agency": "Australian Fisheries Management Authority",
+      "agencyAbn": "81098497517",
+      "division": "Aust Fisheries Management Authority",
+      "supplier": "Department of Primary Industries and Regional Development",
+      "supplierAbn": "19948325463",
+      "supplierState": "NSW",
+      "value": 36656.4,
+      "start": "2026-10-13T13:00:00Z",
+      "end": "2026-11-30T13:00:00Z",
       "unspsc": "93131703",
-      "method": "Limited tender",
-      "amendment": true
-    },
-    {
-      "id": "CN4284465",
-      "notice": "CN4284465",
-      "released": "2026-10-23T07:51:15Z",
-      "description": "Refurbishment",
-      "agency": "Department of Foreign Affairs and Trade",
-      "agencyAbn": "47065634525",
-      "division": "FINANCE DIVISION",
-      "supplier": "PT Ada Untuk Dunia",
-      "supplierAbn": null,
-      "supplierState": "Outside Australia",
-      "value": 46406.88,
-      "start": "2026-10-25T13:00:00Z",
-      "end": "2026-11-29T13:00:00Z",
-      "unspsc": "72102900",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4284450",
-      "notice": "CN4284450",
-      "released": "2026-10-23T05:25:44Z",
-      "description": "RT4D CAP VI - Consumer Law Foundation Course",
-      "agency": "Australian Competition and Consumer Commission",
-      "agencyAbn": "94410483623",
-      "division": "Finance and Corporate Services",
-      "supplier": "Iringan Flora SDN BHD / Aloft KL Sentral Hotel",
-      "supplierAbn": null,
-      "supplierState": "Outside Australia",
-      "value": 25300,
-      "start": "2026-10-20T13:00:00Z",
-      "end": "2026-11-29T13:00:00Z",
-      "unspsc": "90111601",
+      "id": "CN4283917",
+      "notice": "CN4283917",
+      "released": "2026-10-21T04:02:53Z",
+      "description": "Training Services",
+      "agency": "Services Australia",
+      "agencyAbn": "90794605008",
+      "division": null,
+      "supplier": "QUEENSLAND UNIVERSITY OF TECHNOLOGY",
+      "supplierAbn": "83791724622",
+      "supplierState": "QLD",
+      "value": 26808.8,
+      "start": "2026-09-30T14:00:00Z",
+      "end": "2026-11-30T13:00:00Z",
+      "unspsc": "86000000",
+      "method": "Limited tender",
+      "amendment": false
+    },
+    {
+      "id": "CN4283628",
+      "notice": "CN4283628",
+      "released": "2026-10-20T03:30:21Z",
+      "description": "Valves",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "NSSG",
+      "supplier": "NAVANTIA AUSTRALIA PTY LTD",
+      "supplierAbn": "90155020303",
+      "supplierState": "NSW",
+      "value": 16347.83,
+      "start": "2026-09-28T14:00:00Z",
+      "end": "2026-11-30T13:00:00Z",
+      "unspsc": "40140000",
       "method": "Limited tender",
       "amendment": false
     }

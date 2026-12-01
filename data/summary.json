@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:22:23Z",
+  "generatedAt": "2026-12-01T08:36:04Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,250 +11,250 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 23,
+  "runs": 24,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-11-30T00:21:11Z",
-    "contractLastModified": "2026-11-30T00:21:11Z",
-    "contractEnd": "2027-12-01T00:00:00Z"
+    "contractPublished": "2026-12-01T08:34:54Z",
+    "contractLastModified": "2026-12-01T08:34:54Z",
+    "contractEnd": "2027-12-02T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-01T00:00:00Z",
-    "target": "2027-12-01T00:00:00Z",
+    "fetchedTo": "2027-12-02T00:00:00Z",
+    "target": "2027-12-02T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 138,
-      "from": "2026-11-27T23:43:22Z",
-      "to": "2026-11-30T00:21:11Z",
+      "releases": 422,
+      "from": "2026-11-29T00:21:11Z",
+      "to": "2026-12-01T08:34:54Z",
       "caughtUp": true,
-      "cursor": "2026-11-30T00:21:11Z"
+      "cursor": "2026-12-01T08:34:54Z"
     },
     "contractLastModified": {
       "windows": 1,
-      "releases": 343,
-      "from": "2026-11-27T23:43:22Z",
-      "to": "2026-11-30T00:21:11Z",
+      "releases": 1336,
+      "from": "2026-11-29T00:21:11Z",
+      "to": "2026-12-01T08:34:54Z",
       "caughtUp": true,
-      "cursor": "2026-11-30T00:21:11Z"
+      "cursor": "2026-12-01T08:34:54Z"
     },
     "contractEnd": {
       "windows": 1,
-      "releases": 1266,
-      "from": "2027-11-29T00:00:00Z",
-      "to": "2027-12-01T00:00:00Z",
+      "releases": 12,
+      "from": "2027-12-01T00:00:00Z",
+      "to": "2027-12-02T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-01T00:00:00Z"
+      "cursor": "2027-12-02T00:00:00Z"
     }
   },
   "requests": 22,
   "pages": 22,
-  "seconds": 71,
+  "seconds": 70,
   "budgetSpent": false,
   "windowsTried": 3,
   "windowsOk": 3,
   "emptyWindows": 0,
-  "largestWindow": 1266,
-  "windowsWithMorePages": 3,
-  "contractsBefore": 42832,
-  "contracts": 43414,
-  "contractsEndingWithinHorizon": 38921,
-  "amendedContracts": 14534,
-  "suppliers": 10270,
+  "largestWindow": 1336,
+  "windowsWithMorePages": 2,
+  "contractsBefore": 43414,
+  "contracts": 43759,
+  "contractsEndingWithinHorizon": 38994,
+  "amendedContracts": 14627,
+  "suppliers": 10325,
   "agencies": 137,
   "categories": 501,
-  "totalValue": 148413778285,
+  "totalValue": 150388261362,
   "earliestEnd": "1900-01-01T00:00:00Z",
-  "latestEnd": "2051-02-27T13:00:00Z",
-  "bytes": 19293078,
+  "latestEnd": "2056-11-07T13:00:00Z",
+  "bytes": 19448823,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 827,
-      "contractAmendment": 920
+      "contract": 1082,
+      "contractAmendment": 688
     },
     "lastModified": {
-      "releases": 343,
-      "amendments": 168,
-      "alsoInPublishedPull": 138,
-      "newToDataset": 25
+      "releases": 1336,
+      "amendments": 683,
+      "alsoInPublishedPull": 422,
+      "newToDataset": 57
     },
     "amendmentSamples": [
       {
-        "dateType": "contractLastModified",
-        "ocid": "prod-306387b159da42c8a22b8b1bcf6c6d32",
-        "releaseDate": "2026-11-29T23:44:44Z",
+        "dateType": "contractPublished",
+        "ocid": "prod-148264c09e824487a90909b1aa3cdeeb",
+        "releaseDate": "2026-11-30T23:47:33Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4278502",
-          "awardID": "CN4278502-2d749c6430fb462daf332ea8b60d893a",
-          "dateSigned": "2026-09-23T03:50:48Z",
-          "description": "Vehicle Spare Parts",
-          "title": "3000828819",
+          "id": "CN4292243",
+          "awardID": "CN4292243-d6c4a25af58c473b890d59642fd3fff6",
+          "dateSigned": "2026-11-30T23:40:26Z",
+          "description": "ACIAR Strategy Day 2026",
+          "title": "C006108",
           "items": [
             {
-              "id": "25100000-6e5c5dad7700410aa4962dbc9ebfc461",
+              "id": "93131703-4395ea9e66b64157883d645602fdd78b",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "25100000"
+                "id": "93131703"
               }
             }
           ],
           "period": {
-            "startDate": "2026-09-20T14:00:00Z",
-            "endDate": "2026-12-24T13:00:00Z"
+            "startDate": "2026-11-22T13:00:00Z",
+            "endDate": "2026-11-29T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "35018.05"
+            "amount": "22000.00"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4278502-A1",
-              "releaseID": "prod-306387b159da42c8a22b8b1bcf6c6d32-bdcbdeb5c9ce3eb8bf658a2b33db94c5",
-              "amendsReleaseID": "prod-306387b159da42c8a22b8b1bcf6c6d32-ab5d311a32403e37807edcb3ab2f9d46"
+              "id": "CN4292243-A1",
+              "releaseID": "prod-148264c09e824487a90909b1aa3cdeeb-cbb48d37ce6a3ea1992ba70a43535ac3",
+              "amendsReleaseID": "prod-148264c09e824487a90909b1aa3cdeeb-b09ac7caa36237d885ff253e2d8d73cb"
             }
           ]
         },
         "previous": {
-          "id": "CN4278502",
-          "notice": "CN4278502",
-          "released": "2026-09-23T03:50:48Z",
-          "description": "Vehicle Spare Parts",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "JCG",
-          "supplier": "R.G.M. MAINTENANCE PTY LTD",
-          "supplierAbn": "18100509484",
-          "supplierState": "QLD",
-          "value": 20671.43,
-          "start": "2026-09-20T14:00:00Z",
-          "end": "2026-12-24T13:00:00Z",
-          "unspsc": "25100000",
+          "id": "CN4292243",
+          "notice": "CN4292243",
+          "released": "2026-11-30T23:40:26Z",
+          "description": "ACIAR Strategy Day 2026",
+          "agency": "Australian Centre for International Agricultural Research",
+          "agencyAbn": "34864955427",
+          "division": null,
+          "supplier": "QT Canberra",
+          "supplierAbn": "23140595624",
+          "supplierState": "ACT",
+          "value": 14300,
+          "start": "2026-11-22T13:00:00Z",
+          "end": "2026-11-29T13:00:00Z",
+          "unspsc": "93131703",
+          "method": "Limited tender",
+          "amendment": false
+        }
+      },
+      {
+        "dateType": "contractPublished",
+        "ocid": "prod-079c313f493746c48e543cd9866ce47a",
+        "releaseDate": "2026-11-30T00:09:47Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4291905",
+          "awardID": "CN4291905-ae6c6dff00cd41c0a861220e21a9ff67",
+          "dateSigned": "2026-11-29T23:53:57Z",
+          "description": "Recruitment, marketing costs, appointment, and travel expenses (including flights and accommodation) for 3no. of Deputy CEOs;\n\nDeputy CEO Science and Research\nDeputy CEO Growth and Partnerships\nDeputy CEO Corporate\n\n Recruitment, marketing costs, appointment, and travel expenses for the following;\n\nResearch Theme Leaders (x 5 roles)\nHead of People, Culture and Safety\nHead of Finance\nManager of People and Culture\n",
+          "title": "AIMS789",
+          "items": [
+            {
+              "id": "80111700-c04e6dff8179469797eb651bdb7dc595",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "80111700"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-06-11T14:00:00Z",
+            "endDate": "2027-06-27T14:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "598903.33"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4291905-A1",
+              "releaseID": "prod-079c313f493746c48e543cd9866ce47a-468d714a824b33969f0fad35be4c7b15",
+              "amendsReleaseID": "prod-079c313f493746c48e543cd9866ce47a-1a73266520c53b9291aa577313919973"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4291905",
+          "notice": "CN4291905",
+          "released": "2026-11-29T23:53:57Z",
+          "description": "Recruitment, marketing costs, appointment, and travel expenses (including flights and accommodation) for 3no. of Deputy CEOs;\n\nDeputy CEO Science and Research\nDeputy CEO Growth and Partnerships\nDeputy CEO Corporate\n\n Recruitment, marketing costs, appointment, and travel expenses for the following;\n\nResearch Theme Leaders (x 5 roles)\nHead of People, Culture and Safety\nHead of Finance\nManager of People and Culture",
+          "agency": "Australian Institute of Marine Science",
+          "agencyAbn": "78961616230",
+          "division": null,
+          "supplier": "Perrett Laver Pty Limited",
+          "supplierAbn": "18156307550",
+          "supplierState": "NSW",
+          "value": 544457.57,
+          "start": "2026-06-11T14:00:00Z",
+          "end": "2027-06-27T14:00:00Z",
+          "unspsc": "80111700",
           "method": "Limited tender",
           "amendment": false
         }
       },
       {
         "dateType": "contractLastModified",
-        "ocid": "prod-ee4521acf6db4a1c90630ac565605da3",
-        "releaseDate": "2026-11-29T21:24:59Z",
+        "ocid": "prod-148264c09e824487a90909b1aa3cdeeb",
+        "releaseDate": "2026-11-30T23:47:33Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4274705",
-          "awardID": "CN4274705-9b52e9beec044ccf928705e6d7e0f530",
-          "dateSigned": "2026-09-07T04:34:51Z",
-          "description": "Infrastructure Works",
-          "title": "4600094867",
+          "id": "CN4292243",
+          "awardID": "CN4292243-d6c4a25af58c473b890d59642fd3fff6",
+          "dateSigned": "2026-11-30T23:40:26Z",
+          "description": "ACIAR Strategy Day 2026",
+          "title": "C006108",
           "items": [
             {
-              "id": "72100000-9d7e4635b64844cd99be9c6fc922543e",
+              "id": "93131703-4395ea9e66b64157883d645602fdd78b",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "72100000"
+                "id": "93131703"
               }
             }
           ],
           "period": {
-            "startDate": "2026-08-31T14:00:00Z",
-            "endDate": "2028-10-01T13:00:00Z"
+            "startDate": "2026-11-22T13:00:00Z",
+            "endDate": "2026-11-29T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "6066927.90"
+            "amount": "22000.00"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4274705-A1",
-              "releaseID": "prod-ee4521acf6db4a1c90630ac565605da3-92e3ab5265413f42b6dcf7129ca9b569",
-              "amendsReleaseID": "prod-ee4521acf6db4a1c90630ac565605da3-b69694bb85df3eff89647d2893ca80f7"
+              "id": "CN4292243-A1",
+              "releaseID": "prod-148264c09e824487a90909b1aa3cdeeb-cbb48d37ce6a3ea1992ba70a43535ac3",
+              "amendsReleaseID": "prod-148264c09e824487a90909b1aa3cdeeb-b09ac7caa36237d885ff253e2d8d73cb"
             }
           ]
         },
         "previous": {
-          "id": "CN4274705",
-          "notice": "CN4274705",
-          "released": "2026-09-07T04:34:51Z",
-          "description": "Infrastructure Works",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "SEG",
-          "supplier": "PCB CONTRACTORS PTY LTD",
-          "supplierAbn": "29641927353",
-          "supplierState": "WA",
-          "value": 6050000,
-          "start": "2026-08-31T14:00:00Z",
-          "end": "2028-10-01T13:00:00Z",
-          "unspsc": "72100000",
-          "method": "Open tender",
-          "amendment": false
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-2185b2ee90e74629bdbffe0dc6670de8",
-        "releaseDate": "2026-11-29T23:46:18Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4265899",
-          "awardID": "CN4265899-80c82faead984693929bbaa0d9b797fd",
-          "dateSigned": "2026-07-31T05:55:41Z",
-          "description": "Office Furniture",
-          "title": "4610005303",
-          "items": [
-            {
-              "id": "56101500-aba19373376c4e79b4f427ce98681441",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "56101500"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-11-16T13:00:00Z",
-            "endDate": "2027-06-29T14:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "4960000.00"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4265899-A1",
-              "releaseID": "prod-2185b2ee90e74629bdbffe0dc6670de8-8be4d34828883a9194a832fffd8cd4d5",
-              "amendsReleaseID": "prod-2185b2ee90e74629bdbffe0dc6670de8-eb4181ae23523e36a9f5fe52acf206ed"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4265899",
-          "notice": "CN4265899",
-          "released": "2026-11-16T02:51:41Z",
-          "description": "Office Furniture",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "SEG",
-          "supplier": "DIRECT ERGONOMICS PTY LTD",
-          "supplierAbn": "76003840220",
-          "supplierState": "NSW",
-          "value": 4960000,
-          "start": "2026-07-08T14:00:00Z",
-          "end": "2027-06-29T14:00:00Z",
-          "unspsc": "56101500",
-          "method": "Open tender",
+          "id": "CN4292243",
+          "notice": "CN4292243",
+          "released": "2026-11-30T23:47:33Z",
+          "description": "ACIAR Strategy Day 2026",
+          "agency": "Australian Centre for International Agricultural Research",
+          "agencyAbn": "34864955427",
+          "division": null,
+          "supplier": "QT Canberra",
+          "supplierAbn": "23140595624",
+          "supplierState": "ACT",
+          "value": 22000,
+          "start": "2026-11-22T13:00:00Z",
+          "end": "2026-11-29T13:00:00Z",
+          "unspsc": "93131703",
+          "method": "Limited tender",
           "amendment": true
         }
       }
@@ -262,56 +262,56 @@
   },
   "sample": [
     {
-      "id": "CN4284211",
-      "notice": "CN4284211",
-      "released": "2026-10-22T02:47:12Z",
-      "description": "Assessments for Silver Trevally in the SESSF",
-      "agency": "Australian Fisheries Management Authority",
-      "agencyAbn": "81098497517",
-      "division": "Aust Fisheries Management Authority",
-      "supplier": "Department of Primary Industries and Regional Development",
-      "supplierAbn": "19948325463",
-      "supplierState": "NSW",
-      "value": 36656.4,
-      "start": "2026-10-13T13:00:00Z",
-      "end": "2026-11-30T13:00:00Z",
+      "id": "CN4284512",
+      "notice": "CN4284512",
+      "released": "2026-10-25T21:58:35Z",
+      "description": "Support for Australian participation in Pakistan Water Week Conference",
+      "agency": "Australian Centre for International Agricultural Research",
+      "agencyAbn": "34864955427",
+      "division": null,
+      "supplier": "International Water Management Institute",
+      "supplierAbn": null,
+      "supplierState": "Outside Australia",
+      "value": 15000,
+      "start": "2026-10-28T13:00:00Z",
+      "end": "2026-12-01T13:00:00Z",
       "unspsc": "93131703",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4283917",
-      "notice": "CN4283917",
-      "released": "2026-10-21T04:02:53Z",
-      "description": "Training Services",
-      "agency": "Services Australia",
-      "agencyAbn": "90794605008",
-      "division": null,
-      "supplier": "QUEENSLAND UNIVERSITY OF TECHNOLOGY",
-      "supplierAbn": "83791724622",
-      "supplierState": "QLD",
-      "value": 26808.8,
-      "start": "2026-09-30T14:00:00Z",
-      "end": "2026-11-30T13:00:00Z",
-      "unspsc": "86000000",
+      "id": "CN4287095",
+      "notice": "CN4287095",
+      "released": "2026-11-06T00:45:21Z",
+      "description": "Forum Venue Hire",
+      "agency": "Department of Home Affairs",
+      "agencyAbn": "33380054835",
+      "division": "BUSINESS ENABLING SERVICES DIVISION",
+      "supplier": "SHOPPING CENTRE COUNCIL OF",
+      "supplierAbn": "41116804310",
+      "supplierState": "NSW",
+      "value": 39334.85,
+      "start": "2026-11-01T13:00:00Z",
+      "end": "2026-12-01T13:00:00Z",
+      "unspsc": "90111601",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4283628",
-      "notice": "CN4283628",
-      "released": "2026-10-20T03:30:21Z",
-      "description": "Valves",
+      "id": "CN4286162",
+      "notice": "CN4286162",
+      "released": "2026-11-02T04:00:20Z",
+      "description": "Fuel",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
-      "division": "NSSG",
-      "supplier": "NAVANTIA AUSTRALIA PTY LTD",
-      "supplierAbn": "90155020303",
-      "supplierState": "NSW",
-      "value": 16347.83,
-      "start": "2026-09-28T14:00:00Z",
-      "end": "2026-11-30T13:00:00Z",
-      "unspsc": "40140000",
+      "division": "JCG",
+      "supplier": "VIVA ENERGY AUSTRALIA PTY LTD",
+      "supplierAbn": "46004610459",
+      "supplierState": "VIC",
+      "value": 550000,
+      "start": "2026-10-12T13:00:00Z",
+      "end": "2026-12-01T13:00:00Z",
+      "unspsc": "15100000",
       "method": "Limited tender",
       "amendment": false
     }

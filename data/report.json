@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-02T15:09:52Z",
-  "dataUpdated": "2026-12-02T15:09:44Z",
-  "today": "2026-12-03",
+  "generatedAt": "2026-12-03T19:34:48Z",
+  "dataUpdated": "2026-12-03T19:34:37Z",
+  "today": "2026-12-04",
   "ok": true,
   "problems": [],
   "problemCount": 0,
-  "categories": 501,
-  "reports": 501,
-  "reportsWithTitle": 497,
-  "files": 2004,
-  "bytes": 23785393,
-  "seconds": 1.5,
-  "contractsInReports": 43974,
+  "categories": 502,
+  "reports": 502,
+  "reportsWithTitle": 498,
+  "files": 2008,
+  "bytes": 23944218,
+  "seconds": 2.5,
+  "contractsInReports": 44335,
   "medianContracts": 14,
   "categoriesBySize": [
     {
       "contracts": "1 to 9",
-      "categories": 203
+      "categories": 202
     },
     {
       "contracts": "10 to 49",
-      "categories": 185
+      "categories": 186
     },
     {
       "contracts": "50 to 199",
-      "categories": 81
+      "categories": 82
     },
     {
       "contracts": "200 to 999",
@@ -40,78 +40,78 @@
       "code": "80111600",
       "title": "Temporary personnel services",
       "label": "Labour Hire",
-      "contracts": 7126,
-      "suppliers": 937,
+      "contracts": 7154,
+      "suppliers": 945,
       "agencies": 100,
-      "value": 4643399513,
-      "soonCount": 6768,
-      "bytes": 2799978
+      "value": 4659523495,
+      "soonCount": 6781,
+      "bytes": 2811903
     },
     {
       "code": "80120000",
       "title": "Legal services",
       "label": "Legal Services",
-      "contracts": 3454,
-      "suppliers": 563,
+      "contracts": 3489,
+      "suppliers": 566,
       "agencies": 89,
-      "value": 1149296729,
-      "soonCount": 3093,
-      "bytes": 1340937
+      "value": 1155811923,
+      "soonCount": 3117,
+      "bytes": 1353422
     },
     {
       "code": "81110000",
       "title": "Computer services",
       "label": "Labour Hire",
-      "contracts": 2488,
-      "suppliers": 556,
+      "contracts": 2494,
+      "suppliers": 557,
       "agencies": 66,
-      "value": 6341820063,
-      "soonCount": 2364,
-      "bytes": 1016178
+      "value": 6349551934,
+      "soonCount": 2359,
+      "bytes": 1018290
     },
     {
       "code": "43230000",
       "title": "Software",
       "label": "Software",
-      "contracts": 1744,
-      "suppliers": 769,
+      "contracts": 1754,
+      "suppliers": 770,
       "agencies": 87,
-      "value": 1649673798,
-      "soonCount": 1589,
-      "bytes": 817592
+      "value": 1846397230,
+      "soonCount": 1590,
+      "bytes": 821303
     },
     {
       "code": "86000000",
       "title": "Education and Training Services",
       "label": "Training Services",
-      "contracts": 1622,
-      "suppliers": 786,
+      "contracts": 1626,
+      "suppliers": 787,
       "agencies": 87,
-      "value": 2182726948,
+      "value": 2182427606,
       "soonCount": 1399,
-      "bytes": 809209
+      "bytes": 810721
     },
     {
       "code": "80100000",
       "title": "Management advisory services",
       "label": "Management advisory services",
-      "contracts": 1304,
-      "suppliers": 580,
+      "contracts": 1309,
+      "suppliers": 582,
       "agencies": 98,
-      "value": 1624404208,
+      "value": 1625492649,
       "soonCount": 1192,
-      "bytes": 669037
+      "bytes": 671409
     },
     {
       "code": "80161500",
       "title": "Management support services",
       "label": "Project Support Services",
-      "contracts": 1217,
-      "suppliers": 400,
-      "agencies": 46,
-      "value": 4626610358,
-      "soonCount": 1128,
-      "bytes": 519467
+      "contracts": 1226,
+      "suppliers": 402,
+      "agencies": 47,
+      "value": 4682771459,
+      "soonCount": 1133,
+      "bytes": 523070
     },
     {
       "code": "93140000",
@@ -128,23 +128,23 @@
       "code": "72100000",
       "title": "Building construction and support and maintenance and repair services",
       "label": "Project Management",
-      "contracts": 1045,
-      "suppliers": 331,
+      "contracts": 1074,
+      "suppliers": 338,
       "agencies": 43,
-      "value": 10793724314,
-      "soonCount": 837,
-      "bytes": 460006
+      "value": 11370068412,
+      "soonCount": 841,
+      "bytes": 471163
     },
     {
       "code": "43210000",
       "title": "Computer Equipment and Accessories",
       "label": "ICT Equipment",
-      "contracts": 966,
+      "contracts": 974,
       "suppliers": 126,
       "agencies": 55,
-      "value": 1207812954,
-      "soonCount": 734,
-      "bytes": 376860
+      "value": 1208357692,
+      "soonCount": 741,
+      "bytes": 379329
     }
   ],
   "smallest": {

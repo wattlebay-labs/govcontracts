@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-07T00:18:30Z",
-  "dataUpdated": "2026-12-07T00:18:24Z",
+  "generatedAt": "2026-12-08T06:08:25Z",
+  "dataUpdated": "2026-12-08T06:08:20Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-07",
+  "today": "2026-12-08",
   "pages": {
-    "total": 11125,
+    "total": 11187,
     "home": 1,
     "category": 502,
-    "agency": 137,
-    "supplier": 10452,
+    "agency": 138,
+    "supplier": 10513,
     "index": 30,
     "other": 3
   },
-  "directories": 11124,
-  "bytes": 66848509,
+  "directories": 11186,
+  "bytes": 67208952,
   "largestPage": {
     "path": "suppliers/a/index.html",
-    "bytes": 173833
+    "bytes": 174153
   },
-  "seconds": 2.6,
-  "records": 44628,
+  "seconds": 3.2,
+  "records": 44989,
   "contracts": {
-    "count": 44628,
-    "value": 161461946758.11923,
-    "soonCount": 39195,
-    "soonValue": 116475138511.71037
+    "count": 44989,
+    "value": 163352156803.55908,
+    "soonCount": 39255,
+    "soonValue": 116399200571.64027
   },
-  "suppliers": 10452,
-  "agencies": 137,
+  "suppliers": 10513,
+  "agencies": 138,
   "categories": 502,
   "skipped": {
-    "noSupplierAbn": 3447,
+    "noSupplierAbn": 3475,
     "noCategory": 0,
     "noAgency": 0,
     "badEndDate": 23,
@@ -41,71 +41,71 @@
   "months": [
     {
       "ym": "2026-12",
-      "count": 5394,
-      "value": 26233980069.089947
+      "count": 5298,
+      "value": 25723039637.269936
     },
     {
       "ym": "2027-01",
-      "count": 2109,
-      "value": 2161701999.5099993
+      "count": 2112,
+      "value": 2115707481.229998
     },
     {
       "ym": "2027-02",
-      "count": 2129,
-      "value": 2670734997.6200004
+      "count": 2132,
+      "value": 2667174591.2500005
     },
     {
       "ym": "2027-03",
-      "count": 2586,
-      "value": 6288725585.540002
+      "count": 2596,
+      "value": 6291233452.160001
     },
     {
       "ym": "2027-04",
-      "count": 1743,
-      "value": 1954201645.6299982
+      "count": 1752,
+      "value": 1957305986.819998
     },
     {
       "ym": "2027-05",
-      "count": 1855,
-      "value": 4477970436.3099985
+      "count": 1860,
+      "value": 4906510423.769998
     },
     {
       "ym": "2027-06",
-      "count": 15534,
-      "value": 52324649631.33938
+      "count": 15609,
+      "value": 52351706849.84935
     },
     {
       "ym": "2027-07",
-      "count": 1669,
-      "value": 2704221236.699999
+      "count": 1671,
+      "value": 2704514290.449999
     },
     {
       "ym": "2027-08",
-      "count": 1495,
-      "value": 3440618253.770001
+      "count": 1498,
+      "value": 3441106266.270001
     },
     {
       "ym": "2027-09",
       "count": 1752,
-      "value": 6487553812.439988
+      "value": 6487623015.389988
     },
     {
       "ym": "2027-10",
-      "count": 1439,
-      "value": 3850647490.9299974
+      "count": 1449,
+      "value": 3861897999.979998
     },
     {
       "ym": "2027-11",
-      "count": 1328,
-      "value": 3611329252.3700004
+      "count": 1350,
+      "value": 3616980497.09
     },
     {
       "ym": "2027-12",
-      "count": 162,
-      "value": 268804100.46000004
+      "count": 176,
+      "value": 274400080.11
     }
   ],
-  "categoriesWithLabel": 237,
+  "categoriesWithLabel": 236,
   "categoriesWithTitle": 498,
   "categoriesWithoutTitle": [
     {
@@ -144,9 +144,9 @@
         "Community Nursing",
         "Health Technology Assessment"
       ],
-      "count": 570,
-      "soonCount": 491,
-      "soonValue": 10708655472
+      "count": 572,
+      "soonCount": 492,
+      "soonValue": 10708722822
     },
     {
       "code": "93141805",
@@ -159,7 +159,7 @@
       ],
       "count": 226,
       "soonCount": 223,
-      "soonValue": 8104228608
+      "soonValue": 8104262358
     },
     {
       "code": "72100000",
@@ -170,9 +170,9 @@
         "Building Works",
         "Refurbishment Works"
       ],
-      "count": 1091,
+      "count": 1095,
       "soonCount": 846,
-      "soonValue": 7365067384
+      "soonValue": 7365042164
     },
     {
       "code": "81110000",
@@ -183,9 +183,9 @@
         "ICT Labour Hire",
         "ICT Contractor Services"
       ],
-      "count": 2497,
-      "soonCount": 2358,
-      "soonValue": 5649981229
+      "count": 2511,
+      "soonCount": 2349,
+      "soonValue": 5643970184
     },
     {
       "code": "92110000",
@@ -196,9 +196,9 @@
         "Port Services",
         "Support Services"
       ],
-      "count": 153,
-      "soonCount": 123,
-      "soonValue": 5235855213
+      "count": 165,
+      "soonCount": 127,
+      "soonValue": 5247233164
     },
     {
       "code": "25111900",
@@ -210,8 +210,8 @@
         "Ship Parts"
       ],
       "count": 221,
-      "soonCount": 178,
-      "soonValue": 4867067933
+      "soonCount": 175,
+      "soonValue": 4866640193
     },
     {
       "code": "80161500",
@@ -222,9 +222,9 @@
         "Management Support Services",
         "Support Services"
       ],
-      "count": 1233,
-      "soonCount": 1134,
-      "soonValue": 4258618155
+      "count": 1243,
+      "soonCount": 1139,
+      "soonValue": 4340308348
     },
     {
       "code": "80111600",
@@ -235,9 +235,9 @@
         "Temporary Personnel",
         "ICT Labour Hire"
       ],
-      "count": 7199,
-      "soonCount": 6802,
-      "soonValue": 4237371615
+      "count": 7251,
+      "soonCount": 6806,
+      "soonValue": 4237619804
     },
     {
       "code": "43190000",
@@ -248,9 +248,9 @@
         "Communications Devices and Accessories",
         "Communications Equipment"
       ],
-      "count": 227,
+      "count": 230,
       "soonCount": 196,
-      "soonValue": 4157621734
+      "soonValue": 4158043362
     },
     {
       "code": "80131500",
@@ -261,46 +261,46 @@
         "Electorate Office Lease",
         "Property Lease"
       ],
-      "count": 622,
-      "soonCount": 463,
-      "soonValue": 3821232966
+      "count": 636,
+      "soonCount": 465,
+      "soonValue": 3831478276
     }
   ],
   "topAgencies": [
     {
       "name": "Department of Defence",
       "slug": "department-of-defence",
-      "count": 11773,
-      "soonCount": 9425,
-      "soonValue": 60512828391
+      "count": 11925,
+      "soonCount": 9449,
+      "soonValue": 60464756362
     },
     {
       "name": "Department of Employment and Workplace Relations",
       "slug": "department-of-employment-and-workplace-relations",
-      "count": 1338,
-      "soonCount": 1303,
-      "soonValue": 9005159062
+      "count": 1353,
+      "soonCount": 1314,
+      "soonValue": 9007843280
     },
     {
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
-      "count": 1562,
-      "soonCount": 1429,
-      "soonValue": 7512586667
+      "count": 1563,
+      "soonCount": 1425,
+      "soonValue": 7509659813
     },
     {
       "name": "Services Australia",
       "slug": "services-australia",
-      "count": 2420,
-      "soonCount": 2223,
-      "soonValue": 5214507342
+      "count": 2437,
+      "soonCount": 2219,
+      "soonValue": 5215832353
     },
     {
       "name": "Department of Health, Disability and Ageing",
       "slug": "department-of-health-disability-and-ageing",
-      "count": 2039,
-      "soonCount": 1833,
-      "soonValue": 4238019542
+      "count": 2065,
+      "soonCount": 1834,
+      "soonValue": 4241528570
     }
   ]
 }

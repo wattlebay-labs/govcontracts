@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:18:24Z",
+  "generatedAt": "2026-12-08T06:08:20Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,79 +11,195 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 29,
+  "runs": 30,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-07T00:18:08Z",
-    "contractLastModified": "2026-12-07T00:18:08Z",
-    "contractEnd": "2027-12-08T00:00:00Z"
+    "contractPublished": "2026-12-08T06:07:24Z",
+    "contractLastModified": "2026-12-08T06:07:24Z",
+    "contractEnd": "2027-12-09T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-08T00:00:00Z",
-    "target": "2027-12-08T00:00:00Z",
+    "fetchedTo": "2027-12-09T00:00:00Z",
+    "target": "2027-12-09T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 21,
-      "from": "2026-12-05T00:08:50Z",
-      "to": "2026-12-07T00:18:08Z",
+      "releases": 280,
+      "from": "2026-12-06T00:18:08Z",
+      "to": "2026-12-08T06:07:24Z",
       "caughtUp": true,
-      "cursor": "2026-12-07T00:18:08Z"
+      "cursor": "2026-12-08T06:07:24Z"
     },
     "contractLastModified": {
       "windows": 1,
-      "releases": 212,
-      "from": "2026-12-05T00:08:50Z",
-      "to": "2026-12-07T00:18:08Z",
+      "releases": 1176,
+      "from": "2026-12-06T00:18:08Z",
+      "to": "2026-12-08T06:07:24Z",
       "caughtUp": true,
-      "cursor": "2026-12-07T00:18:08Z"
+      "cursor": "2026-12-08T06:07:24Z"
     },
     "contractEnd": {
       "windows": 1,
-      "releases": 61,
-      "from": "2027-12-07T00:00:00Z",
-      "to": "2027-12-08T00:00:00Z",
+      "releases": 36,
+      "from": "2027-12-08T00:00:00Z",
+      "to": "2027-12-09T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-08T00:00:00Z"
+      "cursor": "2027-12-09T00:00:00Z"
     }
   },
-  "requests": 6,
-  "pages": 6,
-  "seconds": 16,
+  "requests": 18,
+  "pages": 18,
+  "seconds": 56,
   "budgetSpent": false,
   "windowsTried": 3,
   "windowsOk": 3,
   "emptyWindows": 0,
-  "largestWindow": 212,
-  "windowsWithMorePages": 1,
-  "contractsBefore": 44571,
-  "contracts": 44628,
-  "contractsEndingWithinHorizon": 39126,
-  "amendedContracts": 14939,
-  "suppliers": 10452,
-  "agencies": 137,
+  "largestWindow": 1176,
+  "windowsWithMorePages": 2,
+  "contractsBefore": 44628,
+  "contracts": 44989,
+  "contractsEndingWithinHorizon": 39239,
+  "amendedContracts": 15041,
+  "suppliers": 10513,
+  "agencies": 138,
   "categories": 502,
-  "totalValue": 161461946758,
+  "totalValue": 163352156804,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 19832556,
+  "bytes": 19994837,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 137,
-      "contractAmendment": 157
+      "contract": 859,
+      "contractAmendment": 633
     },
     "lastModified": {
-      "releases": 212,
-      "amendments": 120,
-      "alsoInPublishedPull": 21,
-      "newToDataset": 19
+      "releases": 1176,
+      "amendments": 614,
+      "alsoInPublishedPull": 280,
+      "newToDataset": 90
     },
     "amendmentSamples": [
+      {
+        "dateType": "contractPublished",
+        "ocid": "prod-b735e921c79b4508b5ca80c8acd55ac8",
+        "releaseDate": "2026-12-07T04:14:01Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4293488",
+          "awardID": "CN4293488-51ed9531b27746ca91fbcd02d7018b16",
+          "dateSigned": "2026-12-07T04:11:37Z",
+          "description": "Native Title System Capability Concept Paper",
+          "title": "PA-2027-0051",
+          "items": [
+            {
+              "id": "80101504-43d7cc8a4c8c408e820c7b272d4ec319",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "80101504"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-11-03T13:00:00Z",
+            "endDate": "2027-11-02T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "25000.00"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4293488-A1",
+              "releaseID": "prod-b735e921c79b4508b5ca80c8acd55ac8-22668be8f2ab35e5b54ba96b32377a45",
+              "amendsReleaseID": "prod-b735e921c79b4508b5ca80c8acd55ac8-913b71f50de036c683defc0b234136db"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4293488",
+          "notice": "CN4293488",
+          "released": "2026-12-07T04:11:37Z",
+          "description": "Native Title System Capability Concept Paper",
+          "agency": "Federal Court of Australia",
+          "agencyAbn": "49110847399",
+          "division": null,
+          "supplier": "Regional Economic Solutions Pty Ltd",
+          "supplierAbn": "60162244644",
+          "supplierState": "QLD",
+          "value": 19800,
+          "start": "2026-11-03T13:00:00Z",
+          "end": "2027-11-02T13:00:00Z",
+          "unspsc": "80101504",
+          "method": "Limited tender",
+          "amendment": false
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-b735e921c79b4508b5ca80c8acd55ac8",
+        "releaseDate": "2026-12-07T04:14:01Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4293488",
+          "awardID": "CN4293488-51ed9531b27746ca91fbcd02d7018b16",
+          "dateSigned": "2026-12-07T04:11:37Z",
+          "description": "Native Title System Capability Concept Paper",
+          "title": "PA-2027-0051",
+          "items": [
+            {
+              "id": "80101504-43d7cc8a4c8c408e820c7b272d4ec319",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "80101504"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-11-03T13:00:00Z",
+            "endDate": "2027-11-02T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "25000.00"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4293488-A1",
+              "releaseID": "prod-b735e921c79b4508b5ca80c8acd55ac8-22668be8f2ab35e5b54ba96b32377a45",
+              "amendsReleaseID": "prod-b735e921c79b4508b5ca80c8acd55ac8-913b71f50de036c683defc0b234136db"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4293488",
+          "notice": "CN4293488",
+          "released": "2026-12-07T04:14:01Z",
+          "description": "Native Title System Capability Concept Paper",
+          "agency": "Federal Court of Australia",
+          "agencyAbn": "49110847399",
+          "division": null,
+          "supplier": "Regional Economic Solutions Pty Ltd",
+          "supplierAbn": "60162244644",
+          "supplierState": "QLD",
+          "value": 25000,
+          "start": "2026-11-03T13:00:00Z",
+          "end": "2027-11-02T13:00:00Z",
+          "unspsc": "80101504",
+          "method": "Limited tender",
+          "amendment": true
+        }
+      },
       {
         "dateType": "contractLastModified",
         "ocid": "prod-9847c1ebc0864dca8c3a30053ae2651d",
@@ -126,7 +242,7 @@
         "previous": {
           "id": "CN4290547",
           "notice": "CN4290547",
-          "released": "2026-11-24T02:34:02Z",
+          "released": "2026-12-06T20:52:44Z",
           "description": "Technical Expertise",
           "agency": "Department of Agriculture, Fisheries and Forestry",
           "agencyAbn": "34190894983",
@@ -134,185 +250,69 @@
           "supplier": "RAY JANE",
           "supplierAbn": "12588639747",
           "supplierState": "NT",
-          "value": 105658.88,
+          "value": 106803.2,
           "start": "2026-11-10T13:00:00Z",
           "end": "2029-05-10T14:00:00Z",
           "unspsc": "80160000",
           "method": "Limited tender",
-          "amendment": false
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-4e9d1a1bd0a84b17b57321d5cd6f869c",
-        "releaseDate": "2026-12-06T23:31:00Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4284542",
-          "awardID": "CN4284542-3a3e433ce6764524bb988c8b18cc497d",
-          "dateSigned": "2026-10-25T23:59:31Z",
-          "description": "Markets - Leadership Workshop Facilitation",
-          "title": "CON/GAUCON/CON006174/3",
-          "items": [
-            {
-              "id": "86000000-5ef2a8af296a4d9b9cc2795235c3b7e2",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "86000000"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-09-20T14:00:00Z",
-            "endDate": "2027-03-30T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "40000.00"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4284542-A1",
-              "releaseID": "prod-4e9d1a1bd0a84b17b57321d5cd6f869c-3f338207f003335bb9aa48c7b934ea41",
-              "amendsReleaseID": "prod-4e9d1a1bd0a84b17b57321d5cd6f869c-14dbfdc135983bcdaff4ba91e6f983c1"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4284542",
-          "notice": "CN4284542",
-          "released": "2026-10-25T23:59:31Z",
-          "description": "Markets - Leadership Workshop Facilitation",
-          "agency": "Australian Securities and Investments Commission",
-          "agencyAbn": "86768265615",
-          "division": "Finance",
-          "supplier": "FISHERFOLK PARTNERS PTY LTD",
-          "supplierAbn": "73625691527",
-          "supplierState": "NSW",
-          "value": 40000,
-          "start": "2026-09-20T14:00:00Z",
-          "end": "2027-03-30T13:00:00Z",
-          "unspsc": "86000000",
-          "method": "Limited tender",
-          "amendment": false
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-7915f39c4ef64858b205fc2a18ecebdb",
-        "releaseDate": "2026-12-06T22:46:53Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4268189",
-          "awardID": "CN4268189-f4bf14c8dd8c4760a10526b35387fafa",
-          "dateSigned": "2026-08-11T03:04:45Z",
-          "description": "26ACMA128 - Data Architect ",
-          "title": "ACMA00000180",
-          "items": [
-            {
-              "id": "80111600-5bc92bb239fb40ebad15a7b731160b19",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "80111600"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-07-19T14:00:00Z",
-            "endDate": "2027-06-29T14:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "373337.53"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4268189-A1",
-              "releaseID": "prod-7915f39c4ef64858b205fc2a18ecebdb-3f309e57709b31f3aaff3d9559059c44",
-              "amendsReleaseID": "prod-7915f39c4ef64858b205fc2a18ecebdb-97220fca2ef03d9a8f157d2bac424419"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4268189",
-          "notice": "CN4268189",
-          "released": "2026-08-11T03:04:45Z",
-          "description": "26ACMA128 - Data Architect",
-          "agency": "Australian Communications and Media Authority",
-          "agencyAbn": "55386169386",
-          "division": null,
-          "supplier": "Data Division Pty Ltd",
-          "supplierAbn": "68688586487",
-          "supplierState": "ACT",
-          "value": 176757.15,
-          "start": "2026-07-19T14:00:00Z",
-          "end": "2027-06-29T14:00:00Z",
-          "unspsc": "80111600",
-          "method": "Open tender",
-          "amendment": false
+          "amendment": true
         }
       }
     ]
   },
   "sample": [
     {
-      "id": "CN4283233",
-      "notice": "CN4283233",
-      "released": "2026-10-19T02:57:59Z",
+      "id": "CN4286368",
+      "notice": "CN4286368",
+      "released": "2026-11-03T02:42:47Z",
       "description": "Watercraft Spare Parts",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
       "division": "NSSG",
-      "supplier": "SOFRACO ENGINEERING SYSTEMS PTY LTD",
-      "supplierAbn": "29003569560",
+      "supplier": "ZF SERVICES AUSTRALIA PTY LTD",
+      "supplierAbn": "45003176323",
       "supplierState": "NSW",
-      "value": 17448.2,
-      "start": "2026-10-12T13:00:00Z",
-      "end": "2026-12-07T13:00:00Z",
+      "value": 22432.3,
+      "start": "2026-10-20T13:00:00Z",
+      "end": "2026-12-08T13:00:00Z",
       "unspsc": "25111900",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4289099",
-      "notice": "CN4289099",
-      "released": "2026-11-16T04:10:16Z",
-      "description": "Oil",
+      "id": "CN4289121",
+      "notice": "CN4289121",
+      "released": "2026-11-16T04:30:38Z",
+      "description": "Software Support Services",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
-      "division": "NSSG",
-      "supplier": "CLEAN OIL SERVICES PTY LTD",
-      "supplierAbn": "89058024936",
-      "supplierState": "QLD",
-      "value": 75570,
-      "start": "2026-10-27T13:00:00Z",
-      "end": "2026-12-07T13:00:00Z",
-      "unspsc": "40160000",
+      "division": "CASG",
+      "supplier": "AMNESIUM PTY LTD",
+      "supplierAbn": "63608314978",
+      "supplierState": "ACT",
+      "value": 20771.19,
+      "start": "2026-11-05T13:00:00Z",
+      "end": "2026-12-08T13:00:00Z",
+      "unspsc": "81112200",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4288970",
-      "notice": "CN4288970",
-      "released": "2026-11-16T04:08:56Z",
-      "description": "Pump Assembly",
+      "id": "CN4288961",
+      "notice": "CN4288961",
+      "released": "2026-11-16T04:08:53Z",
+      "description": "Lubricating Oils",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
-      "division": "NSSG",
-      "supplier": "ENERGY POWER SYSTEMS AUSTRALIA PTY LTD",
-      "supplierAbn": "80055274514",
-      "supplierState": "WA",
-      "value": 30250,
-      "start": "2026-11-09T13:00:00Z",
-      "end": "2026-12-07T13:00:00Z",
-      "unspsc": "25111900",
-      "method": "Limited tender",
+      "division": "JCG",
+      "supplier": "AVIATION FLUIDS SUPPLY PTY LTD",
+      "supplierAbn": "17072240496",
+      "supplierState": "VIC",
+      "value": 35612.94,
+      "start": "2026-11-10T13:00:00Z",
+      "end": "2026-12-08T13:00:00Z",
+      "unspsc": "15120000",
+      "method": "Open tender",
       "amendment": false
     }
   ]

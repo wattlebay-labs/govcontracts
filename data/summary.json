@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:41:05Z",
+  "generatedAt": "2026-12-11T09:17:31Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,133 +11,191 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 32,
+  "runs": 33,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-10T07:40:07Z",
-    "contractLastModified": "2026-12-10T07:40:07Z",
-    "contractEnd": "2027-12-11T00:00:00Z"
+    "contractPublished": "2026-12-11T09:15:59Z",
+    "contractLastModified": "2026-12-11T09:15:59Z",
+    "contractEnd": "2027-12-12T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-11T00:00:00Z",
-    "target": "2027-12-11T00:00:00Z",
+    "fetchedTo": "2027-12-12T00:00:00Z",
+    "target": "2027-12-12T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 393,
-      "from": "2026-12-08T03:47:25Z",
-      "to": "2026-12-10T07:40:07Z",
+      "releases": 524,
+      "from": "2026-12-09T07:40:07Z",
+      "to": "2026-12-11T09:15:59Z",
       "caughtUp": true,
-      "cursor": "2026-12-10T07:40:07Z"
+      "cursor": "2026-12-11T09:15:59Z"
     },
     "contractLastModified": {
       "windows": 1,
-      "releases": 1254,
-      "from": "2026-12-08T03:47:25Z",
-      "to": "2026-12-10T07:40:07Z",
+      "releases": 2114,
+      "from": "2026-12-09T07:40:07Z",
+      "to": "2026-12-11T09:15:59Z",
       "caughtUp": true,
-      "cursor": "2026-12-10T07:40:07Z"
+      "cursor": "2026-12-11T09:15:59Z"
     },
     "contractEnd": {
       "windows": 1,
-      "releases": 32,
-      "from": "2027-12-10T00:00:00Z",
-      "to": "2027-12-11T00:00:00Z",
+      "releases": 34,
+      "from": "2027-12-11T00:00:00Z",
+      "to": "2027-12-12T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-11T00:00:00Z"
+      "cursor": "2027-12-12T00:00:00Z"
     }
   },
-  "requests": 20,
-  "pages": 20,
-  "seconds": 57,
+  "requests": 31,
+  "pages": 31,
+  "seconds": 92,
   "budgetSpent": false,
   "windowsTried": 3,
   "windowsOk": 3,
   "emptyWindows": 0,
-  "largestWindow": 1254,
+  "largestWindow": 2114,
   "windowsWithMorePages": 2,
-  "contractsBefore": 45104,
-  "contracts": 45513,
-  "contractsEndingWithinHorizon": 39416,
-  "amendedContracts": 15201,
-  "suppliers": 10571,
+  "contractsBefore": 45513,
+  "contracts": 45807,
+  "contractsEndingWithinHorizon": 39412,
+  "amendedContracts": 15299,
+  "suppliers": 10621,
   "agencies": 138,
   "categories": 503,
-  "totalValue": 166408776317,
+  "totalValue": 170681128495,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 20224879,
+  "bytes": 20356622,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 1074,
-      "contractAmendment": 605
+      "contract": 1575,
+      "contractAmendment": 1097
     },
     "lastModified": {
-      "releases": 1254,
-      "amendments": 592,
-      "alsoInPublishedPull": 393,
-      "newToDataset": 74
+      "releases": 2114,
+      "amendments": 1086,
+      "alsoInPublishedPull": 524,
+      "newToDataset": 55
     },
     "amendmentSamples": [
       {
-        "dateType": "contractLastModified",
-        "ocid": "prod-0d859a9692ea4139a59c9b7a8cbc9ca9",
-        "releaseDate": "2026-12-08T21:30:46Z",
+        "dateType": "contractPublished",
+        "ocid": "prod-876a0ea194354592a512135995945c75",
+        "releaseDate": "2026-12-11T04:38:04Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4292141",
-          "awardID": "CN4292141-d61e792a7f954ae3b27184a884dba255",
-          "dateSigned": "2026-11-30T05:58:44Z",
-          "description": "Ground Handling",
-          "title": "3000950518",
+          "id": "CN4286285",
+          "awardID": "CN4286285-3374b2914fb74827b65f43a20c9a14e4",
+          "dateSigned": "2026-12-11T03:44:50Z",
+          "description": "JFrog Saas ProX",
+          "title": "SCO003008",
           "items": [
             {
-              "id": "81112201-e809f277272341e8adfc41e6ac911668",
+              "id": "81111500-ac295a627f1a498db87aed645b1a3c87",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "81112201"
+                "id": "81111500"
               }
             }
           ],
           "period": {
-            "startDate": "2026-10-02T14:00:00Z",
-            "endDate": "2027-10-02T14:00:00Z"
+            "startDate": "2026-11-09T13:00:00Z",
+            "endDate": "2027-11-08T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "40039.99"
+            "amount": "42000.00"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4292141-A1",
-              "releaseID": "prod-0d859a9692ea4139a59c9b7a8cbc9ca9-ea9af343398332a28e428be3257444bc",
-              "amendsReleaseID": "prod-0d859a9692ea4139a59c9b7a8cbc9ca9-2322302b74e337028065b500693decf5"
+              "id": "CN4286285-A1",
+              "releaseID": "prod-876a0ea194354592a512135995945c75-564ba2b6ebe1345f9687f19925da9eb5",
+              "amendsReleaseID": "prod-876a0ea194354592a512135995945c75-bfc91324364e3166b01a02a82bf181e3"
             }
           ]
         },
         "previous": {
-          "id": "CN4292141",
-          "notice": "CN4292141",
-          "released": "2026-12-08T21:30:46Z",
-          "description": "Ground Handling",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "AIRF",
-          "supplier": "SA ADBM",
+          "id": "CN4286285",
+          "notice": "CN4286285",
+          "released": "2026-12-11T03:44:50Z",
+          "description": "JFrog Saas ProX",
+          "agency": "Australian Financial Security Authority",
+          "agencyAbn": "63384330717",
+          "division": null,
+          "supplier": "JFrog Ltd",
           "supplierAbn": null,
           "supplierState": "Outside Australia",
-          "value": 40039.99,
-          "start": "2026-10-02T14:00:00Z",
-          "end": "2027-10-02T14:00:00Z",
-          "unspsc": "81112201",
+          "value": 39071.1,
+          "start": "2026-11-09T13:00:00Z",
+          "end": "2027-11-08T13:00:00Z",
+          "unspsc": "81111500",
+          "method": "Limited tender",
+          "amendment": false
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-876a0ea194354592a512135995945c75",
+        "releaseDate": "2026-12-11T04:38:04Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4286285",
+          "awardID": "CN4286285-3374b2914fb74827b65f43a20c9a14e4",
+          "dateSigned": "2026-12-11T03:44:50Z",
+          "description": "JFrog Saas ProX",
+          "title": "SCO003008",
+          "items": [
+            {
+              "id": "81111500-ac295a627f1a498db87aed645b1a3c87",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "81111500"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-11-09T13:00:00Z",
+            "endDate": "2027-11-08T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "42000.00"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4286285-A1",
+              "releaseID": "prod-876a0ea194354592a512135995945c75-564ba2b6ebe1345f9687f19925da9eb5",
+              "amendsReleaseID": "prod-876a0ea194354592a512135995945c75-bfc91324364e3166b01a02a82bf181e3"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4286285",
+          "notice": "CN4286285",
+          "released": "2026-12-11T04:38:04Z",
+          "description": "JFrog Saas ProX",
+          "agency": "Australian Financial Security Authority",
+          "agencyAbn": "63384330717",
+          "division": null,
+          "supplier": "JFrog Ltd",
+          "supplierAbn": null,
+          "supplierState": "Outside Australia",
+          "value": 42000,
+          "start": "2026-11-09T13:00:00Z",
+          "end": "2027-11-08T13:00:00Z",
+          "unspsc": "81111500",
           "method": "Limited tender",
           "amendment": true
         }
@@ -184,7 +242,7 @@
         "previous": {
           "id": "CN4291602",
           "notice": "CN4291602",
-          "released": "2026-11-27T05:24:51Z",
+          "released": "2026-12-10T02:28:27Z",
           "description": "Watercraft Maintenance",
           "agency": "Department of Defence",
           "agencyAbn": "62950639680",
@@ -192,126 +250,68 @@
           "supplier": "FRANMARINE UNDERWATER SERVICES",
           "supplierAbn": "81059653459",
           "supplierState": "WA",
-          "value": 189768.16,
+          "value": 218522.82,
           "start": "2026-11-30T13:00:00Z",
           "end": "2027-06-29T14:00:00Z",
           "unspsc": "81112201",
           "method": "Limited tender",
-          "amendment": false
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-cf43caf964bc40d598867b2a71c79f4e",
-        "releaseDate": "2026-12-10T00:58:18Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4291376",
-          "awardID": "CN4291376-851a9788519740cda03c7ec7c74c6a6a",
-          "dateSigned": "2026-11-27T01:00:56Z",
-          "description": "Repair Services",
-          "title": "3000719301",
-          "items": [
-            {
-              "id": "39120000-65217e4d34cb4ebe941a8679e1bf68a3",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "39120000"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-11-29T13:00:00Z",
-            "endDate": "2027-03-02T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "90902.28"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4291376-A1",
-              "releaseID": "prod-cf43caf964bc40d598867b2a71c79f4e-48791c3613a03af191f7c92cb2cddb7f",
-              "amendsReleaseID": "prod-cf43caf964bc40d598867b2a71c79f4e-e31e2239a8963c81869197a9620ddd4b"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4291376",
-          "notice": "CN4291376",
-          "released": "2026-11-27T01:00:56Z",
-          "description": "Repair Services",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "CASG",
-          "supplier": "GASTOPS LTD",
-          "supplierAbn": null,
-          "supplierState": "Outside Australia",
-          "value": 165800.31,
-          "start": "2026-11-29T13:00:00Z",
-          "end": "2027-03-02T13:00:00Z",
-          "unspsc": "39120000",
-          "method": "Limited tender",
-          "amendment": false
+          "amendment": true
         }
       }
     ]
   },
   "sample": [
     {
-      "id": "CN4284071",
-      "notice": "CN4284071",
-      "released": "2026-10-21T05:19:41Z",
-      "description": "Program Review",
-      "agency": "Department of Foreign Affairs and Trade",
-      "agencyAbn": "47065634525",
-      "division": "FINANCE DIVISION",
-      "supplier": "Strategic Development Group Pty Ltd",
-      "supplierAbn": "39158001775",
-      "supplierState": "NSW",
-      "value": 152131.52,
-      "start": "2026-10-13T13:00:00Z",
-      "end": "2026-12-10T13:00:00Z",
-      "unspsc": "80100000",
+      "id": "CN4286346",
+      "notice": "CN4286346",
+      "released": "2026-11-03T02:42:41Z",
+      "description": "Sheet Metal",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "CASG",
+      "supplier": "AIRPORT METALS (AUSTRALIA)",
+      "supplierAbn": "35158709794",
+      "supplierState": "VIC",
+      "value": 16401,
+      "start": "2026-11-01T13:00:00Z",
+      "end": "2026-12-11T13:00:00Z",
+      "unspsc": "73120000",
+      "method": "Limited tender",
+      "amendment": false
+    },
+    {
+      "id": "CN4282701",
+      "notice": "CN4282701",
+      "released": "2026-10-14T23:09:50Z",
+      "description": "ICT Support Services",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "CASG",
+      "supplier": "TELSTRA LIMITED",
+      "supplierAbn": "64086174781",
+      "supplierState": "VIC",
+      "value": 12053.25,
+      "start": "2026-10-12T13:00:00Z",
+      "end": "2026-12-11T13:00:00Z",
+      "unspsc": "43200000",
       "method": "Open tender",
       "amendment": false
     },
     {
-      "id": "CN4255906",
-      "notice": "CN4255906",
-      "released": "2026-11-20T01:27:50Z",
-      "description": "CER Greenhouse and Energy Audit Program 2025-26",
-      "agency": "Clean Energy Regulator",
-      "agencyAbn": "72321984210",
-      "division": "Corporate",
-      "supplier": "Deloitte Touche Tohmatsu",
-      "supplierAbn": "74490121060",
-      "supplierState": "NSW",
-      "value": 123294,
-      "start": "2026-06-24T14:00:00Z",
-      "end": "2026-12-10T13:00:00Z",
-      "unspsc": "77101800",
-      "method": "Open tender",
-      "amendment": true
-    },
-    {
-      "id": "CN4281002",
-      "notice": "CN4281002",
-      "released": "2026-10-23T03:20:09Z",
-      "description": "Daily trial transcripts",
-      "agency": "Office of the Director of Public Prosecutions",
-      "agencyAbn": "41036606436",
-      "division": null,
-      "supplier": "Courts Administration Authority",
-      "supplierAbn": "65469760681",
-      "supplierState": "SA",
-      "value": 19500,
-      "start": "2026-11-08T13:00:00Z",
-      "end": "2026-12-10T13:00:00Z",
-      "unspsc": "82111603",
+      "id": "CN4280336",
+      "notice": "CN4280336",
+      "released": "2026-10-02T05:16:28Z",
+      "description": "Infrastructure Support Services",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "AIRF",
+      "supplier": "BPAC TRADING PTY LTD",
+      "supplierAbn": "37694605313",
+      "supplierState": "WA",
+      "value": 4500000,
+      "start": "2026-09-21T14:00:00Z",
+      "end": "2026-12-11T13:00:00Z",
+      "unspsc": "72100000",
       "method": "Limited tender",
       "amendment": false
     }

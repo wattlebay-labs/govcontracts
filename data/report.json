@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T09:17:43Z",
-  "dataUpdated": "2026-12-11T09:17:30Z",
-  "today": "2026-12-11",
+  "generatedAt": "2026-12-12T09:40:43Z",
+  "dataUpdated": "2026-12-12T09:40:29Z",
+  "today": "2026-12-12",
   "ok": true,
   "problems": [],
   "problemCount": 0,
@@ -9,18 +9,18 @@
   "reports": 503,
   "reportsWithTitle": 499,
   "files": 2012,
-  "bytes": 24598013,
-  "seconds": 2.1,
-  "contractsInReports": 45807,
+  "bytes": 24631970,
+  "seconds": 2.6,
+  "contractsInReports": 45879,
   "medianContracts": 15,
   "categoriesBySize": [
     {
       "contracts": "1 to 9",
-      "categories": 200
+      "categories": 199
     },
     {
       "contracts": "10 to 49",
-      "categories": 186
+      "categories": 187
     },
     {
       "contracts": "50 to 199",
@@ -40,23 +40,23 @@
       "code": "80111600",
       "title": "Temporary personnel services",
       "label": "Labour Hire",
-      "contracts": 7345,
-      "suppliers": 961,
+      "contracts": 7350,
+      "suppliers": 962,
       "agencies": 101,
-      "value": 4745477423,
-      "soonCount": 6851,
-      "bytes": 2881617
+      "value": 4749306705,
+      "soonCount": 6845,
+      "bytes": 2883495
     },
     {
       "code": "80120000",
       "title": "Legal services",
       "label": "Legal Services",
-      "contracts": 3598,
-      "suppliers": 585,
+      "contracts": 3601,
+      "suppliers": 586,
       "agencies": 89,
-      "value": 1186965081,
-      "soonCount": 3146,
-      "bytes": 1393684
+      "value": 1187265081,
+      "soonCount": 3141,
+      "bytes": 1394733
     },
     {
       "code": "81110000",
@@ -67,62 +67,62 @@
       "agencies": 66,
       "value": 6544670479,
       "soonCount": 2352,
-      "bytes": 1030654
+      "bytes": 1030655
     },
     {
       "code": "43230000",
       "title": "Software",
       "label": "Software",
-      "contracts": 1807,
+      "contracts": 1810,
       "suppliers": 787,
       "agencies": 87,
-      "value": 2105044361,
-      "soonCount": 1598,
-      "bytes": 843089
+      "value": 2194852633,
+      "soonCount": 1593,
+      "bytes": 844072
     },
     {
       "code": "86000000",
       "title": "Education and Training Services",
       "label": "Training Services",
-      "contracts": 1684,
-      "suppliers": 806,
+      "contracts": 1685,
+      "suppliers": 807,
       "agencies": 88,
-      "value": 2245280580,
-      "soonCount": 1418,
-      "bytes": 834776
+      "value": 2245300734,
+      "soonCount": 1394,
+      "bytes": 834978
     },
     {
       "code": "80100000",
       "title": "Management advisory services",
       "label": "Management advisory services",
-      "contracts": 1370,
-      "suppliers": 602,
+      "contracts": 1372,
+      "suppliers": 603,
       "agencies": 98,
-      "value": 1685870988,
-      "soonCount": 1214,
-      "bytes": 698604
+      "value": 1686999468,
+      "soonCount": 1202,
+      "bytes": 699304
     },
     {
       "code": "80161500",
       "title": "Management support services",
       "label": "Project Support Services",
-      "contracts": 1255,
-      "suppliers": 408,
+      "contracts": 1257,
+      "suppliers": 410,
       "agencies": 50,
-      "value": 4799258343,
-      "soonCount": 1143,
-      "bytes": 534647
+      "value": 4805893076,
+      "soonCount": 1141,
+      "bytes": 535826
     },
     {
       "code": "72100000",
       "title": "Building construction and support and maintenance and repair services",
       "label": "Project Management",
-      "contracts": 1151,
+      "contracts": 1154,
       "suppliers": 354,
       "agencies": 44,
-      "value": 13437971155,
-      "soonCount": 855,
-      "bytes": 501739
+      "value": 13443867654,
+      "soonCount": 853,
+      "bytes": 502658
     },
     {
       "code": "93140000",
@@ -139,12 +139,12 @@
       "code": "43210000",
       "title": "Computer Equipment and Accessories",
       "label": "ICT Equipment",
-      "contracts": 1018,
+      "contracts": 1021,
       "suppliers": 127,
       "agencies": 57,
-      "value": 1243295130,
-      "soonCount": 758,
-      "bytes": 394708
+      "value": 1243523998,
+      "soonCount": 754,
+      "bytes": 395728
     }
   ],
   "smallest": {

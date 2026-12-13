@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T09:40:43Z",
-  "dataUpdated": "2026-12-12T09:40:29Z",
-  "today": "2026-12-12",
+  "generatedAt": "2026-12-13T07:35:42Z",
+  "dataUpdated": "2026-12-13T07:35:32Z",
+  "today": "2026-12-13",
   "ok": true,
   "problems": [],
   "problemCount": 0,
@@ -9,9 +9,9 @@
   "reports": 503,
   "reportsWithTitle": 499,
   "files": 2012,
-  "bytes": 24631970,
-  "seconds": 2.6,
-  "contractsInReports": 45879,
+  "bytes": 24636974,
+  "seconds": 2.1,
+  "contractsInReports": 45892,
   "medianContracts": 15,
   "categoriesBySize": [
     {
@@ -40,12 +40,12 @@
       "code": "80111600",
       "title": "Temporary personnel services",
       "label": "Labour Hire",
-      "contracts": 7350,
+      "contracts": 7351,
       "suppliers": 962,
       "agencies": 101,
-      "value": 4749306705,
-      "soonCount": 6845,
-      "bytes": 2883495
+      "value": 4750065914,
+      "soonCount": 6846,
+      "bytes": 2883851
     },
     {
       "code": "80120000",
@@ -55,8 +55,8 @@
       "suppliers": 586,
       "agencies": 89,
       "value": 1187265081,
-      "soonCount": 3141,
-      "bytes": 1394733
+      "soonCount": 3136,
+      "bytes": 1394652
     },
     {
       "code": "81110000",
@@ -66,19 +66,19 @@
       "suppliers": 564,
       "agencies": 66,
       "value": 6544670479,
-      "soonCount": 2352,
-      "bytes": 1030655
+      "soonCount": 2351,
+      "bytes": 1030620
     },
     {
       "code": "43230000",
       "title": "Software",
       "label": "Software",
-      "contracts": 1810,
+      "contracts": 1812,
       "suppliers": 787,
       "agencies": 87,
-      "value": 2194852633,
-      "soonCount": 1593,
-      "bytes": 844072
+      "value": 2194999121,
+      "soonCount": 1590,
+      "bytes": 844681
     },
     {
       "code": "86000000",
@@ -88,8 +88,8 @@
       "suppliers": 807,
       "agencies": 88,
       "value": 2245300734,
-      "soonCount": 1394,
-      "bytes": 834978
+      "soonCount": 1398,
+      "bytes": 835023
     },
     {
       "code": "80100000",
@@ -117,12 +117,12 @@
       "code": "72100000",
       "title": "Building construction and support and maintenance and repair services",
       "label": "Project Management",
-      "contracts": 1154,
+      "contracts": 1157,
       "suppliers": 354,
       "agencies": 44,
-      "value": 13443867654,
-      "soonCount": 853,
-      "bytes": 502658
+      "value": 13474611589,
+      "soonCount": 852,
+      "bytes": 503565
     },
     {
       "code": "93140000",
@@ -143,8 +143,8 @@
       "suppliers": 127,
       "agencies": 57,
       "value": 1243523998,
-      "soonCount": 754,
-      "bytes": 395728
+      "soonCount": 756,
+      "bytes": 395750
     }
   ],
   "smallest": {

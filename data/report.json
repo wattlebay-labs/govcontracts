@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T00:09:45Z",
-  "dataUpdated": "2026-12-17T00:09:33Z",
-  "today": "2026-12-17",
+  "generatedAt": "2026-12-17T22:09:39Z",
+  "dataUpdated": "2026-12-17T22:09:24Z",
+  "today": "2026-12-18",
   "ok": true,
   "problems": [],
   "problemCount": 0,
@@ -9,9 +9,9 @@
   "reports": 503,
   "reportsWithTitle": 499,
   "files": 2012,
-  "bytes": 25089018,
-  "seconds": 1.9,
-  "contractsInReports": 46974,
+  "bytes": 25165916,
+  "seconds": 2.6,
+  "contractsInReports": 47152,
   "medianContracts": 15,
   "categoriesBySize": [
     {
@@ -40,89 +40,89 @@
       "code": "80111600",
       "title": "Temporary personnel services",
       "label": "Labour Hire",
-      "contracts": 7514,
-      "suppliers": 969,
+      "contracts": 7537,
+      "suppliers": 971,
       "agencies": 101,
-      "value": 4823060685,
-      "soonCount": 6899,
-      "bytes": 2939083
+      "value": 4834969963,
+      "soonCount": 6906,
+      "bytes": 2947802
     },
     {
       "code": "80120000",
       "title": "Legal services",
       "label": "Legal Services",
-      "contracts": 3701,
+      "contracts": 3706,
       "suppliers": 602,
       "agencies": 89,
-      "value": 1202638468,
-      "soonCount": 3168,
-      "bytes": 1432589
+      "value": 1203053680,
+      "soonCount": 3173,
+      "bytes": 1434282
     },
     {
       "code": "81110000",
       "title": "Computer services",
       "label": "Labour Hire",
-      "contracts": 2545,
+      "contracts": 2549,
       "suppliers": 567,
       "agencies": 66,
-      "value": 6564503705,
+      "value": 6569825059,
       "soonCount": 2347,
-      "bytes": 1037652
+      "bytes": 1039344
     },
     {
       "code": "43230000",
       "title": "Software",
       "label": "Software",
-      "contracts": 1849,
+      "contracts": 1851,
       "suppliers": 798,
       "agencies": 87,
-      "value": 2259139993,
-      "soonCount": 1595,
-      "bytes": 859378
+      "value": 2260075714,
+      "soonCount": 1593,
+      "bytes": 860005
     },
     {
       "code": "86000000",
       "title": "Education and Training Services",
       "label": "Training Services",
-      "contracts": 1702,
+      "contracts": 1703,
       "suppliers": 813,
       "agencies": 88,
-      "value": 2252333283,
-      "soonCount": 1389,
-      "bytes": 842280
+      "value": 2252352236,
+      "soonCount": 1397,
+      "bytes": 842865
     },
     {
       "code": "80100000",
       "title": "Management advisory services",
       "label": "Management advisory services",
-      "contracts": 1406,
-      "suppliers": 615,
+      "contracts": 1409,
+      "suppliers": 616,
       "agencies": 98,
-      "value": 1698397588,
-      "soonCount": 1215,
-      "bytes": 715433
+      "value": 1699499673,
+      "soonCount": 1218,
+      "bytes": 716720
     },
     {
       "code": "80161500",
       "title": "Management support services",
       "label": "Project Support Services",
-      "contracts": 1275,
+      "contracts": 1276,
       "suppliers": 412,
       "agencies": 49,
-      "value": 5104103069,
+      "value": 5104376881,
       "soonCount": 1148,
-      "bytes": 542294
+      "bytes": 542642
     },
     {
       "code": "72100000",
       "title": "Building construction and support and maintenance and repair services",
       "label": "Project Management",
-      "contracts": 1187,
-      "suppliers": 359,
+      "contracts": 1203,
+      "suppliers": 363,
       "agencies": 45,
-      "value": 13599388501,
-      "soonCount": 861,
-      "bytes": 515033
+      "value": 19804004321,
+      "soonCount": 856,
+      "bytes": 521294
     },
     {
       "code": "93140000",
@@ -139,12 +139,12 @@
       "code": "43210000",
       "title": "Computer Equipment and Accessories",
       "label": "ICT Equipment",
-      "contracts": 1059,
+      "contracts": 1067,
       "suppliers": 133,
       "agencies": 57,
-      "value": 1261326862,
-      "soonCount": 773,
-      "bytes": 409245
+      "value": 1271149070,
+      "soonCount": 777,
+      "bytes": 412010
     }
   ],
   "smallest": {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:09:24Z",
+  "generatedAt": "2026-12-18T22:02:57Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,307 +11,305 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 40,
+  "runs": 41,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-17T22:08:28Z",
-    "contractLastModified": "2026-12-17T22:08:28Z",
-    "contractEnd": "2027-12-18T00:00:00Z"
+    "contractPublished": "2026-12-18T22:01:50Z",
+    "contractLastModified": "2026-12-18T22:01:50Z",
+    "contractEnd": "2027-12-19T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-18T00:00:00Z",
-    "target": "2027-12-18T00:00:00Z",
+    "fetchedTo": "2027-12-19T00:00:00Z",
+    "target": "2027-12-19T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 438,
-      "from": "2026-12-16T00:08:36Z",
-      "to": "2026-12-17T22:08:28Z",
+      "releases": 466,
+      "from": "2026-12-16T22:08:28Z",
+      "to": "2026-12-18T22:01:50Z",
       "caughtUp": true,
-      "cursor": "2026-12-17T22:08:28Z"
+      "cursor": "2026-12-18T22:01:50Z"
     },
     "contractLastModified": {
       "windows": 1,
       "releases": 1231,
-      "from": "2026-12-16T00:08:36Z",
-      "to": "2026-12-17T22:08:28Z",
+      "from": "2026-12-16T22:08:28Z",
+      "to": "2026-12-18T22:01:50Z",
       "caughtUp": true,
-      "cursor": "2026-12-17T22:08:28Z"
+      "cursor": "2026-12-18T22:01:50Z"
     },
     "contractEnd": {
-      "windows": 0,
-      "releases": 0,
+      "windows": 1,
+      "releases": 123,
       "from": "2027-12-18T00:00:00Z",
-      "to": "2027-12-18T00:00:00Z",
+      "to": "2027-12-19T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-18T00:00:00Z"
+      "cursor": "2027-12-19T00:00:00Z"
     }
   },
-  "requests": 20,
-  "pages": 20,
-  "seconds": 56,
+  "requests": 23,
+  "pages": 23,
+  "seconds": 67,
   "budgetSpent": false,
-  "windowsTried": 2,
-  "windowsOk": 2,
+  "windowsTried": 3,
+  "windowsOk": 3,
   "emptyWindows": 0,
   "largestWindow": 1231,
-  "windowsWithMorePages": 2,
-  "contractsBefore": 46974,
-  "contracts": 47152,
-  "contractsEndingWithinHorizon": 39530,
-  "amendedContracts": 15662,
-  "suppliers": 10764,
+  "windowsWithMorePages": 3,
+  "contractsBefore": 47152,
+  "contracts": 47379,
+  "contractsEndingWithinHorizon": 39628,
+  "amendedContracts": 15716,
+  "suppliers": 10793,
   "agencies": 138,
   "categories": 503,
-  "totalValue": 181987371528,
+  "totalValue": 182088359899,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 20944180,
+  "bytes": 21045589,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 1064,
-      "contractAmendment": 605
+      "contract": 1155,
+      "contractAmendment": 665
     },
     "lastModified": {
       "releases": 1231,
-      "amendments": 605,
-      "alsoInPublishedPull": 438,
-      "newToDataset": 40
+      "amendments": 568,
+      "alsoInPublishedPull": 466,
+      "newToDataset": 17
     },
     "amendmentSamples": [
       {
-        "dateType": "contractLastModified",
-        "ocid": "prod-8e6d9a80002b402dbee6764936e2cdd0",
-        "releaseDate": "2026-12-16T23:34:07Z",
+        "dateType": "contractPublished",
+        "ocid": "prod-6b1a877e986344e4941e6df890352417",
+        "releaseDate": "2026-12-18T06:28:50Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4293675",
-          "awardID": "CN4293675-d9ecbaef5fad4861becf565dcf17e53b",
-          "dateSigned": "2026-12-10T03:15:45Z",
-          "description": "Training Services",
-          "title": "FMCS87483",
+          "id": "CN4294346",
+          "awardID": "CN4294346-f9d81556bbc74e219e0804cb4ee02884",
+          "dateSigned": "2026-12-18T06:24:50Z",
+          "description": "Provision of International Banking Data",
           "items": [
             {
-              "id": "86000000-05765ec5c8634cc3a61e491222a5a7fa",
+              "id": "81112000-72f8707d9be94ba6b26920c5985c3a9b",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "86000000"
+                "id": "81112000"
               }
             }
           ],
           "period": {
-            "startDate": "2026-11-11T13:00:00Z",
-            "endDate": "2026-11-11T13:00:00Z"
+            "startDate": "2021-11-11T13:00:00Z",
+            "endDate": "2026-11-10T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "15927.00"
+            "amount": "815600.00"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4293675-A1",
-              "releaseID": "prod-8e6d9a80002b402dbee6764936e2cdd0-e94afb714d0738f4be4bda372768a0fd",
-              "amendsReleaseID": "prod-8e6d9a80002b402dbee6764936e2cdd0-050c63a090e9367282755f3231c06582"
+              "id": "CN4294346-A1",
+              "releaseID": "prod-6b1a877e986344e4941e6df890352417-c6bf9db6ccfc3686a3211327d6b198b2",
+              "amendsReleaseID": "prod-6b1a877e986344e4941e6df890352417-626cbfdac6a73649a69acb442ceba3c8"
             }
           ]
         },
         "previous": {
-          "id": "CN4293675",
-          "notice": "CN4293675",
-          "released": "2026-12-16T23:34:07Z",
-          "description": "Training Services",
-          "agency": "Services Australia",
-          "agencyAbn": "90794605008",
+          "id": "CN4294346",
+          "notice": "CN4294346",
+          "released": "2026-12-18T06:24:50Z",
+          "description": "Provision of International Banking Data",
+          "agency": "Reserve Bank of Australia",
+          "agencyAbn": "50008559486",
           "division": null,
-          "supplier": "Canberra Racing Club",
-          "supplierAbn": "21423896409",
-          "supplierState": "ACT",
-          "value": 15927,
-          "start": "2026-11-11T13:00:00Z",
-          "end": "2026-11-11T13:00:00Z",
-          "unspsc": "86000000",
-          "method": "Limited tender",
-          "amendment": true
+          "supplier": "S&P Global Market Intelligence LLC",
+          "supplierAbn": null,
+          "supplierState": "Outside Australia",
+          "value": 616500,
+          "start": "2021-11-11T13:00:00Z",
+          "end": "2026-11-10T13:00:00Z",
+          "unspsc": "81112000",
+          "method": "Open tender",
+          "amendment": false
         }
       },
       {
         "dateType": "contractLastModified",
-        "ocid": "prod-03d37c74cba043ff88e2c75cd88f9800",
-        "releaseDate": "2026-12-16T04:40:46Z",
+        "ocid": "prod-6b1a877e986344e4941e6df890352417",
+        "releaseDate": "2026-12-18T06:28:50Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4293786",
-          "awardID": "CN4293786-06b80ee3aacc4f84bc3f17cc9eeb9569",
-          "dateSigned": "2026-12-08T21:30:41Z",
-          "description": "Maintenance Services",
-          "title": "3000936983",
+          "id": "CN4294346",
+          "awardID": "CN4294346-f9d81556bbc74e219e0804cb4ee02884",
+          "dateSigned": "2026-12-18T06:24:50Z",
+          "description": "Provision of International Banking Data",
           "items": [
             {
-              "id": "40100000-cefa97939c0940d6ab0eceb6e64668c1",
+              "id": "81112000-72f8707d9be94ba6b26920c5985c3a9b",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "40100000"
+                "id": "81112000"
               }
             }
           ],
           "period": {
-            "startDate": "2026-11-18T13:00:00Z",
-            "endDate": "2027-03-25T13:00:00Z"
+            "startDate": "2021-11-11T13:00:00Z",
+            "endDate": "2026-11-10T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "563971.72"
+            "amount": "815600.00"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4293786-A1",
-              "releaseID": "prod-03d37c74cba043ff88e2c75cd88f9800-600e21b0b0133e6db0c53ffd8d3300a1",
-              "amendsReleaseID": "prod-03d37c74cba043ff88e2c75cd88f9800-971ff02817a4374a9c5fe2687a38e477"
+              "id": "CN4294346-A1",
+              "releaseID": "prod-6b1a877e986344e4941e6df890352417-c6bf9db6ccfc3686a3211327d6b198b2",
+              "amendsReleaseID": "prod-6b1a877e986344e4941e6df890352417-626cbfdac6a73649a69acb442ceba3c8"
             }
           ]
         },
         "previous": {
-          "id": "CN4293786",
-          "notice": "CN4293786",
-          "released": "2026-12-16T04:40:46Z",
-          "description": "Maintenance Services",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "CASG",
-          "supplier": "GLOBAL DEFENCE SOLUTIONS PTY LTD",
-          "supplierAbn": "60085623963",
-          "supplierState": "NSW",
-          "value": 563971.72,
-          "start": "2026-11-18T13:00:00Z",
-          "end": "2027-03-25T13:00:00Z",
-          "unspsc": "40100000",
-          "method": "Limited tender",
-          "amendment": true
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-978c1c607e9d4dc388a732a2db0a691c",
-        "releaseDate": "2026-12-16T23:22:07Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4293780",
-          "awardID": "CN4293780-aa10c107bab34149ad57692450d22bd3",
-          "dateSigned": "2026-12-08T21:30:38Z",
-          "description": "Legal Services",
-          "title": "4610006657",
-          "items": [
-            {
-              "id": "80120000-63cce6b203b049458c4b8f1a2c968b6d",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "80120000"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-11-19T13:00:00Z",
-            "endDate": "2027-11-19T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "175857.00"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4293780-A1",
-              "releaseID": "prod-978c1c607e9d4dc388a732a2db0a691c-02b9782a391d3aad8626dee8cb20f229",
-              "amendsReleaseID": "prod-978c1c607e9d4dc388a732a2db0a691c-7e6b876ccdd939ddbce8d8e68a5d3b16"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4293780",
-          "notice": "CN4293780",
-          "released": "2026-12-16T23:22:07Z",
-          "description": "Legal Services",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "CASG",
-          "supplier": "THOMSON GEER",
-          "supplierAbn": "21442367363",
-          "supplierState": "ACT",
-          "value": 175857,
-          "start": "2026-11-19T13:00:00Z",
-          "end": "2027-11-19T13:00:00Z",
-          "unspsc": "80120000",
+          "id": "CN4294346",
+          "notice": "CN4294346",
+          "released": "2026-12-18T06:28:50Z",
+          "description": "Provision of International Banking Data",
+          "agency": "Reserve Bank of Australia",
+          "agencyAbn": "50008559486",
+          "division": null,
+          "supplier": "S&P Global Market Intelligence LLC",
+          "supplierAbn": null,
+          "supplierState": "Outside Australia",
+          "value": 815600,
+          "start": "2021-11-11T13:00:00Z",
+          "end": "2026-11-10T13:00:00Z",
+          "unspsc": "81112000",
           "method": "Open tender",
           "amendment": true
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-3ae35c33087b405cab07f307d45a5890",
+        "releaseDate": "2026-12-18T01:46:43Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4295844",
+          "awardID": "CN4295844-01b5eb3e6c3c487bb566a3e6425c3a35",
+          "dateSigned": "2026-12-16T04:02:24Z",
+          "description": "Vulnerability Assessment & Penetration Testing (VAPT) services",
+          "title": "PA-2027-0072",
+          "items": [
+            {
+              "id": "80101507-752ceb140fc8464987b11154387a266b",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "80101507"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-11-14T13:00:00Z",
+            "endDate": "2027-02-14T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "33792.00"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4295844-A1",
+              "releaseID": "prod-3ae35c33087b405cab07f307d45a5890-38e9bcbbf62c3d3e94c6f02fc838a6fe",
+              "amendsReleaseID": "prod-3ae35c33087b405cab07f307d45a5890-5b2b4ba31d623506a91eece88958c2f1"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4295844",
+          "notice": "CN4295844",
+          "released": "2026-12-16T04:02:24Z",
+          "description": "Vulnerability Assessment & Penetration Testing (VAPT) services",
+          "agency": "Federal Court of Australia",
+          "agencyAbn": "49110847399",
+          "division": null,
+          "supplier": "Malware Security Pty Ltd",
+          "supplierAbn": "93620880131",
+          "supplierState": "ACT",
+          "value": 29568,
+          "start": "2026-11-14T13:00:00Z",
+          "end": "2027-02-14T13:00:00Z",
+          "unspsc": "80101507",
+          "method": "Open tender",
+          "amendment": false
         }
       }
     ]
   },
   "sample": [
     {
-      "id": "CN4288750",
-      "notice": "CN4288750",
-      "released": "2026-11-16T02:34:48Z",
-      "description": "Watercraft Spare Parts",
+      "id": "CN4283458",
+      "notice": "CN4283458",
+      "released": "2026-10-20T00:30:19Z",
+      "description": "Transport Services",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
-      "division": "NSSG",
-      "supplier": "EVERLLENCE AUSTRALIA PTY LTD",
-      "supplierAbn": "79091861853",
-      "supplierState": "NSW",
-      "value": 11504.59,
-      "start": "2026-11-10T13:00:00Z",
-      "end": "2026-12-18T13:00:00Z",
-      "unspsc": "40140000",
+      "division": "AIRF",
+      "supplier": "TOURISM HOLDINGS AUSTRALIA PTY LIMITED",
+      "supplierAbn": "94001789957",
+      "supplierState": "WA",
+      "value": 25890.22,
+      "start": "2026-09-03T14:00:00Z",
+      "end": "2026-12-19T13:00:00Z",
+      "unspsc": "78111808",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4131606",
-      "notice": "CN4131606",
-      "released": "2026-12-01T01:12:05Z",
-      "description": "Project Support Services",
+      "id": "CN4283457",
+      "notice": "CN4283457",
+      "released": "2026-10-20T00:30:18Z",
+      "description": "Transport Services",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
-      "division": "SEG",
-      "supplier": "TVN ON-COUNTRY PTY LTD",
-      "supplierAbn": "75623492375",
-      "supplierState": "VIC",
-      "value": 17796154.16,
-      "start": "2025-02-02T13:00:00Z",
-      "end": "2026-12-18T13:00:00Z",
-      "unspsc": "72100000",
+      "division": "AIRF",
+      "supplier": "TOURISM HOLDINGS AUSTRALIA PTY LIMITED",
+      "supplierAbn": "94001789957",
+      "supplierState": "WA",
+      "value": 25890.22,
+      "start": "2026-09-03T14:00:00Z",
+      "end": "2026-12-19T13:00:00Z",
+      "unspsc": "78111808",
       "method": "Limited tender",
-      "amendment": true
+      "amendment": false
     },
     {
-      "id": "CN4282966",
-      "notice": "CN4282966",
-      "released": "2026-10-16T02:23:23Z",
-      "description": "Australian Expert for the SLAM/2022/102 Quantifying the impacts of nitrogen use- Mid Term Review",
-      "agency": "Australian Centre for International Agricultural Research",
-      "agencyAbn": "34864955427",
-      "division": null,
-      "supplier": "Griffith University",
-      "supplierAbn": "78106094461",
-      "supplierState": "QLD",
-      "value": 20350,
-      "start": "2026-10-18T13:00:00Z",
-      "end": "2026-12-18T13:00:00Z",
-      "unspsc": "93131703",
+      "id": "CN4288227",
+      "notice": "CN4288227",
+      "released": "2026-11-11T06:59:47Z",
+      "description": "Driving Training",
+      "agency": "Department of Foreign Affairs and Trade",
+      "agencyAbn": "47065634525",
+      "division": "FINANCE DIVISION",
+      "supplier": "PROTECT ASIA GROUP CO. LTD.",
+      "supplierAbn": null,
+      "supplierState": "Outside Australia",
+      "value": 15780.68,
+      "start": "2026-11-04T13:00:00Z",
+      "end": "2026-12-19T13:00:00Z",
+      "unspsc": "46211500",
       "method": "Limited tender",
       "amendment": false
     }

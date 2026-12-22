@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:39:37Z",
+  "generatedAt": "2026-12-22T00:41:15Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,307 +11,307 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 43,
+  "runs": 44,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-20T21:39:29Z",
-    "contractLastModified": "2026-12-20T21:39:29Z",
-    "contractEnd": "2027-12-21T00:00:00Z"
+    "contractPublished": "2026-12-22T00:40:07Z",
+    "contractLastModified": "2026-12-22T00:40:07Z",
+    "contractEnd": "2027-12-23T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-21T00:00:00Z",
-    "target": "2027-12-21T00:00:00Z",
+    "fetchedTo": "2027-12-23T00:00:00Z",
+    "target": "2027-12-23T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 24,
-      "from": "2026-12-18T21:22:53Z",
-      "to": "2026-12-20T21:39:29Z",
+      "releases": 642,
+      "from": "2026-12-19T21:39:29Z",
+      "to": "2026-12-22T00:40:07Z",
       "caughtUp": true,
-      "cursor": "2026-12-20T21:39:29Z"
+      "cursor": "2026-12-22T00:40:07Z"
     },
     "contractLastModified": {
       "windows": 1,
-      "releases": 58,
-      "from": "2026-12-18T21:22:53Z",
-      "to": "2026-12-20T21:39:29Z",
+      "releases": 1456,
+      "from": "2026-12-19T21:39:29Z",
+      "to": "2026-12-22T00:40:07Z",
       "caughtUp": true,
-      "cursor": "2026-12-20T21:39:29Z"
+      "cursor": "2026-12-22T00:40:07Z"
     },
     "contractEnd": {
       "windows": 1,
-      "releases": 56,
-      "from": "2027-12-20T00:00:00Z",
-      "to": "2027-12-21T00:00:00Z",
+      "releases": 96,
+      "from": "2027-12-21T00:00:00Z",
+      "to": "2027-12-23T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-21T00:00:00Z"
+      "cursor": "2027-12-23T00:00:00Z"
     }
   },
-  "requests": 3,
-  "pages": 3,
-  "seconds": 7,
+  "requests": 25,
+  "pages": 25,
+  "seconds": 68,
   "budgetSpent": false,
   "windowsTried": 3,
   "windowsOk": 3,
   "emptyWindows": 0,
-  "largestWindow": 58,
-  "windowsWithMorePages": 0,
-  "contractsBefore": 47421,
-  "contracts": 47430,
-  "contractsEndingWithinHorizon": 39544,
-  "amendedContracts": 15736,
-  "suppliers": 10797,
+  "largestWindow": 1456,
+  "windowsWithMorePages": 2,
+  "contractsBefore": 47430,
+  "contracts": 48184,
+  "contractsEndingWithinHorizon": 39848,
+  "amendedContracts": 15865,
+  "suppliers": 10883,
   "agencies": 138,
-  "categories": 503,
-  "totalValue": 182176313967,
+  "categories": 504,
+  "totalValue": 186545348324,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 21067833,
+  "bytes": 21390188,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 79,
-      "contractAmendment": 59
+      "contract": 1590,
+      "contractAmendment": 604
     },
     "lastModified": {
-      "releases": 58,
-      "amendments": 21,
-      "alsoInPublishedPull": 24,
-      "newToDataset": 0
+      "releases": 1456,
+      "amendments": 553,
+      "alsoInPublishedPull": 642,
+      "newToDataset": 88
     },
     "amendmentSamples": [
       {
         "dateType": "contractLastModified",
-        "ocid": "prod-8c3beeb33c684c91a67021eb7dac0971",
-        "releaseDate": "2026-12-19T08:14:00Z",
+        "ocid": "prod-01ad62208bc246ba8f80c0703730f4cd",
+        "releaseDate": "2026-12-21T04:21:14Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4282471",
-          "awardID": "CN4282471-f25a9fbf87224ce6ac61e8f7cf640329",
-          "dateSigned": "2026-10-21T00:40:46Z",
-          "description": "Contract Labour Hire - Weather Calendar Customer Service",
-          "title": "4600025768",
+          "id": "CN4295795",
+          "awardID": "CN4295795-7d10601c7e3144f18c4f33cb7efa6ce3",
+          "dateSigned": "2026-12-16T03:08:58Z",
+          "description": "Research Equipment",
+          "title": "3000969287",
           "items": [
             {
-              "id": "80111600-30ef15e5893646c5938981b301383265",
+              "id": "52160000-07c1334923c0453bb973c9e8da334787",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "80111600"
+                "id": "52160000"
               }
             }
           ],
           "period": {
-            "startDate": "2026-10-04T13:00:00Z",
-            "endDate": "2027-01-28T13:00:00Z"
+            "startDate": "2026-11-16T13:00:00Z",
+            "endDate": "2026-12-16T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "117508.16"
+            "amount": "33691.29"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4282471-A1",
-              "releaseID": "prod-8c3beeb33c684c91a67021eb7dac0971-d1ea8b54506f3e0bbc7ec69463b69d53",
-              "amendsReleaseID": "prod-8c3beeb33c684c91a67021eb7dac0971-52f11029f95c303a89d41e4c62678f17"
+              "id": "CN4295795-A1",
+              "releaseID": "prod-01ad62208bc246ba8f80c0703730f4cd-25092ab2c45039faa6103b75d76919a1",
+              "amendsReleaseID": "prod-01ad62208bc246ba8f80c0703730f4cd-845d69575026355499c328d3f266628b"
             }
           ]
         },
         "previous": {
-          "id": "CN4282471",
-          "notice": "CN4282471",
-          "released": "2026-12-19T08:14:00Z",
-          "description": "Contract Labour Hire - Weather Calendar Customer Service",
-          "agency": "Bureau of Meteorology",
-          "agencyAbn": "92637533532",
-          "division": null,
-          "supplier": "Ignite Limited",
-          "supplierAbn": "43002724334",
-          "supplierState": "NSW",
-          "value": 117508.16,
-          "start": "2026-10-04T13:00:00Z",
-          "end": "2027-01-28T13:00:00Z",
-          "unspsc": "80111600",
-          "method": "Open tender",
-          "amendment": true
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-8175a009bca64c77be6ad3798de17bda",
-        "releaseDate": "2026-12-19T08:14:12Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4281776",
-          "awardID": "CN4281776-e208099cc5a441bf80d4b13f7c3b0ae2",
-          "dateSigned": "2026-10-12T03:35:17Z",
-          "description": "Contract Labour Hire - Python Developer",
-          "title": "4600025771",
-          "items": [
-            {
-              "id": "80111600-7c6db540923f416b890de1bc8a0d3352",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "80111600"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-10-11T13:00:00Z",
-            "endDate": "2027-06-29T14:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "203096.13"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4281776-A1",
-              "releaseID": "prod-8175a009bca64c77be6ad3798de17bda-ffdd95adee453237a4fbf021cdaefc34",
-              "amendsReleaseID": "prod-8175a009bca64c77be6ad3798de17bda-d341d4205f8a35d281c725a9336bea70"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4281776",
-          "notice": "CN4281776",
-          "released": "2026-12-19T08:14:12Z",
-          "description": "Contract Labour Hire - Python Developer",
-          "agency": "Bureau of Meteorology",
-          "agencyAbn": "92637533532",
-          "division": null,
-          "supplier": "The Trustee for The ARAZA Unit Trust",
-          "supplierAbn": "25710969288",
-          "supplierState": "VIC",
-          "value": 203096.13,
-          "start": "2026-10-11T13:00:00Z",
-          "end": "2027-06-29T14:00:00Z",
-          "unspsc": "80111600",
-          "method": "Open tender",
-          "amendment": true
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-56d3fbee98fc4fcb9c14f093173d0bc9",
-        "releaseDate": "2026-12-19T08:14:24Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4259929",
-          "awardID": "CN4259929-117f2dd9f585400384f3f62c5aa262f9",
-          "dateSigned": "2026-07-15T05:30:14Z",
-          "description": "Contract Labour Hire - Senior DevOps Engineer",
-          "title": "4600025488",
-          "items": [
-            {
-              "id": "80111600-c9f38cc02be84fe3bf50553fead8dc22",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "80111600"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-06-30T14:00:00Z",
-            "endDate": "2027-06-29T14:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "353100.00"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4259929-A1",
-              "releaseID": "prod-56d3fbee98fc4fcb9c14f093173d0bc9-8ebfb72a6dac358bb8fba4db63d081c1",
-              "amendsReleaseID": "prod-56d3fbee98fc4fcb9c14f093173d0bc9-431cfb5d1ca631b48c39ed0bd6a8c714"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4259929",
-          "notice": "CN4259929",
-          "released": "2026-12-19T08:14:24Z",
-          "description": "Contract Labour Hire - Senior DevOps Engineer",
-          "agency": "Bureau of Meteorology",
-          "agencyAbn": "92637533532",
-          "division": null,
-          "supplier": "Hays Specialist Recruitment (Australia) Pty Ltd",
-          "supplierAbn": "47001407281",
+          "id": "CN4295795",
+          "notice": "CN4295795",
+          "released": "2026-12-16T03:08:58Z",
+          "description": "Research Equipment",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "DSTG",
+          "supplier": "UNISYS AUSTRALIA LTD",
+          "supplierAbn": "31105642902",
           "supplierState": "ACT",
-          "value": 353100,
-          "start": "2026-06-30T14:00:00Z",
-          "end": "2027-06-29T14:00:00Z",
-          "unspsc": "80111600",
-          "method": "Open tender",
-          "amendment": true
+          "value": 22935,
+          "start": "2026-11-16T13:00:00Z",
+          "end": "2026-12-16T13:00:00Z",
+          "unspsc": "52160000",
+          "method": "Limited tender",
+          "amendment": false
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-e861fc8cd64b49db8939f3e4db14680e",
+        "releaseDate": "2026-12-21T00:41:57Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4295212",
+          "awardID": "CN4295212-857bf57359c342b4acb6bd7740794024",
+          "dateSigned": "2026-12-14T05:05:23Z",
+          "description": "Expert panel",
+          "title": "4500181769",
+          "items": [
+            {
+              "id": "81141801-f7c715cd05ca453c922e57f65185777c",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "81141801"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-12-06T13:00:00Z",
+            "endDate": "2027-05-29T14:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "13860.00"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4295212-A1",
+              "releaseID": "prod-e861fc8cd64b49db8939f3e4db14680e-f498e45f5f6d342484422c05cc3a8551",
+              "amendsReleaseID": "prod-e861fc8cd64b49db8939f3e4db14680e-78b052a364813248aabaa9c9c34d92ca"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4295212",
+          "notice": "CN4295212",
+          "released": "2026-12-14T05:05:23Z",
+          "description": "Expert panel",
+          "agency": "Safe Work Australia",
+          "agencyAbn": "81840374163",
+          "division": "SAFE WORK AUSTRALIA",
+          "supplier": "ADELAIDE UNIVERSITY",
+          "supplierAbn": "41202953738",
+          "supplierState": "SA",
+          "value": 11880,
+          "start": "2026-12-06T13:00:00Z",
+          "end": "2027-05-29T14:00:00Z",
+          "unspsc": "81141801",
+          "method": "Limited tender",
+          "amendment": false
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-0090bff131fb4a1291760ff08be5830b",
+        "releaseDate": "2026-12-21T00:15:09Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4295072",
+          "awardID": "CN4295072-24d6dcfd322a41719c30ebd3726bee08",
+          "dateSigned": "2026-12-14T02:09:12Z",
+          "description": "Aircraft Spare Parts",
+          "title": "3000958953",
+          "items": [
+            {
+              "id": "25131900-80c5df6706ac4c9cb8385932124078a3",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "25131900"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-12-02T13:00:00Z",
+            "endDate": "2027-12-30T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "51723.28"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4295072-A1",
+              "releaseID": "prod-0090bff131fb4a1291760ff08be5830b-0502e6499b74368bb8a16f3eba4c45a1",
+              "amendsReleaseID": "prod-0090bff131fb4a1291760ff08be5830b-19a3a6f306833464b1a14972c3014669"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4295072",
+          "notice": "CN4295072",
+          "released": "2026-12-14T02:09:12Z",
+          "description": "Aircraft Spare Parts",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "CASG",
+          "supplier": "ASIA PACIFIC AEROSPACE PTY. LTD.",
+          "supplierAbn": "82057052025",
+          "supplierState": "QLD",
+          "value": 35210.1,
+          "start": "2026-12-02T13:00:00Z",
+          "end": "2027-12-30T13:00:00Z",
+          "unspsc": "25131900",
+          "method": "Limited tender",
+          "amendment": false
         }
       }
     ]
   },
   "sample": [
     {
-      "id": "CN4283594",
-      "notice": "CN4283594",
-      "released": "2026-10-20T03:29:54Z",
-      "description": "Electronic Equipment",
-      "agency": "Department of Defence",
-      "agencyAbn": "62950639680",
-      "division": "DSTG",
-      "supplier": "ETMC TECHNOLOGIES PTY LTD",
-      "supplierAbn": "14114595836",
+      "id": "CN4284225",
+      "notice": "CN4284225",
+      "released": "2026-10-22T03:55:52Z",
+      "description": "Kingston Pier Dredge Probity Advice 2026",
+      "agency": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "agencyAbn": "86267354017",
+      "division": "INFRASTRUCTURE",
+      "supplier": "CORDELTA PTY. LTD.",
+      "supplierAbn": "69107788401",
+      "supplierState": "ACT",
+      "value": 27500,
+      "start": "2026-10-15T13:00:00Z",
+      "end": "2026-12-22T13:00:00Z",
+      "unspsc": "80100000",
+      "method": "Open tender",
+      "amendment": false
+    },
+    {
+      "id": "CN4284171",
+      "notice": "CN4284171",
+      "released": "2026-10-22T00:06:35Z",
+      "description": "External Quality Assessment - Internal Audit Function",
+      "agency": "Aged Care Quality and Safety Commission",
+      "agencyAbn": "80246994451",
+      "division": "ACQSC",
+      "supplier": "The Institute of Internal Auditors",
+      "supplierAbn": "80001797557",
       "supplierState": "NSW",
-      "value": 41404,
-      "start": "2026-09-28T14:00:00Z",
-      "end": "2026-12-21T13:00:00Z",
-      "unspsc": "52161500",
+      "value": 17600,
+      "start": "2026-10-04T13:00:00Z",
+      "end": "2026-12-22T13:00:00Z",
+      "unspsc": "80100000",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4286158",
-      "notice": "CN4286158",
-      "released": "2026-11-02T04:00:17Z",
-      "description": "Measuring Instrument",
-      "agency": "Department of Defence",
-      "agencyAbn": "62950639680",
-      "division": "NSSG",
-      "supplier": "ELECTROTECH AUSTRALIA PTY LTD",
-      "supplierAbn": "99002989531",
-      "supplierState": "NSW",
-      "value": 12925,
-      "start": "2026-10-21T13:00:00Z",
-      "end": "2026-12-21T13:00:00Z",
-      "unspsc": "41110000",
-      "method": "Limited tender",
-      "amendment": false
-    },
-    {
-      "id": "CN4288561",
-      "notice": "CN4288561",
-      "released": "2026-11-14T02:42:11Z",
-      "description": "Sourcing and placement of APS6 – Senior Executive Assistant",
-      "agency": "Workplace Gender Equality Agency",
-      "agencyAbn": "47641643874",
-      "division": "WORKPLACE GENDER EQUALITY AGEN",
-      "supplier": "Hays Specialist Recruitment (Aus)",
-      "supplierAbn": "47001407281",
-      "supplierState": "NSW",
-      "value": 11784.99,
-      "start": "2026-09-21T14:00:00Z",
-      "end": "2026-12-21T13:00:00Z",
-      "unspsc": "80111600",
+      "id": "CN4283872",
+      "notice": "CN4283872",
+      "released": "2026-10-21T02:47:14Z",
+      "description": "NDRLD Replacement – Discovery. Review NDRLD portal and deliv",
+      "agency": "Australian Radiation Protection and Nuclear Safety Agency",
+      "agencyAbn": "61321195155",
+      "division": "Corporate Services",
+      "supplier": "Portable Australia Pty Ltd",
+      "supplierAbn": "82118683828",
+      "supplierState": "VIC",
+      "value": 77000,
+      "start": "2026-09-20T14:00:00Z",
+      "end": "2026-12-22T13:00:00Z",
+      "unspsc": "80101507",
       "method": "Open tender",
       "amendment": false
     }

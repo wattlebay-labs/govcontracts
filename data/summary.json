@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:41:15Z",
+  "generatedAt": "2026-12-22T23:12:13Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,11 +11,11 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 44,
+  "runs": 45,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-22T00:40:07Z",
-    "contractLastModified": "2026-12-22T00:40:07Z",
+    "contractPublished": "2026-12-22T23:11:00Z",
+    "contractLastModified": "2026-12-22T23:11:00Z",
     "contractEnd": "2027-12-23T00:00:00Z"
   },
   "horizon": {
@@ -27,61 +27,61 @@
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 642,
-      "from": "2026-12-19T21:39:29Z",
-      "to": "2026-12-22T00:40:07Z",
+      "releases": 577,
+      "from": "2026-12-21T00:40:07Z",
+      "to": "2026-12-22T23:11:00Z",
       "caughtUp": true,
-      "cursor": "2026-12-22T00:40:07Z"
+      "cursor": "2026-12-22T23:11:00Z"
     },
     "contractLastModified": {
       "windows": 1,
-      "releases": 1456,
-      "from": "2026-12-19T21:39:29Z",
-      "to": "2026-12-22T00:40:07Z",
+      "releases": 1434,
+      "from": "2026-12-21T00:40:07Z",
+      "to": "2026-12-22T23:11:00Z",
       "caughtUp": true,
-      "cursor": "2026-12-22T00:40:07Z"
+      "cursor": "2026-12-22T23:11:00Z"
     },
     "contractEnd": {
-      "windows": 1,
-      "releases": 96,
-      "from": "2027-12-21T00:00:00Z",
+      "windows": 0,
+      "releases": 0,
+      "from": "2027-12-23T00:00:00Z",
       "to": "2027-12-23T00:00:00Z",
       "caughtUp": true,
       "cursor": "2027-12-23T00:00:00Z"
     }
   },
-  "requests": 25,
-  "pages": 25,
-  "seconds": 68,
+  "requests": 23,
+  "pages": 23,
+  "seconds": 73,
   "budgetSpent": false,
-  "windowsTried": 3,
-  "windowsOk": 3,
+  "windowsTried": 2,
+  "windowsOk": 2,
   "emptyWindows": 0,
-  "largestWindow": 1456,
+  "largestWindow": 1434,
   "windowsWithMorePages": 2,
-  "contractsBefore": 47430,
-  "contracts": 48184,
-  "contractsEndingWithinHorizon": 39848,
-  "amendedContracts": 15865,
-  "suppliers": 10883,
+  "contractsBefore": 48184,
+  "contracts": 48426,
+  "contractsEndingWithinHorizon": 39885,
+  "amendedContracts": 15915,
+  "suppliers": 10917,
   "agencies": 138,
   "categories": 504,
-  "totalValue": 186545348324,
+  "totalValue": 187144045181,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 21390188,
+  "bytes": 21495664,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 1590,
-      "contractAmendment": 604
+      "contract": 1381,
+      "contractAmendment": 630
     },
     "lastModified": {
-      "releases": 1456,
-      "amendments": 553,
-      "alsoInPublishedPull": 642,
-      "newToDataset": 88
+      "releases": 1434,
+      "amendments": 630,
+      "alsoInPublishedPull": 577,
+      "newToDataset": 45
     },
     "amendmentSamples": [
       {
@@ -126,7 +126,7 @@
         "previous": {
           "id": "CN4295795",
           "notice": "CN4295795",
-          "released": "2026-12-16T03:08:58Z",
+          "released": "2026-12-21T04:21:14Z",
           "description": "Research Equipment",
           "agency": "Department of Defence",
           "agencyAbn": "62950639680",
@@ -134,12 +134,12 @@
           "supplier": "UNISYS AUSTRALIA LTD",
           "supplierAbn": "31105642902",
           "supplierState": "ACT",
-          "value": 22935,
+          "value": 33691.29,
           "start": "2026-11-16T13:00:00Z",
           "end": "2026-12-16T13:00:00Z",
           "unspsc": "52160000",
           "method": "Limited tender",
-          "amendment": false
+          "amendment": true
         }
       },
       {
@@ -184,7 +184,7 @@
         "previous": {
           "id": "CN4295212",
           "notice": "CN4295212",
-          "released": "2026-12-14T05:05:23Z",
+          "released": "2026-12-21T00:41:57Z",
           "description": "Expert panel",
           "agency": "Safe Work Australia",
           "agencyAbn": "81840374163",
@@ -192,128 +192,128 @@
           "supplier": "ADELAIDE UNIVERSITY",
           "supplierAbn": "41202953738",
           "supplierState": "SA",
-          "value": 11880,
+          "value": 13860,
           "start": "2026-12-06T13:00:00Z",
           "end": "2027-05-29T14:00:00Z",
           "unspsc": "81141801",
           "method": "Limited tender",
-          "amendment": false
+          "amendment": true
         }
       },
       {
         "dateType": "contractLastModified",
-        "ocid": "prod-0090bff131fb4a1291760ff08be5830b",
-        "releaseDate": "2026-12-21T00:15:09Z",
+        "ocid": "prod-699ffed753b94952adf20bf16a1c522c",
+        "releaseDate": "2026-12-18T05:40:50Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4295072",
-          "awardID": "CN4295072-24d6dcfd322a41719c30ebd3726bee08",
-          "dateSigned": "2026-12-14T02:09:12Z",
-          "description": "Aircraft Spare Parts",
-          "title": "3000958953",
+          "id": "CN4292541",
+          "awardID": "CN4292541-5fa4a3bd46c14bfbac36b9769ba7bb33",
+          "dateSigned": "2026-12-02T04:29:23Z",
+          "description": "legal services",
+          "title": "005804",
           "items": [
             {
-              "id": "25131900-80c5df6706ac4c9cb8385932124078a3",
+              "id": "80120000-03a0af11fe7f4f44a4b2e4a0273e7b14",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "25131900"
+                "id": "80120000"
               }
             }
           ],
           "period": {
-            "startDate": "2026-12-02T13:00:00Z",
-            "endDate": "2027-12-30T13:00:00Z"
+            "startDate": "2026-11-05T13:00:00Z",
+            "endDate": "2027-06-29T14:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "51723.28"
+            "amount": "72192.45"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4295072-A1",
-              "releaseID": "prod-0090bff131fb4a1291760ff08be5830b-0502e6499b74368bb8a16f3eba4c45a1",
-              "amendsReleaseID": "prod-0090bff131fb4a1291760ff08be5830b-19a3a6f306833464b1a14972c3014669"
+              "id": "CN4292541-A1",
+              "releaseID": "prod-699ffed753b94952adf20bf16a1c522c-dde8fdfe79ac31b1b850ea53077f8047",
+              "amendsReleaseID": "prod-699ffed753b94952adf20bf16a1c522c-68c81b7f3fc83756b9e2d496aecc9ea7"
             }
           ]
         },
         "previous": {
-          "id": "CN4295072",
-          "notice": "CN4295072",
-          "released": "2026-12-14T02:09:12Z",
-          "description": "Aircraft Spare Parts",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "CASG",
-          "supplier": "ASIA PACIFIC AEROSPACE PTY. LTD.",
-          "supplierAbn": "82057052025",
-          "supplierState": "QLD",
-          "value": 35210.1,
-          "start": "2026-12-02T13:00:00Z",
-          "end": "2027-12-30T13:00:00Z",
-          "unspsc": "25131900",
-          "method": "Limited tender",
-          "amendment": false
+          "id": "CN4292541",
+          "notice": "CN4292541",
+          "released": "2026-12-18T05:40:50Z",
+          "description": "legal services",
+          "agency": "Australian Electoral Commission",
+          "agencyAbn": "21133285851",
+          "division": null,
+          "supplier": "Norton Rose FullBright",
+          "supplierAbn": "32720868049",
+          "supplierState": "NSW",
+          "value": 72192.45,
+          "start": "2026-11-05T13:00:00Z",
+          "end": "2027-06-29T14:00:00Z",
+          "unspsc": "80120000",
+          "method": "Open tender",
+          "amendment": true
         }
       }
     ]
   },
   "sample": [
     {
-      "id": "CN4284225",
-      "notice": "CN4284225",
-      "released": "2026-10-22T03:55:52Z",
-      "description": "Kingston Pier Dredge Probity Advice 2026",
-      "agency": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
-      "agencyAbn": "86267354017",
-      "division": "INFRASTRUCTURE",
-      "supplier": "CORDELTA PTY. LTD.",
-      "supplierAbn": "69107788401",
-      "supplierState": "ACT",
-      "value": 27500,
-      "start": "2026-10-15T13:00:00Z",
-      "end": "2026-12-22T13:00:00Z",
-      "unspsc": "80100000",
-      "method": "Open tender",
-      "amendment": false
-    },
-    {
-      "id": "CN4284171",
-      "notice": "CN4284171",
-      "released": "2026-10-22T00:06:35Z",
-      "description": "External Quality Assessment - Internal Audit Function",
-      "agency": "Aged Care Quality and Safety Commission",
-      "agencyAbn": "80246994451",
-      "division": "ACQSC",
-      "supplier": "The Institute of Internal Auditors",
-      "supplierAbn": "80001797557",
+      "id": "CN4284236",
+      "notice": "CN4284236",
+      "released": "2026-10-22T04:16:48Z",
+      "description": "Legal advice regarding handling of potentially vexatious FOI applicant",
+      "agency": "Austrade",
+      "agencyAbn": "11764698227",
+      "division": "CORPORATE SERVICES GROUP",
+      "supplier": "THOMSON GEER LAWYERS",
+      "supplierAbn": "21442367363",
       "supplierState": "NSW",
-      "value": 17600,
-      "start": "2026-10-04T13:00:00Z",
-      "end": "2026-12-22T13:00:00Z",
-      "unspsc": "80100000",
+      "value": 18000.4,
+      "start": "2026-09-09T14:00:00Z",
+      "end": "2026-12-23T13:00:00Z",
+      "unspsc": "80120000",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4283872",
-      "notice": "CN4283872",
-      "released": "2026-10-21T02:47:14Z",
-      "description": "NDRLD Replacement – Discovery. Review NDRLD portal and deliv",
-      "agency": "Australian Radiation Protection and Nuclear Safety Agency",
-      "agencyAbn": "61321195155",
-      "division": "Corporate Services",
-      "supplier": "Portable Australia Pty Ltd",
-      "supplierAbn": "82118683828",
+      "id": "CN4274700",
+      "notice": "CN4274700",
+      "released": "2026-09-07T04:32:43Z",
+      "description": "Complex systems visualisation",
+      "agency": "Department of Employment and Workplace Relations",
+      "agencyAbn": "96584957427",
+      "division": "DEPARTMENT OF EMPLOYMENT AND W",
+      "supplier": "THE NOUS GROUP",
+      "supplierAbn": "66086210344",
       "supplierState": "VIC",
-      "value": 77000,
-      "start": "2026-09-20T14:00:00Z",
-      "end": "2026-12-22T13:00:00Z",
-      "unspsc": "80101507",
+      "value": 431596,
+      "start": "2026-08-27T14:00:00Z",
+      "end": "2026-12-23T13:00:00Z",
+      "unspsc": "81110000",
       "method": "Open tender",
       "amendment": false
+    },
+    {
+      "id": "CN4208100",
+      "notice": "CN4208100",
+      "released": "2026-12-01T01:14:18Z",
+      "description": "Labour hire",
+      "agency": "Department of Climate Change, Energy, the Environment and Water",
+      "agencyAbn": "63573932849",
+      "division": null,
+      "supplier": "HORIZON ONE RECRUITMENT P/L",
+      "supplierAbn": "98129885838",
+      "supplierState": "ACT",
+      "value": 309413,
+      "start": "2025-12-14T13:00:00Z",
+      "end": "2026-12-23T13:00:00Z",
+      "unspsc": "80111600",
+      "method": "Open tender",
+      "amendment": true
     }
   ]
 }

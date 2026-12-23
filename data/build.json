@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-22T23:12:17Z",
-  "dataUpdated": "2026-12-22T23:12:13Z",
+  "generatedAt": "2026-12-23T23:01:37Z",
+  "dataUpdated": "2026-12-23T23:01:31Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-23",
+  "today": "2026-12-24",
   "pages": {
-    "total": 11593,
+    "total": 11624,
     "home": 1,
     "category": 504,
     "agency": 138,
-    "supplier": 10917,
+    "supplier": 10948,
     "index": 30,
     "other": 3
   },
-  "directories": 11592,
-  "bytes": 69972009,
+  "directories": 11623,
+  "bytes": 70186874,
   "largestPage": {
     "path": "suppliers/a/index.html",
-    "bytes": 180279
+    "bytes": 180871
   },
   "seconds": 2.2,
-  "records": 48426,
+  "records": 48718,
   "contracts": {
-    "count": 48426,
-    "value": 187144045181.2693,
-    "soonCount": 39995,
-    "soonValue": 112694269302.95006
+    "count": 48718,
+    "value": 188050677884.68903,
+    "soonCount": 40017,
+    "soonValue": 112632653560.38008
   },
-  "suppliers": 10917,
+  "suppliers": 10948,
   "agencies": 138,
   "categories": 504,
   "skipped": {
-    "noSupplierAbn": 3756,
+    "noSupplierAbn": 3776,
     "noCategory": 0,
     "noAgency": 0,
-    "badEndDate": 31,
+    "badEndDate": 35,
     "noValue": 0
   },
   "brokenLinks": 0,
@@ -41,71 +41,71 @@
   "months": [
     {
       "ym": "2026-12",
-      "count": 3854,
-      "value": 19984771382.879948
+      "count": 3688,
+      "value": 19662078084.749947
     },
     {
       "ym": "2027-01",
       "count": 2212,
-      "value": 2085124152.7099993
+      "value": 2059069537.5499997
     },
     {
       "ym": "2027-02",
-      "count": 2296,
-      "value": 2640826599.460001
+      "count": 2304,
+      "value": 2640589196.9800005
     },
     {
       "ym": "2027-03",
-      "count": 2785,
-      "value": 6561799058.260001
+      "count": 2797,
+      "value": 6566496727.560001
     },
     {
       "ym": "2027-04",
-      "count": 1894,
-      "value": 2007666836.9399984
+      "count": 1914,
+      "value": 2017226180.3499987
     },
     {
       "ym": "2027-05",
-      "count": 1944,
-      "value": 4930118951.7999935
+      "count": 1952,
+      "value": 4932461755.429995
     },
     {
       "ym": "2027-06",
-      "count": 16210,
-      "value": 52663853222.5693
+      "count": 16292,
+      "value": 52548956578.10931
     },
     {
       "ym": "2027-07",
-      "count": 1762,
-      "value": 2839593832.419997
+      "count": 1770,
+      "value": 2841648177.5799975
     },
     {
       "ym": "2027-08",
-      "count": 1517,
-      "value": 3454996420.8400006
+      "count": 1520,
+      "value": 3455983234.6700006
     },
     {
       "ym": "2027-09",
-      "count": 1802,
-      "value": 6218901672.499988
+      "count": 1805,
+      "value": 6221215293.429988
     },
     {
       "ym": "2027-10",
       "count": 1492,
-      "value": 3882640748.1199985
+      "value": 3882688283.519998
     },
     {
       "ym": "2027-11",
-      "count": 1469,
-      "value": 3692370128.2299995
+      "count": 1476,
+      "value": 3837563625.3600006
     },
     {
       "ym": "2027-12",
-      "count": 758,
-      "value": 1731606296.2200005
+      "count": 795,
+      "value": 1966676885.0900006
     }
   ],
-  "categoriesWithLabel": 246,
+  "categoriesWithLabel": 248,
   "categoriesWithTitle": 500,
   "categoriesWithoutTitle": [
     {
@@ -170,9 +170,9 @@
         "Building Works",
         "Refurbishment Works"
       ],
-      "count": 1248,
-      "soonCount": 865,
-      "soonValue": 6718602916
+      "count": 1249,
+      "soonCount": 867,
+      "soonValue": 6720342128
     },
     {
       "code": "81110000",
@@ -183,9 +183,9 @@
         "ICT Labour Hire",
         "ICT Contractor Services"
       ],
-      "count": 2568,
-      "soonCount": 2354,
-      "soonValue": 5422312579
+      "count": 2576,
+      "soonCount": 2350,
+      "soonValue": 5517143236
     },
     {
       "code": "92110000",
@@ -196,7 +196,7 @@
         "Port Services",
         "Support Services"
       ],
-      "count": 189,
+      "count": 190,
       "soonCount": 129,
       "soonValue": 5265202427
     },
@@ -206,12 +206,38 @@
       "label": "Watercraft Spare Parts",
       "typical": [
         "Watercraft Spare Parts",
-        "Marine Equipment",
-        "Marine Craft Equipment"
+        "Marine Craft Equipment",
+        "Marine Equipment"
       ],
-      "count": 268,
-      "soonCount": 192,
-      "soonValue": 4856835752
+      "count": 271,
+      "soonCount": 194,
+      "soonValue": 4855930630
+    },
+    {
+      "code": "80131500",
+      "title": "Lease and rental of property or building",
+      "label": "Domestic Leasing",
+      "typical": [
+        "Domestic Leasing",
+        "Electorate Office Lease",
+        "Property Lease"
+      ],
+      "count": 704,
+      "soonCount": 477,
+      "soonValue": 4259838074
+    },
+    {
+      "code": "80111600",
+      "title": "Temporary personnel services",
+      "label": "Labour Hire",
+      "typical": [
+        "Labour Hire",
+        "Labour Hire Services",
+        "Temporary Personnel"
+      ],
+      "count": 7809,
+      "soonCount": 6937,
+      "soonValue": 4248498886
     },
     {
       "code": "80161500",
@@ -223,34 +249,8 @@
         "Support Services"
       ],
       "count": 1294,
-      "soonCount": 1143,
-      "soonValue": 4306934482
-    },
-    {
-      "code": "80131500",
-      "title": "Lease and rental of property or building",
-      "label": "Domestic Leasing",
-      "typical": [
-        "Domestic Leasing",
-        "Electorate Office Lease",
-        "Property Lease"
-      ],
-      "count": 701,
-      "soonCount": 475,
-      "soonValue": 4259228256
-    },
-    {
-      "code": "80111600",
-      "title": "Temporary personnel services",
-      "label": "Labour Hire",
-      "typical": [
-        "Labour Hire",
-        "Labour Hire Services",
-        "Temporary Personnel"
-      ],
-      "count": 7769,
-      "soonCount": 6931,
-      "soonValue": 4246752232
+      "soonCount": 1125,
+      "soonValue": 4204771858
     },
     {
       "code": "43190000",
@@ -270,30 +270,30 @@
     {
       "name": "Department of Defence",
       "slug": "department-of-defence",
-      "count": 13480,
-      "soonCount": 9879,
-      "soonValue": 58692212141
+      "count": 13538,
+      "soonCount": 9848,
+      "soonValue": 58473223513
     },
     {
       "name": "Department of Employment and Workplace Relations",
       "slug": "department-of-employment-and-workplace-relations",
-      "count": 1377,
-      "soonCount": 1304,
-      "soonValue": 9008183671
+      "count": 1389,
+      "soonCount": 1313,
+      "soonValue": 9009338311
     },
     {
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
-      "count": 1685,
-      "soonCount": 1464,
-      "soonValue": 7293832376
+      "count": 1700,
+      "soonCount": 1473,
+      "soonValue": 7299892837
     },
     {
       "name": "Department of Health, Disability and Ageing",
       "slug": "department-of-health-disability-and-ageing",
       "count": 2127,
-      "soonCount": 1836,
-      "soonValue": 4256083740
+      "soonCount": 1833,
+      "soonValue": 4241415554
     },
     {
       "name": "National Blood Authority",

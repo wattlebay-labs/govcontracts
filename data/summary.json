@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:01:31Z",
+  "generatedAt": "2026-12-24T22:59:56Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,77 +11,77 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 46,
+  "runs": 47,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-23T23:00:29Z",
-    "contractLastModified": "2026-12-23T23:00:29Z",
-    "contractEnd": "2027-12-24T00:00:00Z"
+    "contractPublished": "2026-12-24T22:59:06Z",
+    "contractLastModified": "2026-12-24T22:59:06Z",
+    "contractEnd": "2027-12-25T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-24T00:00:00Z",
-    "target": "2027-12-24T00:00:00Z",
+    "fetchedTo": "2027-12-25T00:00:00Z",
+    "target": "2027-12-25T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
-      "releases": 426,
-      "from": "2026-12-21T23:11:00Z",
-      "to": "2026-12-23T23:00:29Z",
+      "releases": 304,
+      "from": "2026-12-22T23:00:29Z",
+      "to": "2026-12-24T22:59:06Z",
       "caughtUp": true,
-      "cursor": "2026-12-23T23:00:29Z"
+      "cursor": "2026-12-24T22:59:06Z"
     },
     "contractLastModified": {
       "windows": 1,
-      "releases": 1355,
-      "from": "2026-12-21T23:11:00Z",
-      "to": "2026-12-23T23:00:29Z",
+      "releases": 1064,
+      "from": "2026-12-22T23:00:29Z",
+      "to": "2026-12-24T22:59:06Z",
       "caughtUp": true,
-      "cursor": "2026-12-23T23:00:29Z"
+      "cursor": "2026-12-24T22:59:06Z"
     },
     "contractEnd": {
       "windows": 1,
-      "releases": 45,
-      "from": "2027-12-23T00:00:00Z",
-      "to": "2027-12-24T00:00:00Z",
+      "releases": 6,
+      "from": "2027-12-24T00:00:00Z",
+      "to": "2027-12-25T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-24T00:00:00Z"
+      "cursor": "2027-12-25T00:00:00Z"
     }
   },
-  "requests": 22,
-  "pages": 22,
-  "seconds": 61,
+  "requests": 18,
+  "pages": 18,
+  "seconds": 50,
   "budgetSpent": false,
   "windowsTried": 3,
   "windowsOk": 3,
   "emptyWindows": 0,
-  "largestWindow": 1355,
+  "largestWindow": 1064,
   "windowsWithMorePages": 2,
-  "contractsBefore": 48426,
-  "contracts": 48718,
-  "contractsEndingWithinHorizon": 39885,
-  "amendedContracts": 16009,
-  "suppliers": 10948,
+  "contractsBefore": 48718,
+  "contracts": 48816,
+  "contractsEndingWithinHorizon": 39899,
+  "amendedContracts": 16039,
+  "suppliers": 10971,
   "agencies": 138,
   "categories": 504,
-  "totalValue": 188050677885,
+  "totalValue": 188196425370,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 21626845,
+  "bytes": 21671455,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 1166,
-      "contractAmendment": 660
+      "contract": 848,
+      "contractAmendment": 526
     },
     "lastModified": {
-      "releases": 1355,
-      "amendments": 646,
-      "alsoInPublishedPull": 426,
-      "newToDataset": 57
+      "releases": 1064,
+      "amendments": 523,
+      "alsoInPublishedPull": 304,
+      "newToDataset": 12
     },
     "amendmentSamples": [
       {
@@ -126,7 +126,7 @@
         "previous": {
           "id": "CN4297158",
           "notice": "CN4297158",
-          "released": "2026-12-21T04:20:28Z",
+          "released": "2026-12-23T00:35:07Z",
           "description": "Stand Build",
           "agency": "Department of Defence",
           "agencyAbn": "62950639680",
@@ -134,10 +134,68 @@
           "supplier": "F&E LLC FZE Informa FZE",
           "supplierAbn": null,
           "supplierState": "Outside Australia",
-          "value": 312698.41,
+          "value": 328333.31,
           "start": "2026-12-09T13:00:00Z",
           "end": "2027-11-25T13:00:00Z",
           "unspsc": "80141900",
+          "method": "Limited tender",
+          "amendment": true
+        }
+      },
+      {
+        "dateType": "contractLastModified",
+        "ocid": "prod-06f1c780fd3b4034ad49c937cadc60d8",
+        "releaseDate": "2026-12-23T23:37:32Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4296867",
+          "awardID": "CN4296867-13766efd03d549079eb3f508f9d11ad0",
+          "dateSigned": "2026-12-20T23:44:29Z",
+          "description": "Cross-agency co-design capability program",
+          "title": "CON012699",
+          "items": [
+            {
+              "id": "86000000-ed885ec964da43a9a05bd9dd25f57dcf",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "86000000"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-08-09T14:00:00Z",
+            "endDate": "2027-06-29T14:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "173042.95"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4296867-A1",
+              "releaseID": "prod-06f1c780fd3b4034ad49c937cadc60d8-2044282871e83cfca244a18d040256a2",
+              "amendsReleaseID": "prod-06f1c780fd3b4034ad49c937cadc60d8-f9eb07808bdd3635b89aa7a5b75038e5"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4296867",
+          "notice": "CN4296867",
+          "released": "2026-12-20T23:44:29Z",
+          "description": "Cross-agency co-design capability program",
+          "agency": "Department of Veterans' Affairs",
+          "agencyAbn": "23964290824",
+          "division": "Finance and Portfolio Division",
+          "supplier": "Agency for Clinical Innovation",
+          "supplierAbn": "89809648636",
+          "supplierState": "NSW",
+          "value": 157311.77,
+          "start": "2026-08-09T14:00:00Z",
+          "end": "2027-06-29T14:00:00Z",
+          "unspsc": "86000000",
           "method": "Limited tender",
           "amendment": false
         }
@@ -184,7 +242,7 @@
         "previous": {
           "id": "CN4294226",
           "notice": "CN4294226",
-          "released": "2026-12-10T02:38:12Z",
+          "released": "2026-12-23T10:19:49Z",
           "description": "Labour Hire services",
           "agency": "Department of Climate Change, Energy, the Environment and Water",
           "agencyAbn": "63573932849",
@@ -192,126 +250,68 @@
           "supplier": "HAYS SPECIALIST RECRUITMENT (AUSTRALIA) PTY LIMITED",
           "supplierAbn": "47001407281",
           "supplierState": "NSW",
-          "value": 125037,
+          "value": 121266,
           "start": "2026-12-06T13:00:00Z",
           "end": "2027-06-29T14:00:00Z",
           "unspsc": "80111600",
           "method": "Open tender",
-          "amendment": false
-        }
-      },
-      {
-        "dateType": "contractLastModified",
-        "ocid": "prod-7805f671caf8495fbeabfce6d5ddbd21",
-        "releaseDate": "2026-12-23T01:45:44Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4293824",
-          "awardID": "CN4293824-01687dfdf1c14274b5e31adcb113a1f8",
-          "dateSigned": "2026-12-08T22:12:12Z",
-          "description": "Building Works",
-          "title": "4600095028",
-          "items": [
-            {
-              "id": "72100000-d8b6a3864fc64db2aacfdfd4bf114954",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "72100000"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "1900-01-01T00:00:00Z",
-            "endDate": "1900-01-01T00:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "0.11"
-          },
-          "status": "cancelled",
-          "amendments": [
-            {
-              "id": "CN4293824-A1",
-              "releaseID": "prod-7805f671caf8495fbeabfce6d5ddbd21-49c1f27d1a3c342e97a5e524e19dce30",
-              "amendsReleaseID": "prod-7805f671caf8495fbeabfce6d5ddbd21-143f19be2b8e376bbf60a1f9bbb5d29f"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4293824",
-          "notice": "CN4293824",
-          "released": "2026-12-08T22:12:12Z",
-          "description": "Building Works",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "SEG",
-          "supplier": "VERSATILE ZONE CONSTRUCTION PTY LTD",
-          "supplierAbn": "36166142267",
-          "supplierState": "NSW",
-          "value": 6568024.1,
-          "start": "1900-01-01T00:00:00Z",
-          "end": "1900-01-01T00:00:00Z",
-          "unspsc": "72100000",
-          "method": "Open tender",
-          "amendment": false
+          "amendment": true
         }
       }
     ]
   },
   "sample": [
     {
-      "id": "CN4283780",
-      "notice": "CN4283780",
-      "released": "2026-11-25T04:49:50Z",
-      "description": "Watercraft Maintenance",
-      "agency": "Department of Defence",
-      "agencyAbn": "62950639680",
-      "division": "JCG",
-      "supplier": "BIRDON PTY LTD",
-      "supplierAbn": "59002810255",
-      "supplierState": "NSW",
-      "value": 23513.05,
-      "start": "2026-10-18T13:00:00Z",
-      "end": "2026-12-24T13:00:00Z",
-      "unspsc": "25110000",
-      "method": "Limited tender",
-      "amendment": true
+      "id": "CN4274894",
+      "notice": "CN4274894",
+      "released": "2026-09-07T23:20:19Z",
+      "description": "Water Purchase",
+      "agency": "Department of Climate Change, Energy, the Environment and Water",
+      "agencyAbn": "63573932849",
+      "division": null,
+      "supplier": "Peter J & Helena G Barich",
+      "supplierAbn": null,
+      "supplierState": "SA",
+      "value": 800000,
+      "start": "2026-06-25T14:00:00Z",
+      "end": "2026-12-25T13:00:00Z",
+      "unspsc": "77100000",
+      "method": "Open tender",
+      "amendment": false
     },
     {
-      "id": "CN4287901",
-      "notice": "CN4287901",
-      "released": "2026-11-25T04:50:31Z",
-      "description": "Watercraft Maintenance Support",
+      "id": "CN4261077",
+      "notice": "CN4261077",
+      "released": "2026-07-15T03:23:00Z",
+      "description": "Software Support",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
-      "division": "JCG",
-      "supplier": "BIRDON PTY LTD",
-      "supplierAbn": "59002810255",
-      "supplierState": "NSW",
-      "value": 23513.05,
-      "start": "2026-10-21T13:00:00Z",
-      "end": "2026-12-24T13:00:00Z",
-      "unspsc": "25110000",
+      "division": "AIRF",
+      "supplier": "FAST TRACK (AUST) PTY LTD",
+      "supplierAbn": "90096536855",
+      "supplierState": "QLD",
+      "value": 155045,
+      "start": "2026-06-29T14:00:00Z",
+      "end": "2026-12-25T13:00:00Z",
+      "unspsc": "81112200",
       "method": "Limited tender",
-      "amendment": true
+      "amendment": false
     },
     {
-      "id": "CN4286107",
-      "notice": "CN4286107",
-      "released": "2026-11-02T03:59:53Z",
-      "description": "Safety Equipment",
-      "agency": "Department of Defence",
-      "agencyAbn": "62950639680",
-      "division": "CASG",
-      "supplier": "GATH SPORTS PTY LTD",
-      "supplierAbn": "94359189752",
-      "supplierState": "WA",
-      "value": 17560.4,
-      "start": "2026-10-29T13:00:00Z",
-      "end": "2026-12-24T13:00:00Z",
-      "unspsc": "46180000",
+      "id": "CN4260351",
+      "notice": "CN4260351",
+      "released": "2026-07-10T11:16:26Z",
+      "description": "AI Algorithm Testing",
+      "agency": "Department of Home Affairs",
+      "agencyAbn": "33380054835",
+      "division": "BUSINESS ENABLING SERVICES DIVISION",
+      "supplier": "COMMONWEALTH SCIENTIFIC AND",
+      "supplierAbn": "41687119230",
+      "supplierState": "ACT",
+      "value": 120893.3,
+      "start": "2026-06-25T14:00:00Z",
+      "end": "2026-12-25T13:00:00Z",
+      "unspsc": "93131703",
       "method": "Limited tender",
       "amendment": false
     }

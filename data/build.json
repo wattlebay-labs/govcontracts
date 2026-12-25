@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T23:00:02Z",
-  "dataUpdated": "2026-12-24T22:59:56Z",
+  "generatedAt": "2026-12-25T22:59:11Z",
+  "dataUpdated": "2026-12-25T22:59:05Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "pages": {
     "total": 11647,
     "home": 1,
@@ -13,18 +13,18 @@
     "other": 3
   },
   "directories": 11646,
-  "bytes": 70289946,
+  "bytes": 70281883,
   "largestPage": {
     "path": "suppliers/a/index.html",
-    "bytes": 181025
+    "bytes": 181024
   },
-  "seconds": 2.1,
-  "records": 48816,
+  "seconds": 3.4,
+  "records": 48817,
   "contracts": {
-    "count": 48816,
-    "value": 188196425370.26904,
-    "soonCount": 39935,
-    "soonValue": 112603821431.81009
+    "count": 48817,
+    "value": 188196498004.98904,
+    "soonCount": 39899,
+    "soonValue": 112582931169.44008
   },
   "suppliers": 10971,
   "agencies": 138,
@@ -41,8 +41,8 @@
   "months": [
     {
       "ym": "2026-12",
-      "count": 3514,
-      "value": 19583117791.14995
+      "count": 3475,
+      "value": 19561379455.539948
     },
     {
       "ym": "2027-01",
@@ -101,8 +101,8 @@
     },
     {
       "ym": "2027-12",
-      "count": 850,
-      "value": 1986596611.3900003
+      "count": 853,
+      "value": 1987444684.6300004
     }
   ],
   "categoriesWithLabel": 248,
@@ -184,8 +184,8 @@
         "ICT Contractor Services"
       ],
       "count": 2576,
-      "soonCount": 2345,
-      "soonValue": 5511880141
+      "soonCount": 2344,
+      "soonValue": 5511780141
     },
     {
       "code": "92110000",
@@ -210,8 +210,8 @@
         "Marine Equipment"
       ],
       "count": 271,
-      "soonCount": 194,
-      "soonValue": 4855930630
+      "soonCount": 192,
+      "soonValue": 4855873658
     },
     {
       "code": "80131500",
@@ -249,8 +249,8 @@
         "Support Services"
       ],
       "count": 1294,
-      "soonCount": 1120,
-      "soonValue": 4201801752
+      "soonCount": 1119,
+      "soonValue": 4200906296
     },
     {
       "code": "43190000",
@@ -262,17 +262,17 @@
         "Communications Devices and Accessories"
       ],
       "count": 258,
-      "soonCount": 203,
-      "soonValue": 4158914595
+      "soonCount": 201,
+      "soonValue": 4158648564
     }
   ],
   "topAgencies": [
     {
       "name": "Department of Defence",
       "slug": "department-of-defence",
-      "count": 13538,
-      "soonCount": 9802,
-      "soonValue": 58460173534
+      "count": 13539,
+      "soonCount": 9777,
+      "soonValue": 58439856235
     },
     {
       "name": "Department of Employment and Workplace Relations",
@@ -285,8 +285,8 @@
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
       "count": 1700,
-      "soonCount": 1471,
-      "soonValue": 7298407348
+      "soonCount": 1470,
+      "soonValue": 7298206241
     },
     {
       "name": "Department of Health, Disability and Ageing",

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T22:59:11Z",
-  "dataUpdated": "2026-12-25T22:59:05Z",
+  "generatedAt": "2026-12-26T21:53:49Z",
+  "dataUpdated": "2026-12-26T21:53:44Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-26",
+  "today": "2026-12-27",
   "pages": {
     "total": 11647,
     "home": 1,
@@ -13,18 +13,18 @@
     "other": 3
   },
   "directories": 11646,
-  "bytes": 70281883,
+  "bytes": 70279092,
   "largestPage": {
     "path": "suppliers/a/index.html",
     "bytes": 181024
   },
-  "seconds": 3.4,
-  "records": 48817,
+  "seconds": 3.3,
+  "records": 48819,
   "contracts": {
-    "count": 48817,
-    "value": 188196498004.98904,
-    "soonCount": 39899,
-    "soonValue": 112582931169.44008
+    "count": 48819,
+    "value": 188196689427.50903,
+    "soonCount": 39886,
+    "soonValue": 112579420358.97008
   },
   "suppliers": 10971,
   "agencies": 138,
@@ -41,8 +41,8 @@
   "months": [
     {
       "ym": "2026-12",
-      "count": 3475,
-      "value": 19561379455.539948
+      "count": 3457,
+      "value": 19556429465.409946
     },
     {
       "ym": "2027-01",
@@ -101,8 +101,8 @@
     },
     {
       "ym": "2027-12",
-      "count": 853,
-      "value": 1987444684.6300004
+      "count": 858,
+      "value": 1988883864.2900002
     }
   ],
   "categoriesWithLabel": 248,
@@ -237,7 +237,7 @@
       ],
       "count": 7823,
       "soonCount": 6921,
-      "soonValue": 4238228216
+      "soonValue": 4238246405
     },
     {
       "code": "80161500",
@@ -270,9 +270,9 @@
     {
       "name": "Department of Defence",
       "slug": "department-of-defence",
-      "count": 13539,
-      "soonCount": 9777,
-      "soonValue": 58439856235
+      "count": 13540,
+      "soonCount": 9772,
+      "soonValue": 58438716164
     },
     {
       "name": "Department of Employment and Workplace Relations",
@@ -284,9 +284,9 @@
     {
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
-      "count": 1700,
-      "soonCount": 1470,
-      "soonValue": 7298206241
+      "count": 1701,
+      "soonCount": 1469,
+      "soonValue": 7298085348
     },
     {
       "name": "Department of Health, Disability and Ageing",

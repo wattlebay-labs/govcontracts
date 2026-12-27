@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-26T21:53:49Z",
-  "dataUpdated": "2026-12-26T21:53:44Z",
+  "generatedAt": "2026-12-27T22:20:07Z",
+  "dataUpdated": "2026-12-27T22:20:01Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-27",
+  "today": "2026-12-28",
   "pages": {
-    "total": 11647,
+    "total": 11648,
     "home": 1,
     "category": 504,
     "agency": 138,
-    "supplier": 10971,
+    "supplier": 10972,
     "index": 30,
     "other": 3
   },
-  "directories": 11646,
-  "bytes": 70279092,
+  "directories": 11647,
+  "bytes": 70281367,
   "largestPage": {
     "path": "suppliers/a/index.html",
-    "bytes": 181024
+    "bytes": 181196
   },
-  "seconds": 3.3,
-  "records": 48819,
+  "seconds": 4.1,
+  "records": 48820,
   "contracts": {
-    "count": 48819,
-    "value": 188196689427.50903,
-    "soonCount": 39886,
-    "soonValue": 112579420358.97008
+    "count": 48820,
+    "value": 188196720012.51904,
+    "soonCount": 39877,
+    "soonValue": 112575517305.70009
   },
-  "suppliers": 10971,
+  "suppliers": 10972,
   "agencies": 138,
   "categories": 504,
   "skipped": {
@@ -41,8 +41,8 @@
   "months": [
     {
       "ym": "2026-12",
-      "count": 3457,
-      "value": 19556429465.409946
+      "count": 3444,
+      "value": 19552105323.34995
     },
     {
       "ym": "2027-01",
@@ -101,8 +101,8 @@
     },
     {
       "ym": "2027-12",
-      "count": 858,
-      "value": 1988883864.2900002
+      "count": 862,
+      "value": 1989304953.0800002
     }
   ],
   "categoriesWithLabel": 248,
@@ -170,7 +170,7 @@
         "Building Works",
         "Refurbishment Works"
       ],
-      "count": 1250,
+      "count": 1251,
       "soonCount": 865,
       "soonValue": 6720136087
     },
@@ -184,8 +184,8 @@
         "ICT Contractor Services"
       ],
       "count": 2576,
-      "soonCount": 2344,
-      "soonValue": 5511780141
+      "soonCount": 2343,
+      "soonValue": 5511767399
     },
     {
       "code": "92110000",
@@ -236,8 +236,8 @@
         "Temporary Personnel"
       ],
       "count": 7823,
-      "soonCount": 6921,
-      "soonValue": 4238246405
+      "soonCount": 6919,
+      "soonValue": 4235967303
     },
     {
       "code": "80161500",
@@ -271,8 +271,8 @@
       "name": "Department of Defence",
       "slug": "department-of-defence",
       "count": 13540,
-      "soonCount": 9772,
-      "soonValue": 58438716164
+      "soonCount": 9771,
+      "soonValue": 58438799184
     },
     {
       "name": "Department of Employment and Workplace Relations",
@@ -285,8 +285,8 @@
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
       "count": 1701,
-      "soonCount": 1469,
-      "soonValue": 7298085348
+      "soonCount": 1466,
+      "soonValue": 7297865578
     },
     {
       "name": "Department of Health, Disability and Ageing",

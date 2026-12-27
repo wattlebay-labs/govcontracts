@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T21:53:54Z",
-  "dataUpdated": "2026-12-26T21:53:44Z",
-  "today": "2026-12-27",
+  "generatedAt": "2026-12-27T22:20:13Z",
+  "dataUpdated": "2026-12-27T22:20:01Z",
+  "today": "2026-12-28",
   "ok": true,
   "problems": [],
   "problemCount": 0,
@@ -9,9 +9,9 @@
   "reports": 504,
   "reportsWithTitle": 500,
   "files": 2016,
-  "bytes": 25867723,
-  "seconds": 2.3,
-  "contractsInReports": 48819,
+  "bytes": 25868195,
+  "seconds": 2.8,
+  "contractsInReports": 48820,
   "medianContracts": 15,
   "categoriesBySize": [
     {
@@ -44,8 +44,8 @@
       "suppliers": 988,
       "agencies": 102,
       "value": 4969295533,
-      "soonCount": 6921,
-      "bytes": 3046117
+      "soonCount": 6919,
+      "bytes": 3046086
     },
     {
       "code": "80120000",
@@ -66,8 +66,8 @@
       "suppliers": 573,
       "agencies": 66,
       "value": 6948460713,
-      "soonCount": 2344,
-      "bytes": 1049164
+      "soonCount": 2343,
+      "bytes": 1049148
     },
     {
       "code": "43230000",
@@ -77,8 +77,8 @@
       "suppliers": 819,
       "agencies": 88,
       "value": 2381278902,
-      "soonCount": 1599,
-      "bytes": 889375
+      "soonCount": 1598,
+      "bytes": 889361
     },
     {
       "code": "86000000",
@@ -117,12 +117,12 @@
       "code": "72100000",
       "title": "Building construction and support and maintenance and repair services",
       "label": "Project Management",
-      "contracts": 1250,
-      "suppliers": 375,
+      "contracts": 1251,
+      "suppliers": 376,
       "agencies": 45,
-      "value": 20270583869,
+      "value": 20270614454,
       "soonCount": 865,
-      "bytes": 539852
+      "bytes": 540475
     },
     {
       "code": "43210000",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:53:44Z",
+  "generatedAt": "2026-12-27T22:20:01Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,43 +11,43 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 49,
+  "runs": 50,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-26T21:53:41Z",
-    "contractLastModified": "2026-12-26T21:53:41Z",
-    "contractEnd": "2027-12-27T00:00:00Z"
+    "contractPublished": "2026-12-27T22:19:58Z",
+    "contractLastModified": "2026-12-27T22:19:58Z",
+    "contractEnd": "2027-12-28T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-27T00:00:00Z",
-    "target": "2027-12-27T00:00:00Z",
+    "fetchedTo": "2027-12-28T00:00:00Z",
+    "target": "2027-12-28T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-24T22:58:44Z",
-      "to": "2026-12-26T21:53:41Z",
+      "from": "2026-12-25T21:53:41Z",
+      "to": "2026-12-27T22:19:58Z",
       "caughtUp": true,
-      "cursor": "2026-12-26T21:53:41Z"
+      "cursor": "2026-12-27T22:19:58Z"
     },
     "contractLastModified": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-24T22:58:44Z",
-      "to": "2026-12-26T21:53:41Z",
+      "from": "2026-12-25T21:53:41Z",
+      "to": "2026-12-27T22:19:58Z",
       "caughtUp": true,
-      "cursor": "2026-12-26T21:53:41Z"
+      "cursor": "2026-12-27T22:19:58Z"
     },
     "contractEnd": {
       "windows": 1,
       "releases": 7,
-      "from": "2027-12-26T00:00:00Z",
-      "to": "2027-12-27T00:00:00Z",
+      "from": "2027-12-27T00:00:00Z",
+      "to": "2027-12-28T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-27T00:00:00Z"
+      "cursor": "2027-12-28T00:00:00Z"
     }
   },
   "requests": 3,
@@ -59,23 +59,23 @@
   "emptyWindows": 2,
   "largestWindow": 7,
   "windowsWithMorePages": 0,
-  "contractsBefore": 48817,
-  "contracts": 48819,
-  "contractsEndingWithinHorizon": 39877,
+  "contractsBefore": 48819,
+  "contracts": 48820,
+  "contractsEndingWithinHorizon": 39852,
   "amendedContracts": 16039,
-  "suppliers": 10971,
+  "suppliers": 10972,
   "agencies": 138,
   "categories": 504,
-  "totalValue": 188196689428,
+  "totalValue": 188196720013,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 21672750,
+  "bytes": 21673229,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 4,
-      "contractAmendment": 3
+      "contract": 2,
+      "contractAmendment": 5
     },
     "lastModified": {
       "releases": 0,
@@ -86,174 +86,174 @@
     "amendmentSamples": [
       {
         "dateType": "contractEnd",
-        "ocid": "prod-f3b73835c8a644588240cbffb55b07f9",
-        "releaseDate": "2026-12-22T23:01:45Z",
+        "ocid": "prod-cb407cc66e4346a891b7b8dbcff6b261",
+        "releaseDate": "2025-05-28T01:04:22Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4128483",
-          "awardID": "CN4128483-81ad05079e6c41929ed7eb3e0bda0402",
-          "dateSigned": "2025-02-17T21:06:35Z",
-          "description": "PRTG Paessler Software Annual Subscription",
-          "title": "CON/GAUCON/CON005591/22",
+          "id": "CN4033380",
+          "awardID": "CN4033380-3b4cf043507940c89ace6cf7e271adc8",
+          "dateSigned": "2024-02-08T03:16:59Z",
+          "description": "Building Construction and Support and Maintenance and Repair Services",
+          "title": "4600064329",
           "items": [
             {
-              "id": "81162000-05801ebab66147c790eadf0a378234f0",
+              "id": "72100000-39880e48e7ab4a048d1ff624370b7a46",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "81162000"
+                "id": "72100000"
               }
             }
           ],
           "period": {
-            "startDate": "2024-12-22T13:00:00Z",
-            "endDate": "2027-12-26T13:00:00Z"
+            "startDate": "2024-01-07T13:00:00Z",
+            "endDate": "2027-12-27T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "29332.68"
+            "amount": "93328555.61"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4128483-A1",
-              "releaseID": "prod-f3b73835c8a644588240cbffb55b07f9-49d2ca42cbf336269dd3512c10672f27",
-              "amendsReleaseID": "prod-f3b73835c8a644588240cbffb55b07f9-a6c1bd5e445d306bbc4955169bc0c6bf"
+              "id": "CN4033380-A1",
+              "releaseID": "prod-cb407cc66e4346a891b7b8dbcff6b261-613c005968f737b78982583f1fd19826",
+              "amendsReleaseID": "prod-cb407cc66e4346a891b7b8dbcff6b261-c027e665e7a9349ca95add9c23d03a0a"
             }
           ]
         },
         "previous": {
-          "id": "CN4128483",
-          "notice": "CN4128483",
-          "released": "2026-12-22T23:01:45Z",
-          "description": "PRTG Paessler Software Annual Subscription",
-          "agency": "Aged Care Quality and Safety Commission",
-          "agencyAbn": "80246994451",
-          "division": "ACQSC",
-          "supplier": "Datacom Systems (AU) Pty Ltd",
-          "supplierAbn": "39135427075",
-          "supplierState": "NSW",
-          "value": 76214.67,
-          "start": "2024-12-22T13:00:00Z",
-          "end": "2027-12-26T13:00:00Z",
-          "unspsc": "81162000",
+          "id": "CN4033380",
+          "notice": "CN4033380",
+          "released": "2025-05-28T01:04:22Z",
+          "description": "Building Construction and Support and Maintenance and Repair Services",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "SEG",
+          "supplier": "LENDLEASE CONSTRUCTION (SOUTHERN) PTY LIMITED",
+          "supplierAbn": "56002625130",
+          "supplierState": "WA",
+          "value": 119422996.77,
+          "start": "2024-01-07T13:00:00Z",
+          "end": "2027-12-27T13:00:00Z",
+          "unspsc": "72100000",
           "method": "Open tender",
           "amendment": true
         }
       },
       {
         "dateType": "contractEnd",
-        "ocid": "prod-f3b73835c8a644588240cbffb55b07f9",
-        "releaseDate": "2026-12-22T23:01:45Z",
+        "ocid": "prod-cb407cc66e4346a891b7b8dbcff6b261",
+        "releaseDate": "2025-05-28T01:04:22Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4128483",
-          "awardID": "CN4128483-81ad05079e6c41929ed7eb3e0bda0402",
-          "dateSigned": "2025-02-17T21:06:35Z",
-          "description": "PRTG Paessler Software Annual Subscription",
-          "title": "CON/GAUCON/CON005591/22",
+          "id": "CN4033380",
+          "awardID": "CN4033380-3b4cf043507940c89ace6cf7e271adc8",
+          "dateSigned": "2024-02-08T03:16:59Z",
+          "description": "Building Construction and Support and Maintenance and Repair Services",
+          "title": "4600064329",
           "items": [
             {
-              "id": "81162000-1f70f656bf5b4c158d8023b3f7713ec2",
+              "id": "72100000-b922df7d9b1f4247b226e7c6daf018e3",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "81162000"
+                "id": "72100000"
               }
             }
           ],
           "period": {
-            "startDate": "2024-12-22T13:00:00Z",
-            "endDate": "2027-12-26T13:00:00Z"
+            "startDate": "2024-01-07T13:00:00Z",
+            "endDate": "2027-12-27T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "50390.24"
+            "amount": "106971601.51"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4128483-A2",
-              "releaseID": "prod-f3b73835c8a644588240cbffb55b07f9-8e2a04a2b0b43e668c5f9033891f21c8",
-              "amendsReleaseID": "prod-f3b73835c8a644588240cbffb55b07f9-a6c1bd5e445d306bbc4955169bc0c6bf"
+              "id": "CN4033380-A2",
+              "releaseID": "prod-cb407cc66e4346a891b7b8dbcff6b261-063b9fc201983cffa51ffc4c27960868",
+              "amendsReleaseID": "prod-cb407cc66e4346a891b7b8dbcff6b261-c027e665e7a9349ca95add9c23d03a0a"
             }
           ]
         },
         "previous": {
-          "id": "CN4128483",
-          "notice": "CN4128483",
-          "released": "2026-12-22T23:01:45Z",
-          "description": "PRTG Paessler Software Annual Subscription",
-          "agency": "Aged Care Quality and Safety Commission",
-          "agencyAbn": "80246994451",
-          "division": "ACQSC",
-          "supplier": "Datacom Systems (AU) Pty Ltd",
-          "supplierAbn": "39135427075",
-          "supplierState": "NSW",
-          "value": 29332.68,
-          "start": "2024-12-22T13:00:00Z",
-          "end": "2027-12-26T13:00:00Z",
-          "unspsc": "81162000",
+          "id": "CN4033380",
+          "notice": "CN4033380",
+          "released": "2025-05-28T01:04:22Z",
+          "description": "Building Construction and Support and Maintenance and Repair Services",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "SEG",
+          "supplier": "LENDLEASE BUILDING - NCIS-3 CWF PTY LIMITED",
+          "supplierAbn": "56002625130",
+          "supplierState": "WA",
+          "value": 93328555.61,
+          "start": "2024-01-07T13:00:00Z",
+          "end": "2027-12-27T13:00:00Z",
+          "unspsc": "72100000",
           "method": "Open tender",
           "amendment": true
         }
       },
       {
         "dateType": "contractEnd",
-        "ocid": "prod-f3b73835c8a644588240cbffb55b07f9",
-        "releaseDate": "2026-12-22T23:01:45Z",
+        "ocid": "prod-cb407cc66e4346a891b7b8dbcff6b261",
+        "releaseDate": "2025-05-28T01:04:22Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4128483",
-          "awardID": "CN4128483-81ad05079e6c41929ed7eb3e0bda0402",
-          "dateSigned": "2025-02-17T21:06:35Z",
-          "description": "PRTG Paessler Software Annual Subscription",
-          "title": "CON/GAUCON/CON005591/22",
+          "id": "CN4033380",
+          "awardID": "CN4033380-3b4cf043507940c89ace6cf7e271adc8",
+          "dateSigned": "2024-02-08T03:16:59Z",
+          "description": "Building Construction and Support and Maintenance and Repair Services",
+          "title": "4600064329",
           "items": [
             {
-              "id": "81162000-1705ae9dd05f40fd83c2047453eef0f2",
+              "id": "72100000-3b5db6258c644f8bae48340938df4e00",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "81162000"
+                "id": "72100000"
               }
             }
           ],
           "period": {
-            "startDate": "2024-12-22T13:00:00Z",
-            "endDate": "2027-12-26T13:00:00Z"
+            "startDate": "2024-01-07T13:00:00Z",
+            "endDate": "2027-12-27T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "76214.67"
+            "amount": "118532108.71"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4128483-A3",
-              "releaseID": "prod-f3b73835c8a644588240cbffb55b07f9-b816953f4bac315b893c3e4239090661",
-              "amendsReleaseID": "prod-f3b73835c8a644588240cbffb55b07f9-a6c1bd5e445d306bbc4955169bc0c6bf"
+              "id": "CN4033380-A3",
+              "releaseID": "prod-cb407cc66e4346a891b7b8dbcff6b261-1d7c8734523231f6993afeb5248cf99b",
+              "amendsReleaseID": "prod-cb407cc66e4346a891b7b8dbcff6b261-c027e665e7a9349ca95add9c23d03a0a"
             }
           ]
         },
         "previous": {
-          "id": "CN4128483",
-          "notice": "CN4128483",
-          "released": "2026-12-22T23:01:45Z",
-          "description": "PRTG Paessler Software Annual Subscription",
-          "agency": "Aged Care Quality and Safety Commission",
-          "agencyAbn": "80246994451",
-          "division": "ACQSC",
-          "supplier": "Datacom Systems (AU) Pty Ltd",
-          "supplierAbn": "39135427075",
-          "supplierState": "NSW",
-          "value": 50390.24,
-          "start": "2024-12-22T13:00:00Z",
-          "end": "2027-12-26T13:00:00Z",
-          "unspsc": "81162000",
+          "id": "CN4033380",
+          "notice": "CN4033380",
+          "released": "2025-05-28T01:04:22Z",
+          "description": "Building Construction and Support and Maintenance and Repair Services",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "SEG",
+          "supplier": "LENDLEASE CONSTRUCTION (SOUTHERN) PTY LIMITED",
+          "supplierAbn": "56002625130",
+          "supplierState": "WA",
+          "value": 106971601.51,
+          "start": "2024-01-07T13:00:00Z",
+          "end": "2027-12-27T13:00:00Z",
+          "unspsc": "72100000",
           "method": "Open tender",
           "amendment": true
         }
@@ -262,56 +262,56 @@
   },
   "sample": [
     {
-      "id": "CN4285834",
-      "notice": "CN4285834",
-      "released": "2026-10-30T05:45:10Z",
-      "description": "Provision of ICT Professional Services for ERP Second pass Business Case Support",
-      "agency": "Australian Taxation Office",
-      "agencyAbn": "51824753556",
-      "division": "ATO FINANCE",
-      "supplier": "REASON GROUP PTY LTD",
-      "supplierAbn": "34128711348",
-      "supplierState": "ACT",
-      "value": 445243.7,
-      "start": "2026-09-28T14:00:00Z",
-      "end": "2026-12-27T13:00:00Z",
-      "unspsc": "80111600",
-      "method": "Open tender",
-      "amendment": false
-    },
-    {
-      "id": "CN4282282",
-      "notice": "CN4282282",
-      "released": "2026-10-13T01:40:42Z",
-      "description": "Preparation of the environmental approvals",
-      "agency": "Department of Climate Change, Energy, the Environment and Water",
-      "agencyAbn": "63573932849",
-      "division": null,
-      "supplier": "ECOZ Pty Ltd [632]",
-      "supplierAbn": "81143989039",
-      "supplierState": "NT",
-      "value": 15983,
-      "start": "2026-10-04T13:00:00Z",
-      "end": "2026-12-27T13:00:00Z",
-      "unspsc": "77110000",
+      "id": "CN4287173",
+      "notice": "CN4287173",
+      "released": "2026-11-06T03:09:15Z",
+      "description": "Books",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "CASG",
+      "supplier": "SNOWROCK INTERNATIONAL PTY. LTD.",
+      "supplierAbn": "95135317145",
+      "supplierState": "NSW",
+      "value": 117150,
+      "start": "2026-09-13T14:00:00Z",
+      "end": "2026-12-28T13:00:00Z",
+      "unspsc": "14110000",
       "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4281658",
-      "notice": "CN4281658",
-      "released": "2026-10-09T04:52:30Z",
-      "description": "Provision of catering services",
-      "agency": "Australian Federal Police",
-      "agencyAbn": "17864931143",
-      "division": "CORPORATE CO-ORDINATION AND DE",
-      "supplier": "Mt Ararat Hotel Limited",
-      "supplierAbn": null,
-      "supplierState": "ACT",
-      "value": 21480.8,
-      "start": "2026-09-28T14:00:00Z",
-      "end": "2026-12-27T13:00:00Z",
-      "unspsc": "90101600",
+      "id": "CN4286124",
+      "notice": "CN4286124",
+      "released": "2026-11-02T03:59:59Z",
+      "description": "Paints",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "CASG",
+      "supplier": "AERO DEFENCE PTY LTD",
+      "supplierAbn": "42129351220",
+      "supplierState": "QLD",
+      "value": 12938.57,
+      "start": "2026-10-27T13:00:00Z",
+      "end": "2026-12-28T13:00:00Z",
+      "unspsc": "31210000",
+      "method": "Limited tender",
+      "amendment": false
+    },
+    {
+      "id": "CN4287880",
+      "notice": "CN4287880",
+      "released": "2026-11-10T01:55:54Z",
+      "description": "Compressor Service Kits",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "NSSG",
+      "supplier": "DRAEGER AUSTRALIA PTY LTD",
+      "supplierAbn": "99098885539",
+      "supplierState": "VIC",
+      "value": 19547,
+      "start": "2026-11-02T13:00:00Z",
+      "end": "2026-12-28T13:00:00Z",
+      "unspsc": "40150000",
       "method": "Limited tender",
       "amendment": false
     }

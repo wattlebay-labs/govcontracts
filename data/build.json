@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T22:20:07Z",
-  "dataUpdated": "2026-12-27T22:20:01Z",
+  "generatedAt": "2026-12-29T01:58:10Z",
+  "dataUpdated": "2026-12-29T01:58:06Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-28",
+  "today": "2026-12-29",
   "pages": {
     "total": 11648,
     "home": 1,
@@ -13,24 +13,24 @@
     "other": 3
   },
   "directories": 11647,
-  "bytes": 70281367,
+  "bytes": 70296358,
   "largestPage": {
     "path": "suppliers/a/index.html",
     "bytes": 181196
   },
-  "seconds": 4.1,
-  "records": 48820,
+  "seconds": 2.2,
+  "records": 48872,
   "contracts": {
-    "count": 48820,
-    "value": 188196720012.51904,
-    "soonCount": 39877,
-    "soonValue": 112575517305.70009
+    "count": 48872,
+    "value": 188637651774.139,
+    "soonCount": 39852,
+    "soonValue": 112553436707.56013
   },
   "suppliers": 10972,
   "agencies": 138,
   "categories": 504,
   "skipped": {
-    "noSupplierAbn": 3781,
+    "noSupplierAbn": 3786,
     "noCategory": 0,
     "noAgency": 0,
     "badEndDate": 35,
@@ -41,8 +41,8 @@
   "months": [
     {
       "ym": "2026-12",
-      "count": 3444,
-      "value": 19552105323.34995
+      "count": 3417,
+      "value": 19410571143.42996
     },
     {
       "ym": "2027-01",
@@ -101,8 +101,8 @@
     },
     {
       "ym": "2027-12",
-      "count": 862,
-      "value": 1989304953.0800002
+      "count": 864,
+      "value": 2108758534.8600001
     }
   ],
   "categoriesWithLabel": 248,
@@ -144,7 +144,7 @@
         "Community Nursing",
         "Health Technology Assessment"
       ],
-      "count": 601,
+      "count": 602,
       "soonCount": 498,
       "soonValue": 10717576791
     },
@@ -170,9 +170,9 @@
         "Building Works",
         "Refurbishment Works"
       ],
-      "count": 1251,
+      "count": 1255,
       "soonCount": 865,
-      "soonValue": 6720136087
+      "soonValue": 6720495219
     },
     {
       "code": "81110000",
@@ -183,9 +183,9 @@
         "ICT Labour Hire",
         "ICT Contractor Services"
       ],
-      "count": 2576,
-      "soonCount": 2343,
-      "soonValue": 5511767399
+      "count": 2577,
+      "soonCount": 2342,
+      "soonValue": 5504695411
     },
     {
       "code": "92110000",
@@ -222,7 +222,7 @@
         "Electorate Office Lease",
         "Property Lease"
       ],
-      "count": 704,
+      "count": 705,
       "soonCount": 476,
       "soonValue": 4259827474
     },
@@ -236,8 +236,8 @@
         "Temporary Personnel"
       ],
       "count": 7823,
-      "soonCount": 6919,
-      "soonValue": 4235967303
+      "soonCount": 6912,
+      "soonValue": 4233862416
     },
     {
       "code": "80161500",
@@ -261,7 +261,7 @@
         "Communications Equipment",
         "Communications Devices and Accessories"
       ],
-      "count": 258,
+      "count": 273,
       "soonCount": 201,
       "soonValue": 4158648564
     }
@@ -270,9 +270,9 @@
     {
       "name": "Department of Defence",
       "slug": "department-of-defence",
-      "count": 13540,
-      "soonCount": 9771,
-      "soonValue": 58438799184
+      "count": 13568,
+      "soonCount": 9762,
+      "soonValue": 58438610028
     },
     {
       "name": "Department of Employment and Workplace Relations",
@@ -284,16 +284,16 @@
     {
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
-      "count": 1701,
-      "soonCount": 1466,
-      "soonValue": 7297865578
+      "count": 1702,
+      "soonCount": 1463,
+      "soonValue": 7288622888
     },
     {
       "name": "Department of Health, Disability and Ageing",
       "slug": "department-of-health-disability-and-ageing",
-      "count": 2127,
-      "soonCount": 1828,
-      "soonValue": 4238945322
+      "count": 2129,
+      "soonCount": 1827,
+      "soonValue": 4238528147
     },
     {
       "name": "National Blood Authority",

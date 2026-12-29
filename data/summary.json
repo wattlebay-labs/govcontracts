@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:58:06Z",
+  "generatedAt": "2026-12-29T23:42:02Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,11 +11,11 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 51,
+  "runs": 52,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-29T01:57:56Z",
-    "contractLastModified": "2026-12-29T01:57:56Z",
+    "contractPublished": "2026-12-29T23:42:00Z",
+    "contractLastModified": "2026-12-29T23:42:00Z",
     "contractEnd": "2027-12-30T00:00:00Z"
   },
   "horizon": {
@@ -28,40 +28,40 @@
     "contractPublished": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-26T22:19:58Z",
-      "to": "2026-12-29T01:57:56Z",
+      "from": "2026-12-28T01:57:56Z",
+      "to": "2026-12-29T23:42:00Z",
       "caughtUp": true,
-      "cursor": "2026-12-29T01:57:56Z"
+      "cursor": "2026-12-29T23:42:00Z"
     },
     "contractLastModified": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-26T22:19:58Z",
-      "to": "2026-12-29T01:57:56Z",
+      "from": "2026-12-28T01:57:56Z",
+      "to": "2026-12-29T23:42:00Z",
       "caughtUp": true,
-      "cursor": "2026-12-29T01:57:56Z"
+      "cursor": "2026-12-29T23:42:00Z"
     },
     "contractEnd": {
-      "windows": 1,
-      "releases": 147,
-      "from": "2027-12-28T00:00:00Z",
+      "windows": 0,
+      "releases": 0,
+      "from": "2027-12-30T00:00:00Z",
       "to": "2027-12-30T00:00:00Z",
       "caughtUp": true,
       "cursor": "2027-12-30T00:00:00Z"
     }
   },
-  "requests": 5,
-  "pages": 5,
-  "seconds": 10,
+  "requests": 2,
+  "pages": 2,
+  "seconds": 1,
   "budgetSpent": false,
-  "windowsTried": 3,
-  "windowsOk": 3,
+  "windowsTried": 2,
+  "windowsOk": 2,
   "emptyWindows": 2,
-  "largestWindow": 147,
-  "windowsWithMorePages": 1,
-  "contractsBefore": 48820,
+  "largestWindow": 0,
+  "windowsWithMorePages": 0,
+  "contractsBefore": 48872,
   "contracts": 48872,
-  "contractsEndingWithinHorizon": 39823,
+  "contractsEndingWithinHorizon": 39629,
   "amendedContracts": 16060,
   "suppliers": 10972,
   "agencies": 138,
@@ -73,245 +73,68 @@
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
-    "tags": {
-      "contract": 75,
-      "contractAmendment": 72
-    },
+    "tags": {},
     "lastModified": {
       "releases": 0,
       "amendments": 0,
       "alsoInPublishedPull": 0,
       "newToDataset": 0
     },
-    "amendmentSamples": [
-      {
-        "dateType": "contractEnd",
-        "ocid": "prod-d1c10cba18114608befb79d3c29dded4",
-        "releaseDate": "2026-12-21T04:10:25Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4283755",
-          "awardID": "CN4283755-6ab9379c9b774080b9738dd9fac20ede",
-          "dateSigned": "2026-10-20T21:28:24Z",
-          "description": "Project Manager and minor work team",
-          "items": [
-            {
-              "id": "72153600-5e1a0cb39bd54d3ca86b2b410b4bd6b8",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "72153600"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-08-23T14:00:00Z",
-            "endDate": "2027-12-29T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "1339981.10"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4283755-A1",
-              "releaseID": "prod-d1c10cba18114608befb79d3c29dded4-63dfd120596a3c9da23a1209a39e5756",
-              "amendsReleaseID": "prod-d1c10cba18114608befb79d3c29dded4-4342c65ac59a3314befc8c6365e9c3f0"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4283755",
-          "notice": "CN4283755",
-          "released": "2026-12-21T04:10:25Z",
-          "description": "Project Manager and minor work team",
-          "agency": "National Gallery of Australia",
-          "agencyAbn": "27855975449",
-          "division": null,
-          "supplier": "Jones Lang LaSalle (ACT) Pty Ltd",
-          "supplierAbn": "69008585260",
-          "supplierState": "ACT",
-          "value": 1339981.1,
-          "start": "2026-08-23T14:00:00Z",
-          "end": "2027-12-29T13:00:00Z",
-          "unspsc": "72153600",
-          "method": "Prequalified tender",
-          "amendment": true
-        }
-      },
-      {
-        "dateType": "contractEnd",
-        "ocid": "prod-bbf9cfe77eae4794a022b353287a88ee",
-        "releaseDate": "2026-09-15T02:37:24Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4233028",
-          "awardID": "CN4233028-2aeb547f81a34c4b976a044cee84c48c",
-          "dateSigned": "2026-04-16T04:43:48Z",
-          "description": "Newcastle Office Relocation Project(NEWORP)",
-          "title": "CON006678",
-          "items": [
-            {
-              "id": "72100000-cad00d6ef03f4efa8dc05103f50dad09",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "72100000"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-02-05T13:00:00Z",
-            "endDate": "2027-12-29T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "2794207.37"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4233028-A1",
-              "releaseID": "prod-bbf9cfe77eae4794a022b353287a88ee-9d2db0cfee9431348fb41a87423264b3",
-              "amendsReleaseID": "prod-bbf9cfe77eae4794a022b353287a88ee-3d929b2ede383eefaf278e273eacff3d"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4233028",
-          "notice": "CN4233028",
-          "released": "2026-04-16T04:43:48Z",
-          "description": "Newcastle Office Relocation Project(NEWORP)",
-          "agency": "Department of Veterans' Affairs",
-          "agencyAbn": "23964290824",
-          "division": "Finance and Portfolio Division",
-          "supplier": "JONES LANG LASALLE (ACT) PTY LTD",
-          "supplierAbn": "69008585260",
-          "supplierState": "NSW",
-          "value": 1980000,
-          "start": "2026-02-05T13:00:00Z",
-          "end": "2027-12-29T13:00:00Z",
-          "unspsc": "72100000",
-          "method": "Open tender",
-          "amendment": false
-        }
-      },
-      {
-        "dateType": "contractEnd",
-        "ocid": "prod-824b41f56dc34afeaf9569373bb61904",
-        "releaseDate": "2026-08-26T03:27:06Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4228028",
-          "awardID": "CN4228028-d1809719e0d9474dbcceaedb23800579",
-          "dateSigned": "2026-03-25T04:12:06Z",
-          "description": "Darwin Accommodation Project",
-          "title": "CON/GAUCON/CON0004220/4",
-          "items": [
-            {
-              "id": "80161601-2797f05823b1404086eb684b7b90d985",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "80161601"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-03-03T13:00:00Z",
-            "endDate": "2027-12-29T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "1514144.43"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4228028-A1",
-              "releaseID": "prod-824b41f56dc34afeaf9569373bb61904-56bb935add9936cfa2db893011ef9993",
-              "amendsReleaseID": "prod-824b41f56dc34afeaf9569373bb61904-122359dca0813337b053a139cd5d4b61"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4228028",
-          "notice": "CN4228028",
-          "released": "2026-03-25T04:12:06Z",
-          "description": "Darwin Accommodation Project",
-          "agency": "Australian Competition and Consumer Commission",
-          "agencyAbn": "94410483623",
-          "division": "Finance and Corporate Services",
-          "supplier": "Cushman & Wakefield Pty Ltd",
-          "supplierAbn": "77074196991",
-          "supplierState": "VIC",
-          "value": 1236400,
-          "start": "2026-03-03T13:00:00Z",
-          "end": "2027-12-29T13:00:00Z",
-          "unspsc": "80161601",
-          "method": "Open tender",
-          "amendment": false
-        }
-      }
-    ]
+    "amendmentSamples": []
   },
   "sample": [
     {
-      "id": "CN4274094",
-      "notice": "CN4274094",
-      "released": "2026-09-03T06:45:44Z",
-      "description": "Recruitment scribe services",
-      "agency": "Australian Centre for Disease Control",
-      "agencyAbn": "37898522818",
-      "division": "AUSTRALIAN CENTRE FOR DISEASE",
-      "supplier": "Horizon One Recruitment Pty Ltd",
-      "supplierAbn": "98129885838",
-      "supplierState": "ACT",
-      "value": 20510.02,
-      "start": "2026-08-30T14:00:00Z",
-      "end": "2026-12-29T13:00:00Z",
-      "unspsc": "80111700",
-      "method": "Open tender",
-      "amendment": false
-    },
-    {
-      "id": "CN4269262",
-      "notice": "CN4269262",
-      "released": "2026-12-11T05:04:57Z",
-      "description": "SEQ Flash vs Riverine Assessment",
-      "agency": "Bureau of Meteorology",
-      "agencyAbn": "92637533532",
-      "division": null,
-      "supplier": "HARC Services Pty Ltd",
-      "supplierAbn": "52667999402",
-      "supplierState": "QLD",
-      "value": 104952.1,
-      "start": "2026-07-31T14:00:00Z",
-      "end": "2026-12-29T13:00:00Z",
-      "unspsc": "77101600",
-      "method": "Open tender",
+      "id": "CN3902356",
+      "notice": "CN3902356",
+      "released": "2026-12-22T02:32:33Z",
+      "description": "Electorate Office Lease",
+      "agency": "Department of Finance",
+      "agencyAbn": "61970632495",
+      "division": "CHIEF FINANCIAL OFFICER BRANCH",
+      "supplier": "Shopping Centres Australasia Property Group RE Limited",
+      "supplierAbn": "47158809851",
+      "supplierState": "TAS",
+      "value": 427424.56,
+      "start": "2022-06-23T14:00:00Z",
+      "end": "2026-12-30T13:00:00Z",
+      "unspsc": "80131500",
+      "method": "Limited tender",
       "amendment": true
     },
     {
-      "id": "CN4195841",
-      "notice": "CN4195841",
-      "released": "2026-12-10T04:17:03Z",
-      "description": "EL1- Office Manager",
-      "agency": "Administrative Review Tribunal",
-      "agencyAbn": null,
-      "division": null,
-      "supplier": "RANDSTAD PTY LIMITED",
-      "supplierAbn": "28080275378",
-      "supplierState": "NSW",
-      "value": 308211.2,
-      "start": "2025-10-12T13:00:00Z",
-      "end": "2026-12-29T13:00:00Z",
-      "unspsc": "80111600",
-      "method": "Open tender",
+      "id": "CN4282452",
+      "notice": "CN4282452",
+      "released": "2026-12-20T23:44:54Z",
+      "description": "Frankfurt office security",
+      "agency": "Austrade",
+      "agencyAbn": "11764698227",
+      "division": "CORPORATE SERVICES GROUP",
+      "supplier": "SECURITAS ADVANCED SECURITY MITTE",
+      "supplierAbn": null,
+      "supplierState": "Outside Australia",
+      "value": 513544.8,
+      "start": "2022-10-31T13:00:00Z",
+      "end": "2026-12-30T13:00:00Z",
+      "unspsc": "76111500",
+      "method": "Limited tender",
+      "amendment": true
+    },
+    {
+      "id": "CN3913229",
+      "notice": "CN3913229",
+      "released": "2026-12-17T23:04:40Z",
+      "description": "Software Licence",
+      "agency": "Department of Finance",
+      "agencyAbn": "61970632495",
+      "division": "CHIEF FINANCIAL OFFICER BRANCH",
+      "supplier": "IDENTITY DIGITAL AUSTRALIA PTY LTD",
+      "supplierAbn": "76623428384",
+      "supplierState": "VIC",
+      "value": 149900,
+      "start": "2022-09-06T14:00:00Z",
+      "end": "2026-12-30T13:00:00Z",
+      "unspsc": "81112200",
+      "method": "Limited tender",
       "amendment": true
     }
   ]

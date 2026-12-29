@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T01:58:14Z",
-  "dataUpdated": "2026-12-29T01:58:06Z",
-  "today": "2026-12-29",
+  "generatedAt": "2026-12-29T23:42:13Z",
+  "dataUpdated": "2026-12-29T23:42:01Z",
+  "today": "2026-12-30",
   "ok": true,
   "problems": [],
   "problemCount": 0,
@@ -9,8 +9,8 @@
   "reports": 504,
   "reportsWithTitle": 500,
   "files": 2016,
-  "bytes": 25887161,
-  "seconds": 1.8,
+  "bytes": 25886423,
+  "seconds": 2.1,
   "contractsInReports": 48872,
   "medianContracts": 15,
   "categoriesBySize": [
@@ -44,8 +44,8 @@
       "suppliers": 988,
       "agencies": 102,
       "value": 4969295533,
-      "soonCount": 6912,
-      "bytes": 3045973
+      "soonCount": 6911,
+      "bytes": 3045935
     },
     {
       "code": "80120000",
@@ -55,8 +55,8 @@
       "suppliers": 624,
       "agencies": 90,
       "value": 1259771496,
-      "soonCount": 3205,
-      "bytes": 1481814
+      "soonCount": 3204,
+      "bytes": 1481797
     },
     {
       "code": "81110000",
@@ -78,7 +78,7 @@
       "agencies": 88,
       "value": 2384968301,
       "soonCount": 1598,
-      "bytes": 889667
+      "bytes": 889663
     },
     {
       "code": "86000000",
@@ -88,8 +88,8 @@
       "suppliers": 833,
       "agencies": 88,
       "value": 2340898893,
-      "soonCount": 1390,
-      "bytes": 866148
+      "soonCount": 1389,
+      "bytes": 866131
     },
     {
       "code": "80100000",
@@ -121,8 +121,8 @@
       "suppliers": 376,
       "agencies": 45,
       "value": 20279431995,
-      "soonCount": 865,
-      "bytes": 541939
+      "soonCount": 864,
+      "bytes": 541923
     },
     {
       "code": "43210000",
@@ -132,8 +132,8 @@
       "suppliers": 136,
       "agencies": 57,
       "value": 1322180558,
-      "soonCount": 802,
-      "bytes": 428400
+      "soonCount": 801,
+      "bytes": 428383
     },
     {
       "code": "93140000",

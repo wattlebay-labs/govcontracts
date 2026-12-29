@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T01:58:10Z",
-  "dataUpdated": "2026-12-29T01:58:06Z",
+  "generatedAt": "2026-12-29T23:42:08Z",
+  "dataUpdated": "2026-12-29T23:42:02Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-29",
+  "today": "2026-12-30",
   "pages": {
     "total": 11648,
     "home": 1,
@@ -13,18 +13,18 @@
     "other": 3
   },
   "directories": 11647,
-  "bytes": 70296358,
+  "bytes": 70289883,
   "largestPage": {
     "path": "suppliers/a/index.html",
     "bytes": 181196
   },
-  "seconds": 2.2,
+  "seconds": 3.4,
   "records": 48872,
   "contracts": {
     "count": 48872,
     "value": 188637651774.139,
-    "soonCount": 39852,
-    "soonValue": 112553436707.56013
+    "soonCount": 39823,
+    "soonValue": 112555410183.72011
   },
   "suppliers": 10972,
   "agencies": 138,
@@ -41,8 +41,8 @@
   "months": [
     {
       "ym": "2026-12",
-      "count": 3417,
-      "value": 19410571143.42996
+      "count": 3382,
+      "value": 19403903302.619957
     },
     {
       "ym": "2027-01",
@@ -101,8 +101,8 @@
     },
     {
       "ym": "2027-12",
-      "count": 864,
-      "value": 2108758534.8600001
+      "count": 870,
+      "value": 2117399851.8300002
     }
   ],
   "categoriesWithLabel": 248,
@@ -171,8 +171,8 @@
         "Refurbishment Works"
       ],
       "count": 1255,
-      "soonCount": 865,
-      "soonValue": 6720495219
+      "soonCount": 864,
+      "soonValue": 6720452225
     },
     {
       "code": "81110000",
@@ -210,8 +210,8 @@
         "Marine Equipment"
       ],
       "count": 271,
-      "soonCount": 192,
-      "soonValue": 4855873658
+      "soonCount": 189,
+      "soonValue": 4855637834
     },
     {
       "code": "80131500",
@@ -236,8 +236,8 @@
         "Temporary Personnel"
       ],
       "count": 7823,
-      "soonCount": 6912,
-      "soonValue": 4233862416
+      "soonCount": 6911,
+      "soonValue": 4233300925
     },
     {
       "code": "80161500",
@@ -271,8 +271,8 @@
       "name": "Department of Defence",
       "slug": "department-of-defence",
       "count": 13568,
-      "soonCount": 9762,
-      "soonValue": 58438610028
+      "soonCount": 9742,
+      "soonValue": 58437640038
     },
     {
       "name": "Department of Employment and Workplace Relations",
@@ -285,15 +285,15 @@
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
       "count": 1702,
-      "soonCount": 1463,
-      "soonValue": 7288622888
+      "soonCount": 1464,
+      "soonValue": 7290592229
     },
     {
       "name": "Department of Health, Disability and Ageing",
       "slug": "department-of-health-disability-and-ageing",
       "count": 2129,
-      "soonCount": 1827,
-      "soonValue": 4238528147
+      "soonCount": 1826,
+      "soonValue": 4238414961
     },
     {
       "name": "National Blood Authority",

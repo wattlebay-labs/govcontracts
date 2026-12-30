@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:42:02Z",
+  "generatedAt": "2026-12-30T23:53:13Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,131 +11,309 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 52,
+  "runs": 53,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-29T23:42:00Z",
-    "contractLastModified": "2026-12-29T23:42:00Z",
-    "contractEnd": "2027-12-30T00:00:00Z"
+    "contractPublished": "2026-12-30T23:51:26Z",
+    "contractLastModified": "2026-12-30T23:51:26Z",
+    "contractEnd": "2027-12-31T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2027-12-30T00:00:00Z",
-    "target": "2027-12-30T00:00:00Z",
+    "fetchedTo": "2027-12-31T00:00:00Z",
+    "target": "2027-12-31T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-28T01:57:56Z",
-      "to": "2026-12-29T23:42:00Z",
+      "from": "2026-12-28T23:42:00Z",
+      "to": "2026-12-30T23:51:26Z",
       "caughtUp": true,
-      "cursor": "2026-12-29T23:42:00Z"
+      "cursor": "2026-12-30T23:51:26Z"
     },
     "contractLastModified": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-28T01:57:56Z",
-      "to": "2026-12-29T23:42:00Z",
+      "from": "2026-12-28T23:42:00Z",
+      "to": "2026-12-30T23:51:26Z",
       "caughtUp": true,
-      "cursor": "2026-12-29T23:42:00Z"
+      "cursor": "2026-12-30T23:51:26Z"
     },
     "contractEnd": {
-      "windows": 0,
-      "releases": 0,
+      "windows": 1,
+      "releases": 2611,
       "from": "2027-12-30T00:00:00Z",
-      "to": "2027-12-30T00:00:00Z",
+      "to": "2027-12-31T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2027-12-30T00:00:00Z"
+      "cursor": "2027-12-31T00:00:00Z"
     }
   },
-  "requests": 2,
-  "pages": 2,
-  "seconds": 1,
+  "requests": 30,
+  "pages": 30,
+  "seconds": 106,
   "budgetSpent": false,
-  "windowsTried": 2,
-  "windowsOk": 2,
+  "windowsTried": 3,
+  "windowsOk": 3,
   "emptyWindows": 2,
-  "largestWindow": 0,
-  "windowsWithMorePages": 0,
+  "largestWindow": 2611,
+  "windowsWithMorePages": 1,
   "contractsBefore": 48872,
-  "contracts": 48872,
-  "contractsEndingWithinHorizon": 39629,
-  "amendedContracts": 16060,
-  "suppliers": 10972,
+  "contracts": 49618,
+  "contractsEndingWithinHorizon": 37933,
+  "amendedContracts": 16305,
+  "suppliers": 11055,
   "agencies": 138,
-  "categories": 504,
-  "totalValue": 188637651774,
+  "categories": 506,
+  "totalValue": 200719229806,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 21696682,
+  "bytes": 22028323,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
-    "tags": {},
+    "tags": {
+      "contract": 1422,
+      "contractAmendment": 1189
+    },
     "lastModified": {
       "releases": 0,
       "amendments": 0,
       "alsoInPublishedPull": 0,
       "newToDataset": 0
     },
-    "amendmentSamples": []
+    "amendmentSamples": [
+      {
+        "dateType": "contractEnd",
+        "ocid": "prod-0090bff131fb4a1291760ff08be5830b",
+        "releaseDate": "2026-12-21T00:15:09Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4295072",
+          "awardID": "CN4295072-24d6dcfd322a41719c30ebd3726bee08",
+          "dateSigned": "2026-12-14T02:09:12Z",
+          "description": "Aircraft Spare Parts",
+          "title": "3000958953",
+          "items": [
+            {
+              "id": "25131900-80c5df6706ac4c9cb8385932124078a3",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "25131900"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-12-02T13:00:00Z",
+            "endDate": "2027-12-30T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "51723.28"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4295072-A1",
+              "releaseID": "prod-0090bff131fb4a1291760ff08be5830b-0502e6499b74368bb8a16f3eba4c45a1",
+              "amendsReleaseID": "prod-0090bff131fb4a1291760ff08be5830b-19a3a6f306833464b1a14972c3014669"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4295072",
+          "notice": "CN4295072",
+          "released": "2026-12-21T00:15:09Z",
+          "description": "Aircraft Spare Parts",
+          "agency": "Department of Defence",
+          "agencyAbn": "62950639680",
+          "division": "CASG",
+          "supplier": "ASIA PACIFIC AEROSPACE PTY. LTD.",
+          "supplierAbn": "82057052025",
+          "supplierState": "QLD",
+          "value": 51723.28,
+          "start": "2026-12-02T13:00:00Z",
+          "end": "2027-12-30T13:00:00Z",
+          "unspsc": "25131900",
+          "method": "Limited tender",
+          "amendment": true
+        }
+      },
+      {
+        "dateType": "contractEnd",
+        "ocid": "prod-3ccaab1f9fb540c6983057a3a1b09072",
+        "releaseDate": "2026-11-27T04:57:21Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4283868",
+          "awardID": "CN4283868-802092683d104a7f94638aac9296e52f",
+          "dateSigned": "2026-10-21T02:47:13Z",
+          "description": "Mondular Monitoring Facility at Kiribati",
+          "title": "CON/ARPANSA/CN02363/3",
+          "items": [
+            {
+              "id": "95130000-82085911bc024404ad449a419f4868e4",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "95130000"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-08-31T14:00:00Z",
+            "endDate": "2027-12-30T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "416000.00"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4283868-A1",
+              "releaseID": "prod-3ccaab1f9fb540c6983057a3a1b09072-6eb552ae4a073a439523b83ec6522200",
+              "amendsReleaseID": "prod-3ccaab1f9fb540c6983057a3a1b09072-e06c4b321cac3d5c88e1ebcc1778e4d6"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4283868",
+          "notice": "CN4283868",
+          "released": "2026-11-27T04:57:21Z",
+          "description": "Mondular Monitoring Facility at Kiribati",
+          "agency": "Australian Radiation Protection and Nuclear Safety Agency",
+          "agencyAbn": "61321195155",
+          "division": "Corporate Services",
+          "supplier": "ICS INDUSTRIES PTY LTD",
+          "supplierAbn": "14125123757",
+          "supplierState": "VIC",
+          "value": 416000,
+          "start": "2026-08-31T14:00:00Z",
+          "end": "2027-12-30T13:00:00Z",
+          "unspsc": "95130000",
+          "method": "Limited tender",
+          "amendment": true
+        }
+      },
+      {
+        "dateType": "contractEnd",
+        "ocid": "prod-19cc6688cec94e5bb975954e863b585e",
+        "releaseDate": "2026-12-21T04:47:44Z",
+        "tag": [
+          "contractAmendment"
+        ],
+        "contract": {
+          "id": "CN4283003",
+          "awardID": "CN4283003-e1ad6d9499c44bb0977f0ddcbbaeef1e",
+          "dateSigned": "2026-10-16T04:55:58Z",
+          "description": "JSTOR subscription for 2027",
+          "title": "1900098961",
+          "items": [
+            {
+              "id": "55110000-95af0942164d4477ad8a19bcd3f2a145",
+              "classification": {
+                "scheme": "UNSPSC",
+                "id": "55110000"
+              }
+            }
+          ],
+          "period": {
+            "startDate": "2026-12-31T13:00:00Z",
+            "endDate": "2027-12-30T13:00:00Z"
+          },
+          "value": {
+            "currency": "AUD",
+            "amount": "17055.97"
+          },
+          "status": "active",
+          "amendments": [
+            {
+              "id": "CN4283003-A1",
+              "releaseID": "prod-19cc6688cec94e5bb975954e863b585e-3ec0914972f83c9b912ed0fb818e1a95",
+              "amendsReleaseID": "prod-19cc6688cec94e5bb975954e863b585e-a5f99b064ad2310ebc2fa0e82b2a1a15"
+            }
+          ]
+        },
+        "previous": {
+          "id": "CN4283003",
+          "notice": "CN4283003",
+          "released": "2026-12-21T04:47:44Z",
+          "description": "JSTOR subscription for 2027",
+          "agency": "Department of Parliamentary Services",
+          "agencyAbn": "52997141147",
+          "division": null,
+          "supplier": "Ithaka Harbors Inc.",
+          "supplierAbn": null,
+          "supplierState": "Outside Australia",
+          "value": 17055.97,
+          "start": "2026-12-31T13:00:00Z",
+          "end": "2027-12-30T13:00:00Z",
+          "unspsc": "55110000",
+          "method": "Limited tender",
+          "amendment": true
+        }
+      }
+    ]
   },
   "sample": [
     {
-      "id": "CN3902356",
-      "notice": "CN3902356",
-      "released": "2026-12-22T02:32:33Z",
-      "description": "Electorate Office Lease",
-      "agency": "Department of Finance",
-      "agencyAbn": "61970632495",
-      "division": "CHIEF FINANCIAL OFFICER BRANCH",
-      "supplier": "Shopping Centres Australasia Property Group RE Limited",
-      "supplierAbn": "47158809851",
-      "supplierState": "TAS",
-      "value": 427424.56,
-      "start": "2022-06-23T14:00:00Z",
-      "end": "2026-12-30T13:00:00Z",
-      "unspsc": "80131500",
+      "id": "CN4287171",
+      "notice": "CN4287171",
+      "released": "2026-11-06T03:09:14Z",
+      "description": "Flooring",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "NSSG",
+      "supplier": "PYROTEK PTY LTD",
+      "supplierAbn": "30001824371",
+      "supplierState": "NSW",
+      "value": 11562.03,
+      "start": "2026-11-02T13:00:00Z",
+      "end": "2026-12-31T13:00:00Z",
+      "unspsc": "52100000",
       "method": "Limited tender",
-      "amendment": true
+      "amendment": false
     },
     {
-      "id": "CN4282452",
-      "notice": "CN4282452",
-      "released": "2026-12-20T23:44:54Z",
-      "description": "Frankfurt office security",
-      "agency": "Austrade",
-      "agencyAbn": "11764698227",
-      "division": "CORPORATE SERVICES GROUP",
-      "supplier": "SECURITAS ADVANCED SECURITY MITTE",
-      "supplierAbn": null,
-      "supplierState": "Outside Australia",
-      "value": 513544.8,
-      "start": "2022-10-31T13:00:00Z",
-      "end": "2026-12-30T13:00:00Z",
-      "unspsc": "76111500",
+      "id": "CN4286364",
+      "notice": "CN4286364",
+      "released": "2026-11-03T02:42:46Z",
+      "description": "Aircraft Maintenance",
+      "agency": "Department of Defence",
+      "agencyAbn": "62950639680",
+      "division": "CASG",
+      "supplier": "HELIMODS PTY LTD",
+      "supplierAbn": "32101040448",
+      "supplierState": "QLD",
+      "value": 20501.8,
+      "start": "2026-10-21T13:00:00Z",
+      "end": "2026-12-31T13:00:00Z",
+      "unspsc": "23100000",
       "method": "Limited tender",
-      "amendment": true
+      "amendment": false
     },
     {
-      "id": "CN3913229",
-      "notice": "CN3913229",
-      "released": "2026-12-17T23:04:40Z",
-      "description": "Software Licence",
-      "agency": "Department of Finance",
-      "agencyAbn": "61970632495",
-      "division": "CHIEF FINANCIAL OFFICER BRANCH",
-      "supplier": "IDENTITY DIGITAL AUSTRALIA PTY LTD",
-      "supplierAbn": "76623428384",
+      "id": "CN4287521",
+      "notice": "CN4287521",
+      "released": "2026-11-11T09:07:15Z",
+      "description": "Stony Point Structural Engineering",
+      "agency": "Bureau of Meteorology",
+      "agencyAbn": "92637533532",
+      "division": null,
+      "supplier": "Davis, Naismith & McGovern Pty Ltd",
+      "supplierAbn": "88067531097",
       "supplierState": "VIC",
-      "value": 149900,
-      "start": "2022-09-06T14:00:00Z",
-      "end": "2026-12-30T13:00:00Z",
-      "unspsc": "81112200",
+      "value": 15356,
+      "start": "2026-09-06T14:00:00Z",
+      "end": "2026-12-31T13:00:00Z",
+      "unspsc": "81101500",
       "method": "Limited tender",
-      "amendment": true
+      "amendment": false
     }
   ]
 }

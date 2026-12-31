@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T23:53:26Z",
-  "dataUpdated": "2026-12-30T23:53:12Z",
-  "today": "2026-12-31",
+  "generatedAt": "2026-12-31T23:39:17Z",
+  "dataUpdated": "2026-12-31T23:39:06Z",
+  "today": "2027-01-01",
   "ok": true,
   "problems": [],
   "problemCount": 0,
@@ -9,9 +9,9 @@
   "reports": 506,
   "reportsWithTitle": 502,
   "files": 2024,
-  "bytes": 26211576,
-  "seconds": 2.7,
-  "contractsInReports": 49618,
+  "bytes": 26162477,
+  "seconds": 2.3,
+  "contractsInReports": 49629,
   "medianContracts": 15,
   "categoriesBySize": [
     {
@@ -44,8 +44,8 @@
       "suppliers": 994,
       "agencies": 102,
       "value": 5044086190,
-      "soonCount": 6890,
-      "bytes": 3059807
+      "soonCount": 6936,
+      "bytes": 3058492
     },
     {
       "code": "80120000",
@@ -55,8 +55,8 @@
       "suppliers": 629,
       "agencies": 90,
       "value": 1280014155,
-      "soonCount": 3189,
-      "bytes": 1496662
+      "soonCount": 3024,
+      "bytes": 1493494
     },
     {
       "code": "81110000",
@@ -66,30 +66,30 @@
       "suppliers": 575,
       "agencies": 66,
       "value": 7094105137,
-      "soonCount": 2339,
-      "bytes": 1058784
+      "soonCount": 2081,
+      "bytes": 1053754
     },
     {
       "code": "43230000",
       "title": "Software",
       "label": "Software",
-      "contracts": 1936,
-      "suppliers": 824,
+      "contracts": 1937,
+      "suppliers": 825,
       "agencies": 88,
-      "value": 2399215767,
-      "soonCount": 1591,
-      "bytes": 895499
+      "value": 2399622841,
+      "soonCount": 1555,
+      "bytes": 895051
     },
     {
       "code": "86000000",
       "title": "Education and Training Services",
       "label": "Training Services",
-      "contracts": 1796,
+      "contracts": 1799,
       "suppliers": 845,
       "agencies": 88,
-      "value": 2432966325,
-      "soonCount": 1380,
-      "bytes": 882887
+      "value": 2434389855,
+      "soonCount": 1229,
+      "bytes": 880435
     },
     {
       "code": "80100000",
@@ -99,8 +99,8 @@
       "suppliers": 643,
       "agencies": 99,
       "value": 2061050296,
-      "soonCount": 1191,
-      "bytes": 751015
+      "soonCount": 1102,
+      "bytes": 748912
     },
     {
       "code": "80161500",
@@ -110,19 +110,19 @@
       "suppliers": 430,
       "agencies": 50,
       "value": 8014754449,
-      "soonCount": 1112,
-      "bytes": 563125
+      "soonCount": 1051,
+      "bytes": 561672
     },
     {
       "code": "72100000",
       "title": "Building construction and support and maintenance and repair services",
       "label": "Project Management",
-      "contracts": 1276,
+      "contracts": 1279,
       "suppliers": 381,
       "agencies": 45,
-      "value": 22364779044,
-      "soonCount": 862,
-      "bytes": 550607
+      "value": 22366496839,
+      "soonCount": 827,
+      "bytes": 550576
     },
     {
       "code": "43210000",
@@ -132,8 +132,8 @@
       "suppliers": 136,
       "agencies": 57,
       "value": 1322559667,
-      "soonCount": 797,
-      "bytes": 429820
+      "soonCount": 762,
+      "bytes": 429130
     },
     {
       "code": "93140000",
@@ -144,7 +144,7 @@
       "agencies": 12,
       "value": 456615950,
       "soonCount": 1078,
-      "bytes": 642966
+      "bytes": 642931
     }
   ],
   "smallest": {
@@ -156,6 +156,6 @@
     "agencies": 1,
     "value": 91879,
     "soonCount": 1,
-    "bytes": 5197
+    "bytes": 5192
   }
 }

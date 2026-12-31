@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-30T23:53:19Z",
-  "dataUpdated": "2026-12-30T23:53:13Z",
+  "generatedAt": "2026-12-31T23:39:12Z",
+  "dataUpdated": "2026-12-31T23:39:06Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "pages": {
-    "total": 11733,
+    "total": 11735,
     "home": 1,
     "category": 506,
     "agency": 138,
-    "supplier": 11055,
+    "supplier": 11057,
     "index": 30,
     "other": 3
   },
-  "directories": 11732,
-  "bytes": 70818299,
+  "directories": 11734,
+  "bytes": 70540501,
   "largestPage": {
     "path": "suppliers/a/index.html",
-    "bytes": 183459
+    "bytes": 183451
   },
-  "seconds": 4.1,
-  "records": 49618,
+  "seconds": 3.1,
+  "records": 49629,
   "contracts": {
-    "count": 49618,
-    "value": 200719229806.25946,
-    "soonCount": 39629,
-    "soonValue": 112577172402.30017
+    "count": 49629,
+    "value": 200723140708.09946,
+    "soonCount": 37933,
+    "soonValue": 108143677730.69067
   },
-  "suppliers": 11055,
+  "suppliers": 11057,
   "agencies": 138,
   "categories": 506,
   "skipped": {
@@ -39,11 +39,6 @@
   "brokenLinks": 0,
   "brokenLinkSamples": [],
   "months": [
-    {
-      "ym": "2026-12",
-      "count": 3119,
-      "value": 18915964640.379948
-    },
     {
       "ym": "2027-01",
       "count": 2211,
@@ -101,8 +96,8 @@
     },
     {
       "ym": "2027-12",
-      "count": 939,
-      "value": 2627100732.650001
+      "count": 2362,
+      "value": 17109570701.419876
     }
   ],
   "categoriesWithLabel": 248,
@@ -136,19 +131,6 @@
   },
   "topCategories": [
     {
-      "code": "85100000",
-      "title": "Comprehensive health services",
-      "label": "Community Nursing Services Agreement",
-      "typical": [
-        "Community Nursing Services Agreement",
-        "Community Nursing",
-        "Health Technology Assessment"
-      ],
-      "count": 607,
-      "soonCount": 498,
-      "soonValue": 10717973888
-    },
-    {
       "code": "93141805",
       "title": "Employment services",
       "label": "Transition to Work Deed 2022-2027",
@@ -158,8 +140,8 @@
         "Workforce Australia Licence(s) to deliver Generalist services"
       ],
       "count": 228,
-      "soonCount": 223,
-      "soonValue": 8104254353
+      "soonCount": 224,
+      "soonValue": 8104325353
     },
     {
       "code": "72100000",
@@ -170,9 +152,22 @@
         "Building Works",
         "Refurbishment Works"
       ],
-      "count": 1276,
-      "soonCount": 862,
-      "soonValue": 6772705258
+      "count": 1279,
+      "soonCount": 827,
+      "soonValue": 8026331623
+    },
+    {
+      "code": "85100000",
+      "title": "Comprehensive health services",
+      "label": "Community Nursing Services Agreement",
+      "typical": [
+        "Community Nursing Services Agreement",
+        "Community Nursing",
+        "Health Technology Assessment"
+      ],
+      "count": 607,
+      "soonCount": 492,
+      "soonValue": 7363964434
     },
     {
       "code": "81110000",
@@ -184,73 +179,34 @@
         "ICT Contractor Services"
       ],
       "count": 2605,
-      "soonCount": 2339,
-      "soonValue": 5407343555
+      "soonCount": 2081,
+      "soonValue": 5217554669
     },
     {
-      "code": "92110000",
-      "title": "Military services and national defence",
-      "label": "Disposal Services",
+      "code": "25130000",
+      "title": "Aircraft",
+      "label": "Aircraft",
       "typical": [
-        "Disposal Services",
-        "Port Services",
-        "Support Services"
+        "Aircraft",
+        "Aircraft Spare Parts",
+        "Project Support Services"
       ],
-      "count": 196,
-      "soonCount": 126,
-      "soonValue": 5259784669
+      "count": 37,
+      "soonCount": 26,
+      "soonValue": 5074818034
     },
     {
-      "code": "25111900",
-      "title": "Marine craft systems and subassemblies",
-      "label": "Watercraft Spare Parts",
+      "code": "51000000",
+      "title": "Drugs and Pharmaceutical Products",
+      "label": "Pathology Products",
       "typical": [
-        "Watercraft Spare Parts",
-        "Marine Craft Equipment",
-        "Marine Equipment"
+        "Pathology Products",
+        "Supply of Essential Vaccines to the National Immunisation Program",
+        "National Supply arrangement for imported immunoglobulin products"
       ],
-      "count": 271,
-      "soonCount": 189,
-      "soonValue": 4855514540
-    },
-    {
-      "code": "80131500",
-      "title": "Lease and rental of property or building",
-      "label": "Domestic Leasing",
-      "typical": [
-        "Domestic Leasing",
-        "Property Lease",
-        "Electorate Office Lease"
-      ],
-      "count": 727,
-      "soonCount": 475,
-      "soonValue": 4356840462
-    },
-    {
-      "code": "43190000",
-      "title": "Communications Devices and Accessories",
-      "label": "Communication Equipment",
-      "typical": [
-        "Communication Equipment",
-        "Communications Equipment",
-        "Communications Devices and Accessories"
-      ],
-      "count": 278,
-      "soonCount": 214,
-      "soonValue": 4226968525
-    },
-    {
-      "code": "80111600",
-      "title": "Temporary personnel services",
-      "label": "Labour Hire",
-      "typical": [
-        "Labour Hire",
-        "Labour Hire Services",
-        "Temporary Personnel"
-      ],
-      "count": 7860,
-      "soonCount": 6890,
-      "soonValue": 4224825925
+      "count": 45,
+      "soonCount": 30,
+      "soonValue": 4657477514
     },
     {
       "code": "80161500",
@@ -262,45 +218,84 @@
         "Support Services"
       ],
       "count": 1328,
-      "soonCount": 1112,
-      "soonValue": 4190755388
+      "soonCount": 1051,
+      "soonValue": 4309357966
+    },
+    {
+      "code": "80131500",
+      "title": "Lease and rental of property or building",
+      "label": "Domestic Leasing",
+      "typical": [
+        "Domestic Leasing",
+        "Property Lease",
+        "Electorate Office Lease"
+      ],
+      "count": 727,
+      "soonCount": 446,
+      "soonValue": 4211718546
+    },
+    {
+      "code": "80111600",
+      "title": "Temporary personnel services",
+      "label": "Labour Hire",
+      "typical": [
+        "Labour Hire",
+        "Labour Hire Services",
+        "Temporary Personnel"
+      ],
+      "count": 7860,
+      "soonCount": 6936,
+      "soonValue": 4127751365
+    },
+    {
+      "code": "92110000",
+      "title": "Military services and national defence",
+      "label": "Disposal Services",
+      "typical": [
+        "Disposal Services",
+        "Port Services",
+        "Support Services"
+      ],
+      "count": 196,
+      "soonCount": 110,
+      "soonValue": 2806455892
     }
   ],
   "topAgencies": [
     {
       "name": "Department of Defence",
       "slug": "department-of-defence",
-      "count": 13747,
-      "soonCount": 9676,
-      "soonValue": 58563161190
+      "count": 13751,
+      "soonCount": 8946,
+      "soonValue": 51015967078
     },
     {
       "name": "Department of Employment and Workplace Relations",
       "slug": "department-of-employment-and-workplace-relations",
       "count": 1393,
-      "soonCount": 1313,
-      "soonValue": 9009126715
+      "soonCount": 1290,
+      "soonValue": 9000996931
     },
     {
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
       "count": 1714,
-      "soonCount": 1464,
-      "soonValue": 7294481159
+      "soonCount": 1428,
+      "soonValue": 8831232689
+    },
+    {
+      "name": "Services Australia",
+      "slug": "services-australia",
+      "count": 2728,
+      "soonCount": 2212,
+      "soonValue": 5207390917
     },
     {
       "name": "Department of Health, Disability and Ageing",
       "slug": "department-of-health-disability-and-ageing",
       "count": 2168,
-      "soonCount": 1812,
-      "soonValue": 4233398991
-    },
-    {
-      "name": "National Blood Authority",
-      "slug": "national-blood-authority",
-      "count": 57,
-      "soonCount": 45,
-      "soonValue": 3848604353
+      "soonCount": 1748,
+      "soonValue": 4062205751
     }
   ]
 }

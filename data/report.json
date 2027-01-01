@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T23:39:17Z",
-  "dataUpdated": "2026-12-31T23:39:06Z",
-  "today": "2027-01-01",
+  "generatedAt": "2027-01-01T23:43:13Z",
+  "dataUpdated": "2027-01-01T23:43:00Z",
+  "today": "2027-01-02",
   "ok": true,
   "problems": [],
   "problemCount": 0,
@@ -9,9 +9,9 @@
   "reports": 506,
   "reportsWithTitle": 502,
   "files": 2024,
-  "bytes": 26162477,
-  "seconds": 2.3,
-  "contractsInReports": 49629,
+  "bytes": 26161638,
+  "seconds": 3,
+  "contractsInReports": 49632,
   "medianContracts": 15,
   "categoriesBySize": [
     {
@@ -44,8 +44,8 @@
       "suppliers": 994,
       "agencies": 102,
       "value": 5044086190,
-      "soonCount": 6936,
-      "bytes": 3058492
+      "soonCount": 6933,
+      "bytes": 3058434
     },
     {
       "code": "80120000",
@@ -56,7 +56,7 @@
       "agencies": 90,
       "value": 1280014155,
       "soonCount": 3024,
-      "bytes": 1493494
+      "bytes": 1493493
     },
     {
       "code": "81110000",
@@ -67,7 +67,7 @@
       "agencies": 66,
       "value": 7094105137,
       "soonCount": 2081,
-      "bytes": 1053754
+      "bytes": 1053753
     },
     {
       "code": "43230000",
@@ -77,8 +77,8 @@
       "suppliers": 825,
       "agencies": 88,
       "value": 2399622841,
-      "soonCount": 1555,
-      "bytes": 895051
+      "soonCount": 1552,
+      "bytes": 894984
     },
     {
       "code": "86000000",
@@ -89,18 +89,18 @@
       "agencies": 88,
       "value": 2434389855,
       "soonCount": 1229,
-      "bytes": 880435
+      "bytes": 880402
     },
     {
       "code": "80100000",
       "title": "Management advisory services",
       "label": "Management advisory services",
-      "contracts": 1486,
+      "contracts": 1487,
       "suppliers": 643,
       "agencies": 99,
-      "value": 2061050296,
-      "soonCount": 1102,
-      "bytes": 748912
+      "value": 2061182896,
+      "soonCount": 1099,
+      "bytes": 749159
     },
     {
       "code": "80161500",
@@ -110,8 +110,8 @@
       "suppliers": 430,
       "agencies": 50,
       "value": 8014754449,
-      "soonCount": 1051,
-      "bytes": 561672
+      "soonCount": 1050,
+      "bytes": 561639
     },
     {
       "code": "72100000",
@@ -121,8 +121,8 @@
       "suppliers": 381,
       "agencies": 45,
       "value": 22366496839,
-      "soonCount": 827,
-      "bytes": 550576
+      "soonCount": 829,
+      "bytes": 550594
     },
     {
       "code": "43210000",
@@ -132,8 +132,8 @@
       "suppliers": 136,
       "agencies": 57,
       "value": 1322559667,
-      "soonCount": 762,
-      "bytes": 429130
+      "soonCount": 760,
+      "bytes": 429097
     },
     {
       "code": "93140000",
@@ -144,7 +144,7 @@
       "agencies": 12,
       "value": 456615950,
       "soonCount": 1078,
-      "bytes": 642931
+      "bytes": 642930
     }
   ],
   "smallest": {
@@ -156,6 +156,6 @@
     "agencies": 1,
     "value": 91879,
     "soonCount": 1,
-    "bytes": 5192
+    "bytes": 5191
   }
 }

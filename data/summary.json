@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:39:06Z",
+  "generatedAt": "2027-01-01T23:43:01Z",
   "source": "AusTender OCDS API, Department of Finance, CC BY 3.0 AU",
   "settings": {
     "PUBLISHED_DAYS": 30,
@@ -11,43 +11,43 @@
     "HARD_SECONDS": 2400
   },
   "resumed": true,
-  "runs": 54,
+  "runs": 55,
   "datasetStarted": "2026-11-18T08:49:35Z",
   "cursors": {
-    "contractPublished": "2026-12-31T23:39:03Z",
-    "contractLastModified": "2026-12-31T23:39:03Z",
-    "contractEnd": "2028-01-01T00:00:00Z"
+    "contractPublished": "2027-01-01T23:42:57Z",
+    "contractLastModified": "2027-01-01T23:42:57Z",
+    "contractEnd": "2028-01-02T00:00:00Z"
   },
   "horizon": {
     "from": "2026-11-18T00:00:00Z",
-    "fetchedTo": "2028-01-01T00:00:00Z",
-    "target": "2028-01-01T00:00:00Z",
+    "fetchedTo": "2028-01-02T00:00:00Z",
+    "target": "2028-01-02T00:00:00Z",
     "complete": true
   },
   "perPull": {
     "contractPublished": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-29T23:51:26Z",
-      "to": "2026-12-31T23:39:03Z",
+      "from": "2026-12-30T23:39:03Z",
+      "to": "2027-01-01T23:42:57Z",
       "caughtUp": true,
-      "cursor": "2026-12-31T23:39:03Z"
+      "cursor": "2027-01-01T23:42:57Z"
     },
     "contractLastModified": {
       "windows": 1,
       "releases": 0,
-      "from": "2026-12-29T23:51:26Z",
-      "to": "2026-12-31T23:39:03Z",
+      "from": "2026-12-30T23:39:03Z",
+      "to": "2027-01-01T23:42:57Z",
       "caughtUp": true,
-      "cursor": "2026-12-31T23:39:03Z"
+      "cursor": "2027-01-01T23:42:57Z"
     },
     "contractEnd": {
       "windows": 1,
-      "releases": 28,
-      "from": "2027-12-31T00:00:00Z",
-      "to": "2028-01-01T00:00:00Z",
+      "releases": 6,
+      "from": "2028-01-01T00:00:00Z",
+      "to": "2028-01-02T00:00:00Z",
       "caughtUp": true,
-      "cursor": "2028-01-01T00:00:00Z"
+      "cursor": "2028-01-02T00:00:00Z"
     }
   },
   "requests": 3,
@@ -57,25 +57,25 @@
   "windowsTried": 3,
   "windowsOk": 3,
   "emptyWindows": 2,
-  "largestWindow": 28,
+  "largestWindow": 6,
   "windowsWithMorePages": 0,
-  "contractsBefore": 49618,
-  "contracts": 49629,
-  "contractsEndingWithinHorizon": 37891,
+  "contractsBefore": 49629,
+  "contracts": 49632,
+  "contractsEndingWithinHorizon": 37875,
   "amendedContracts": 16307,
   "suppliers": 11057,
   "agencies": 138,
   "categories": 506,
-  "totalValue": 200723140708,
+  "totalValue": 200723563133,
   "earliestEnd": "1900-01-01T00:00:00Z",
   "latestEnd": "2099-12-30T13:00:00Z",
-  "bytes": 22033228,
+  "bytes": 22034516,
   "errors": [],
   "errorCount": 0,
   "diagnostics": {
     "tags": {
-      "contract": 18,
-      "contractAmendment": 10
+      "contract": 5,
+      "contractAmendment": 1
     },
     "lastModified": {
       "releases": 0,
@@ -86,174 +86,58 @@
     "amendmentSamples": [
       {
         "dateType": "contractEnd",
-        "ocid": "prod-77ba92e2f550436f9c5100d340625879",
-        "releaseDate": "2026-08-13T02:11:18Z",
+        "ocid": "prod-59feecf6570e4cd0bf773819c2162336",
+        "releaseDate": "2026-12-23T07:21:44Z",
         "tag": [
           "contractAmendment"
         ],
         "contract": {
-          "id": "CN4248808",
-          "awardID": "CN4248808-7a43a058d45841dba95b86dbebe350e5",
-          "dateSigned": "2026-06-10T06:21:09Z",
-          "description": "Refurbishment Works",
-          "title": "4600094655",
+          "id": "CN4210066",
+          "awardID": "CN4210066-d51507614bb44404a9ac923f06786d98",
+          "dateSigned": "2025-12-18T05:22:43Z",
+          "description": "Provision of Contingent Labour Hire Services",
+          "title": "2500004410",
           "items": [
             {
-              "id": "72100000-07661ea3e9ce4dcfb4026d766c22252d",
+              "id": "80111600-b4dc624e09c8453ba8d56c09aae20882",
               "classification": {
                 "scheme": "UNSPSC",
-                "id": "72100000"
+                "id": "80111600"
               }
             }
           ],
           "period": {
-            "startDate": "2026-06-08T14:00:00Z",
-            "endDate": "2027-12-31T13:00:00Z"
+            "startDate": "2026-01-06T13:00:00Z",
+            "endDate": "2028-01-01T13:00:00Z"
           },
           "value": {
             "currency": "AUD",
-            "amount": "1081308.17"
+            "amount": "1065317.26"
           },
           "status": "active",
           "amendments": [
             {
-              "id": "CN4248808-A1",
-              "releaseID": "prod-77ba92e2f550436f9c5100d340625879-f2e46cba5d5a37bbb758d811a1c06eee",
-              "amendsReleaseID": "prod-77ba92e2f550436f9c5100d340625879-47eacf5a214d36ed88148b6268110c86"
+              "id": "CN4210066-A1",
+              "releaseID": "prod-59feecf6570e4cd0bf773819c2162336-e8f47d283b2534b1a5d9e75e8e76abb7",
+              "amendsReleaseID": "prod-59feecf6570e4cd0bf773819c2162336-82a5405f8c2c3928849b40939a9ddf8d"
             }
           ]
         },
         "previous": {
-          "id": "CN4248808",
-          "notice": "CN4248808",
-          "released": "2026-06-10T06:21:09Z",
-          "description": "Refurbishment Works",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "SEG",
-          "supplier": "V2R PROJECTS PTY LTD",
-          "supplierAbn": "99602121399",
-          "supplierState": "QLD",
-          "value": 1042838.5,
-          "start": "2026-06-08T14:00:00Z",
-          "end": "2027-12-31T13:00:00Z",
-          "unspsc": "72100000",
-          "method": "Open tender",
-          "amendment": false
-        }
-      },
-      {
-        "dateType": "contractEnd",
-        "ocid": "prod-77ba92e2f550436f9c5100d340625879",
-        "releaseDate": "2026-08-13T02:11:18Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4248808",
-          "awardID": "CN4248808-7a43a058d45841dba95b86dbebe350e5",
-          "dateSigned": "2026-06-10T06:21:09Z",
-          "description": "Refurbishment Works",
-          "title": "4600094655",
-          "items": [
-            {
-              "id": "72100000-0684c35ebb5b4fbf9e9596e29f0392a0",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "72100000"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-06-08T14:00:00Z",
-            "endDate": "2027-12-31T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "1098734.38"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4248808-A2",
-              "releaseID": "prod-77ba92e2f550436f9c5100d340625879-7b9e964c10063d20a9f2b1afa21676bc",
-              "amendsReleaseID": "prod-77ba92e2f550436f9c5100d340625879-47eacf5a214d36ed88148b6268110c86"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4248808",
-          "notice": "CN4248808",
-          "released": "2026-08-13T02:11:18Z",
-          "description": "Refurbishment Works",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "SEG",
-          "supplier": "V2R PROJECTS PTY LTD",
-          "supplierAbn": "99602121399",
-          "supplierState": "QLD",
-          "value": 1081308.17,
-          "start": "2026-06-08T14:00:00Z",
-          "end": "2027-12-31T13:00:00Z",
-          "unspsc": "72100000",
-          "method": "Open tender",
-          "amendment": true
-        }
-      },
-      {
-        "dateType": "contractEnd",
-        "ocid": "prod-77ba92e2f550436f9c5100d340625879",
-        "releaseDate": "2026-08-13T02:11:18Z",
-        "tag": [
-          "contractAmendment"
-        ],
-        "contract": {
-          "id": "CN4248808",
-          "awardID": "CN4248808-7a43a058d45841dba95b86dbebe350e5",
-          "dateSigned": "2026-06-10T06:21:09Z",
-          "description": "Refurbishment Works",
-          "title": "4600094655",
-          "items": [
-            {
-              "id": "72100000-4bbf1b4e52ba46fa893d55e9e8b65858",
-              "classification": {
-                "scheme": "UNSPSC",
-                "id": "72100000"
-              }
-            }
-          ],
-          "period": {
-            "startDate": "2026-06-08T14:00:00Z",
-            "endDate": "2027-12-31T13:00:00Z"
-          },
-          "value": {
-            "currency": "AUD",
-            "amount": "1123343.43"
-          },
-          "status": "active",
-          "amendments": [
-            {
-              "id": "CN4248808-A3",
-              "releaseID": "prod-77ba92e2f550436f9c5100d340625879-aa16f8cc865a364788b899a4f4e62504",
-              "amendsReleaseID": "prod-77ba92e2f550436f9c5100d340625879-47eacf5a214d36ed88148b6268110c86"
-            }
-          ]
-        },
-        "previous": {
-          "id": "CN4248808",
-          "notice": "CN4248808",
-          "released": "2026-08-13T02:11:18Z",
-          "description": "Refurbishment Works",
-          "agency": "Department of Defence",
-          "agencyAbn": "62950639680",
-          "division": "SEG",
-          "supplier": "V2R PROJECTS PTY LTD",
-          "supplierAbn": "99602121399",
-          "supplierState": "QLD",
-          "value": 1098734.38,
-          "start": "2026-06-08T14:00:00Z",
-          "end": "2027-12-31T13:00:00Z",
-          "unspsc": "72100000",
+          "id": "CN4210066",
+          "notice": "CN4210066",
+          "released": "2026-12-23T07:21:44Z",
+          "description": "Provision of Contingent Labour Hire Services",
+          "agency": "Australian Taxation Office",
+          "agencyAbn": "51824753556",
+          "division": "ATO FINANCE",
+          "supplier": "Clicks Recruit (Australia) Pty Ltd",
+          "supplierAbn": "87078625242",
+          "supplierState": "VIC",
+          "value": 1065317.26,
+          "start": "2026-01-06T13:00:00Z",
+          "end": "2028-01-01T13:00:00Z",
+          "unspsc": "80111600",
           "method": "Open tender",
           "amendment": true
         }
@@ -262,58 +146,58 @@
   },
   "sample": [
     {
-      "id": "CN4264058",
-      "notice": "CN4264058",
-      "released": "2026-07-24T06:46:51Z",
-      "description": "Recruitment Services",
+      "id": "CN4276521",
+      "notice": "CN4276521",
+      "released": "2026-09-14T02:11:03Z",
+      "description": "Medical Equipment",
       "agency": "Department of Defence",
       "agencyAbn": "62950639680",
-      "division": "DPG",
-      "supplier": "EXECUTIVE INTELLIGENCE GROUP PTY LTD",
-      "supplierAbn": "88088137071",
-      "supplierState": "ACT",
-      "value": 22000,
-      "start": "2026-07-01T14:00:00Z",
-      "end": "2027-01-01T13:00:00Z",
-      "unspsc": "80111700",
-      "method": "Open tender",
+      "division": "CASG",
+      "supplier": "IDEATION PRODUCT SOLUTIONS PTY LTD ATF IPS UNIT TRUST",
+      "supplierAbn": "56719869157",
+      "supplierState": "VIC",
+      "value": 54725,
+      "start": "2026-09-02T14:00:00Z",
+      "end": "2027-01-02T13:00:00Z",
+      "unspsc": "41110000",
+      "method": "Limited tender",
       "amendment": false
     },
     {
-      "id": "CN4261663",
-      "notice": "CN4261663",
-      "released": "2026-08-31T06:49:58Z",
-      "description": "External Legal Advice",
-      "agency": "Department of Veterans' Affairs",
-      "agencyAbn": "23964290824",
-      "division": "Finance and Portfolio Division",
-      "supplier": "NORTON ROSE FULLBRIGHT",
-      "supplierAbn": "32720868049",
-      "supplierState": "NSW",
-      "value": 31000.32,
-      "start": "2026-07-01T14:00:00Z",
-      "end": "2027-01-01T13:00:00Z",
-      "unspsc": "80120000",
-      "method": "Open tender",
-      "amendment": true
-    },
-    {
-      "id": "CN4259856",
-      "notice": "CN4259856",
-      "released": "2026-07-09T05:45:54Z",
+      "id": "CN4259847",
+      "notice": "CN4259847",
+      "released": "2026-07-09T05:45:51Z",
       "description": "Water Purchase",
       "agency": "Department of Climate Change, Energy, the Environment and Water",
       "agencyAbn": "63573932849",
       "division": null,
-      "supplier": "Gregory Jacob Benz",
+      "supplier": "Robert William WALKER",
       "supplierAbn": null,
-      "supplierState": "QLD",
-      "value": 104000,
-      "start": "2026-07-01T14:00:00Z",
-      "end": "2027-01-01T13:00:00Z",
+      "supplierState": "VIC",
+      "value": 858900,
+      "start": "2026-07-02T14:00:00Z",
+      "end": "2027-01-02T13:00:00Z",
       "unspsc": "77100000",
       "method": "Open tender",
       "amendment": false
+    },
+    {
+      "id": "CN4230529",
+      "notice": "CN4230529",
+      "released": "2026-06-30T07:42:27Z",
+      "description": "Provision of Contingent Labour Hire Services",
+      "agency": "Australian Taxation Office",
+      "agencyAbn": "51824753556",
+      "division": "ATO FINANCE",
+      "supplier": "TALENT INTERNATIONAL",
+      "supplierAbn": "95121819305",
+      "supplierState": "NSW",
+      "value": 413716.16,
+      "start": "2026-01-04T13:00:00Z",
+      "end": "2027-01-02T13:00:00Z",
+      "unspsc": "80111600",
+      "method": "Open tender",
+      "amendment": true
     }
   ]
 }

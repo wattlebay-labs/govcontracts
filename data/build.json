@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T23:39:12Z",
-  "dataUpdated": "2026-12-31T23:39:06Z",
+  "generatedAt": "2027-01-01T23:43:07Z",
+  "dataUpdated": "2027-01-01T23:43:01Z",
   "siteUrl": "https://wattlebay-labs.github.io/govcontracts",
-  "today": "2027-01-01",
+  "today": "2027-01-02",
   "pages": {
     "total": 11735,
     "home": 1,
@@ -13,18 +13,18 @@
     "other": 3
   },
   "directories": 11734,
-  "bytes": 70540501,
+  "bytes": 70531556,
   "largestPage": {
     "path": "suppliers/a/index.html",
     "bytes": 183451
   },
-  "seconds": 3.1,
-  "records": 49629,
+  "seconds": 4.2,
+  "records": 49632,
   "contracts": {
-    "count": 49629,
-    "value": 200723140708.09946,
-    "soonCount": 37933,
-    "soonValue": 108143677730.69067
+    "count": 49632,
+    "value": 200723563132.80948,
+    "soonCount": 37891,
+    "soonValue": 108137556659.07066
   },
   "suppliers": 11057,
   "agencies": 138,
@@ -41,8 +41,8 @@
   "months": [
     {
       "ym": "2027-01",
-      "count": 2211,
-      "value": 2062927362.9399996
+      "count": 2151,
+      "value": 2049596476.34
     },
     {
       "ym": "2027-02",
@@ -98,6 +98,11 @@
       "ym": "2027-12",
       "count": 2362,
       "value": 17109570701.419876
+    },
+    {
+      "ym": "2028-01",
+      "count": 18,
+      "value": 7209814.98
     }
   ],
   "categoriesWithLabel": 248,
@@ -153,8 +158,8 @@
         "Refurbishment Works"
       ],
       "count": 1279,
-      "soonCount": 827,
-      "soonValue": 8026331623
+      "soonCount": 829,
+      "soonValue": 8026043617
     },
     {
       "code": "85100000",
@@ -218,8 +223,8 @@
         "Support Services"
       ],
       "count": 1328,
-      "soonCount": 1051,
-      "soonValue": 4309357966
+      "soonCount": 1050,
+      "soonValue": 4309186366
     },
     {
       "code": "80131500",
@@ -244,8 +249,8 @@
         "Temporary Personnel"
       ],
       "count": 7860,
-      "soonCount": 6936,
-      "soonValue": 4127751365
+      "soonCount": 6933,
+      "soonValue": 4125145626
     },
     {
       "code": "92110000",
@@ -265,23 +270,23 @@
     {
       "name": "Department of Defence",
       "slug": "department-of-defence",
-      "count": 13751,
-      "soonCount": 8946,
-      "soonValue": 51015967078
+      "count": 13752,
+      "soonCount": 8925,
+      "soonValue": 51013675515
     },
     {
       "name": "Department of Employment and Workplace Relations",
       "slug": "department-of-employment-and-workplace-relations",
       "count": 1393,
-      "soonCount": 1290,
-      "soonValue": 9000996931
+      "soonCount": 1287,
+      "soonValue": 9000370109
     },
     {
       "name": "Department of Home Affairs",
       "slug": "department-of-home-affairs",
-      "count": 1714,
-      "soonCount": 1428,
-      "soonValue": 8831232689
+      "count": 1715,
+      "soonCount": 1427,
+      "soonValue": 8830921952
     },
     {
       "name": "Services Australia",
@@ -294,8 +299,8 @@
       "name": "Department of Health, Disability and Ageing",
       "slug": "department-of-health-disability-and-ageing",
       "count": 2168,
-      "soonCount": 1748,
-      "soonValue": 4062205751
+      "soonCount": 1746,
+      "soonValue": 4062085376
     }
   ]
 }
